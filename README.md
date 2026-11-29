@@ -2,6 +2,9 @@
 
 Install individual Blyx frameworks and libraries with Conda, or download them together as a ZIP. The 2026.11.24 collection contains **65 frameworks and 107 libraries**. Every project includes a runnable Blyx example, its expected output, the upstream source and licenses, and the exact Git commit used for packaging. [Framework directory](https://www.blyx-lang.space/frameworks) · [Library directory](https://www.blyx-lang.space/libraries) · [Release downloads](https://github.com/Rahulchaube1/blyx-packages/releases)
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-packages](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-packages.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-packages)
+
 ## Install individual packages
 
 The project maintains a public Conda channel at `https://rahulchaube1.github.io/blyx-packages`. Its `noarch` packages contain portable source. A package retains its upstream release version. Install the [Blyx compiler](https://www.blyx-lang.space/download), Rust and a host linker to run the native examples.
