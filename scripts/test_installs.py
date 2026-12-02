@@ -14,9 +14,8 @@ def test(prefix, compiler, catalog, names):
         slug = package["slug"]
         project = prefix / package["directory"]
         vendor = project / "vendor" / slug
-        for name in (package["module"], "LICENSE-MIT", "LICENSE-APACHE"):
-            if not (vendor / name).is_file():
-                raise ValueError(f"{slug} is missing {name}")
+        if not (vendor / package["module"]).is_file() or not any(p.is_file() for p in vendor.glob("LICENSE*")):
+            raise ValueError(f"{slug} is missing its declared module or license")
         if json.loads((project / "source.json").read_bytes())["commit"] != package["commit"]:
             raise ValueError(f"Source revision mismatch in {slug}")
         result = subprocess.run([compiler, "native-run", "main.blyx"], cwd=project, capture_output=True,
@@ -24,6 +23,12 @@ def test(prefix, compiler, catalog, names):
         expected = (project / "expected.txt").read_text(encoding="utf-8")
         if result.returncode or result.stdout != expected:
             raise ValueError(f"{slug} failed its example\n{result.stderr}\nExpected {expected!r}, got {result.stdout!r}")
+        check = vendor / "verify_install.blyx"
+        if package.get("archiveSha256"):
+            checked = subprocess.run([compiler, "native-run", str(check.relative_to(project))], cwd=project,
+                                     capture_output=True, text=True, encoding="utf-8", timeout=120)
+            if checked.returncode or checked.stdout != f"{slug}: installation checks passed\n" or checked.stderr:
+                raise ValueError(f"{slug} failed its installed verifier\n{checked.stdout}\n{checked.stderr}")
         if n % 25 == 0 or n == len(selected):
             print(f"Passed {n}/{len(selected)} installed Blyx examples", flush=True)
 

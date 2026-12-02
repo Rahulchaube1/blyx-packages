@@ -116,6 +116,56 @@ def project(item, snapshot, cache):
     return descriptor, payload, index, about, licenses
 
 
+def registry_project(record, registry_commit, cache):
+    slug, version = record["slug"], record["version"]
+    expected_digest = record["sha256"]
+    if (not re.fullmatch(r"[a-z][a-z0-9_]*", slug) or not re.fullmatch(r"\d+\.\d+\.\d+", version)
+            or not re.fullmatch(r"[0-9a-f]{64}", expected_digest)
+            or not re.fullmatch(r"[0-9a-f]{40}", registry_commit)
+            or not re.fullmatch(r"[0-9a-f]{40}", record["commit"])
+            or not re.fullmatch(r"[A-Za-z_][A-Za-z0-9_]*", record["module"])
+            or record["kind"] != "framework"):
+        raise ValueError(f"Invalid Nest release pin for {slug}")
+    archive = cache / (expected_digest + ".zip")
+    source_url = f"https://raw.githubusercontent.com/Rahulchaube1/blyx-nest/{registry_commit}/archives/{slug}/{version}.zip"
+    blob = archive.read_bytes() if archive.exists() else fetch(source_url)
+    if digest(blob) != expected_digest:
+        raise ValueError(f"Nest digest mismatch for {slug}@{version}")
+    if not archive.exists():
+        archive.write_bytes(blob)
+    prefix = f"share/blyx/{slug}/"
+    vendor = f"vendor/{slug}/"
+    payload, licenses = {}, {}
+    with zipfile.ZipFile(io.BytesIO(blob)) as zipped:
+        for member in zipped.infolist():
+            path = valid_path(member.filename)
+            if (path not in ("main.blyx", "expected.txt") and not path.startswith(vendor)
+                    or not stat.S_ISREG(member.external_attr >> 16) or prefix + path in payload):
+                raise ValueError(f"Unexpected Nest member {path}")
+            body = zipped.read(member)
+            payload[prefix + path] = body
+            if path.startswith(vendor) and "/" not in path[len(vendor):] and path[len(vendor):].startswith("LICENSE"):
+                licenses["info/licenses/" + path[len(vendor):]] = body
+    module = record["module"] + ".blyx"
+    required = ("main.blyx", "expected.txt", vendor + module, vendor + "verify_install.blyx")
+    if not licenses or any(prefix + name not in payload for name in required):
+        raise ValueError(f"Unusable Nest project {slug}@{version}")
+    source = {key: record[key] for key in ("commit", "repository", "sourceDir") if key in record}
+    source["archiveSha256"] = expected_digest
+    payload[prefix + "source.json"] = encoded(source)
+    name = record["name"]
+    if not re.fullmatch(r"[a-z][a-z0-9-]*", name):
+        raise ValueError(f"Invalid Conda package name {name}")
+    index = {"name":name, "version":version, "build":"0", "build_number":0, "subdir":"noarch",
+             "noarch":"generic", "depends":[], "arch":None, "platform":None, "license":record["license"]}
+    home = f"https://nest.blyx-lang.space/packages/{slug}.html"
+    about = {"home":home, "doc_url":home, "dev_url":source["repository"],
+             "summary":record["description"], "license":record["license"]}
+    descriptor = {"slug":slug, "name":name, "version":version, "kind":record["kind"],
+                  "build":"0", "directory":prefix.rstrip("/"), "module":module, **source}
+    return descriptor, payload, index, about, licenses
+
+
 def conda_archive(payload, index, about, licenses):
     paths = [{"_path": path, "path_type": "hardlink", "sha256": digest(data), "size_in_bytes": len(data)}
              for path, data in sorted(payload.items())]
@@ -158,12 +208,19 @@ def build(args):
     cache, channel, out = args.cache, args.channel, args.out
     for directory in (cache, channel / "noarch", out):
         directory.mkdir(parents=True, exist_ok=True)
-    entries = sorted(catalog["packages"], key=lambda item: item["slug"])
+    pinned = json.loads((ROOT / "nest-packages.json").read_bytes()) if "nest_commit" in snapshot else []
+    registry = {p["slug"]: p for p in pinned}
+    entries = sorted([p for p in catalog["packages"] if p["slug"] not in registry] + pinned,
+                     key=lambda item: item["slug"])
     if len({p["slug"] for p in entries}) != len(entries):
         raise ValueError("Duplicate Blyx catalog slugs")
     all_files, manifest, descriptions = {}, [], {}
     with ThreadPoolExecutor(max_workers=4) as pool:
-        for descriptor, payload, index, about, licenses in pool.map(lambda p: project(p, snapshot, cache), entries):
+        def build_project(item):
+            if item["slug"] in registry:
+                return registry_project(item, snapshot["nest_commit"], cache)
+            return project(item, snapshot, cache)
+        for descriptor, payload, index, about, licenses in pool.map(build_project, entries):
             name = index["name"]
             if name in descriptions:
                 raise ValueError(f"Duplicate Conda package name {name}")
@@ -186,7 +243,9 @@ def build(args):
     for platform in PLATFORMS:
         write_repo_index(channel / platform, {})
     (channel / "channeldata.json").write_bytes(encoded({"channeldata_version": 1, "subdirs": ["noarch", *PLATFORMS], "packages": descriptions}))
-    manifest_data = encoded({"version": snapshot["version"], "compiler": catalog["compiler"], "catalog_commit": sha, "packages":manifest})
+    manifest_data = encoded({"version": snapshot["version"], "compiler": snapshot.get("compiler", catalog["compiler"]),
+                             "catalog_commit": sha, **({"nest_commit":snapshot["nest_commit"]} if "nest_commit" in snapshot else {}),
+                             "packages":manifest})
     (channel / "catalog.json").write_bytes(manifest_data)
     all_files["catalog.json"] = manifest_data
     bundle = out / ("blyx-packages-" + snapshot["version"] + ".zip")

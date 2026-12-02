@@ -20,7 +20,7 @@
   <main>
     <a href="https://www.blyx-lang.space/">Blyx</a>
     <h1>Blyx source packages</h1>
-    <p>Install a framework or library in a Conda environment. Each package includes its Blyx source, a worked example and the output you can check it against.</p>
+    <p>The 2026.12.02 collection includes 215 frameworks and 107 libraries. Install any one in a Conda environment. Each project includes its Blyx source, a worked example and the expected output.</p>
     <nav aria-label="Blyx packages">
       <a href="https://www.blyx-lang.space/frameworks">Browse frameworks</a>
       <a href="https://www.blyx-lang.space/libraries">Browse libraries</a>
@@ -31,6 +31,8 @@
   -c https://rahulchaube1.github.io/blyx-packages blyx-moments</code></pre>
     <p>Activate the environment, then run the example in <code>share/blyx/moments</code> with the Blyx compiler. The installation guide includes Windows, macOS and Linux commands.</p>
     <a href="https://github.com/Rahulchaube1/blyx-packages#install-individual-packages">Installation guide</a>
+    <h2>Check a framework installation</h2>
+    <p>Each framework includes a Blyx program that exercises its installed modules. For BlyxTorch, add <code>blyxtorch</code> to the environment and run <code>share/blyx/blyxtorch/vendor/blyxtorch/verify_install.blyx</code> with <code>blyxc native-run</code>. The program reports the first failing check and exits with a nonzero status on failure.</p>
     <footer><a href="catalog.json">Package catalog JSON</a><a href="noarch/repodata.json">Conda index</a><a href="https://github.com/Rahulchaube1/blyx-packages/issues">Report a packaging issue</a></footer>
   </main>
 </body>

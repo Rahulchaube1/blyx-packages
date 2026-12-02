@@ -1,16 +1,16 @@
 # Blyx source packages
 
-Install individual Blyx frameworks and libraries with Conda, or download them together as a ZIP. The 2026.11.24 collection contains **65 frameworks and 107 libraries**. Every project includes a runnable Blyx example, its expected output, the upstream source and licenses, and the exact Git commit used for packaging. [Framework directory](https://www.blyx-lang.space/frameworks) · [Library directory](https://www.blyx-lang.space/libraries) · [Release downloads](https://github.com/Rahulchaube1/blyx-packages/releases)
+Install individual Blyx frameworks and libraries with Conda, or download them together as a ZIP. The 2026.12.02 collection contains **215 frameworks and 107 libraries**. Every project includes a runnable Blyx example, its expected output, the upstream source and licenses, and the exact Git commit used for packaging. Each framework also includes an installation check that exercises its public functions. [Framework directory](https://www.blyx-lang.space/frameworks) · [Library directory](https://www.blyx-lang.space/libraries) · [Release downloads](https://github.com/Rahulchaube1/blyx-packages/releases)
 
 <!-- blyx-repository-traffic -->
 [![GitHub views, clones, stars and forks for blyx-packages](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-packages.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-packages)
 
 ## Install individual packages
 
-The project maintains a public Conda channel at `https://rahulchaube1.github.io/blyx-packages`. Its `noarch` packages contain portable source. A package retains its upstream release version. Install the [Blyx compiler](https://www.blyx-lang.space/download), Rust and a host linker to run the native examples.
+The project maintains a public Conda channel at `https://rahulchaube1.github.io/blyx-packages`. Its `noarch` packages contain portable source. A package retains its upstream release version. The examples and framework checks in this collection run with the `native-run` command in the Blyx 0.2.3 toolchain, which requires Rust and a host linker. [Blyx toolchain downloads](https://github.com/Rahulchaube1/blyxxxx/releases/tag/v0.2.3)
 
 ```sh
-conda create -y -n blyx-demo --override-channels -c https://rahulchaube1.github.io/blyx-packages blyxtorch=0.5.0 blyx-moments=0.1.0
+conda create -y -n blyx-demo --override-channels -c https://rahulchaube1.github.io/blyx-packages blyxtorch=0.5.2 blyx-moments=0.1.0
 conda activate blyx-demo
 ```
 
@@ -26,7 +26,7 @@ On Windows, run this in PowerShell after activating the environment.
 blyxc native-run (Join-Path $env:CONDA_PREFIX 'share/blyx/moments/main.blyx')
 ```
 
-The example prints `3`, `12` and `2` on separate lines. Use `share/blyx/blyxtorch/main.blyx` to run the differentiation example. To find other package names and versions, search the channel.
+The example prints `3`, `12` and `2` on separate lines. Use `share/blyx/blyxtorch/main.blyx` to run the differentiation example. To check the installed BlyxTorch functions, run `blyxc native-run "$CONDA_PREFIX/share/blyx/blyxtorch/vendor/blyxtorch/verify_install.blyx"` on macOS or Linux. A successful run prints `blyxtorch: installation checks passed`. To find other package names and versions, search the channel.
 
 ```sh
 conda search --override-channels -c https://rahulchaube1.github.io/blyx-packages "*"
@@ -34,7 +34,7 @@ conda search --override-channels -c https://rahulchaube1.github.io/blyx-packages
 
 ## Install the collection
 
-The [release ZIP and SHA-256 checksums](https://github.com/Rahulchaube1/blyx-packages/releases/tag/v2026.11.24) are available without an account. Extract the ZIP and run `blyxc native-run share/blyx/moments/main.blyx` from its root. Each directory under `share/blyx` contains a complete example project. To use Moments in your own program, copy the project's `vendor/moments` directory into your own `vendor` directory and import `use vendor::moments::moments;`. Copying the entire module directory preserves its local dependencies.
+The [release ZIP and SHA-256 checksums](https://github.com/Rahulchaube1/blyx-packages/releases/tag/v2026.12.02) are available without an account. Extract the ZIP and run `blyxc native-run share/blyx/moments/main.blyx` from its root. Each directory under `share/blyx` contains a complete example project. To use Moments in your own program, copy the project's `vendor/moments` directory into your own `vendor` directory and import `use vendor::moments::moments;`. Copying the entire module directory preserves its local dependencies.
 
 The full collection is also distributed through the project's [Homebrew tap](https://github.com/Rahulchaube1/homebrew-blyx) and [Scoop bucket](https://github.com/Rahulchaube1/scoop-blyx).
 
@@ -51,7 +51,7 @@ blyxc native-run (Join-Path (scoop prefix blyx-packages) 'share/blyx/moments/mai
 
 ## Reproduce and verify a release
 
-`snapshot.json` pins the language catalog and the two Git submodules used by ModelGate. Each upstream project ships under its own MIT or Apache-2.0 licenses. The channel catalog records the package name, version, source revision, entry module and SHA-256 for each archive. [Machine-readable catalog](https://rahulchaube1.github.io/blyx-packages/catalog.json)
+`snapshot.json` pins the language catalog for the libraries and the Blyx Nest registry revision for the frameworks. `nest-packages.json` records each framework's source commit, license and Nest archive checksum. The Conda catalog records the package name, version, entry module and checksum of the finished Conda package. Older versions remain available in the channel index. [Machine-readable catalog](https://rahulchaube1.github.io/blyx-packages/catalog.json) · [Conda package index](https://rahulchaube1.github.io/blyx-packages/noarch/repodata.json)
 
 With Python 3.10 or later, run `python scripts/build_channel.py` to reproduce the Conda channel under `docs` and the collection ZIP under `dist`. The build refuses to replace a published package with different bytes at the same version and build number. To test installed projects, run `python scripts/test_installs.py PREFIX`, where `PREFIX` contains the installed `share/blyx` directory and `blyxc` is on PATH. To check one package, append `--package moments`.
 
