@@ -124,7 +124,7 @@ def registry_project(record, registry_commit, cache):
             or not re.fullmatch(r"[0-9a-f]{40}", registry_commit)
             or not re.fullmatch(r"[0-9a-f]{40}", record["commit"])
             or not re.fullmatch(r"[A-Za-z_][A-Za-z0-9_]*", record["module"])
-            or record["kind"] != "framework"):
+            or record["kind"] not in ("framework", "library")):
         raise ValueError(f"Invalid Nest release pin for {slug}")
     archive = cache / (expected_digest + ".zip")
     source_url = f"https://raw.githubusercontent.com/Rahulchaube1/blyx-nest/{registry_commit}/archives/{slug}/{version}.zip"
@@ -147,7 +147,9 @@ def registry_project(record, registry_commit, cache):
             if path.startswith(vendor) and "/" not in path[len(vendor):] and path[len(vendor):].startswith("LICENSE"):
                 licenses["info/licenses/" + path[len(vendor):]] = body
     module = record["module"] + ".blyx"
-    required = ("main.blyx", "expected.txt", vendor + module, vendor + "verify_install.blyx")
+    required = ["main.blyx", "expected.txt", vendor + module]
+    if record["kind"] == "framework":
+        required.append(vendor + "verify_install.blyx")
     if not licenses or any(prefix + name not in payload for name in required):
         raise ValueError(f"Unusable Nest project {slug}@{version}")
     source = {key: record[key] for key in ("commit", "repository", "sourceDir") if key in record}

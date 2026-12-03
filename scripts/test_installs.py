@@ -24,11 +24,18 @@ def test(prefix, compiler, catalog, names):
         if result.returncode or result.stdout != expected:
             raise ValueError(f"{slug} failed its example\n{result.stderr}\nExpected {expected!r}, got {result.stdout!r}")
         check = vendor / "verify_install.blyx"
-        if package.get("archiveSha256"):
+        if package["kind"] == "framework" and package.get("archiveSha256"):
             checked = subprocess.run([compiler, "native-run", str(check.relative_to(project))], cwd=project,
                                      capture_output=True, text=True, encoding="utf-8", timeout=120)
             if checked.returncode or checked.stdout != f"{slug}: installation checks passed\n" or checked.stderr:
                 raise ValueError(f"{slug} failed its installed verifier\n{checked.stdout}\n{checked.stderr}")
+            batch = vendor / "batch_example.blyx"
+            if batch.is_file():
+                checked = subprocess.run([compiler, "native-run", str(batch.relative_to(project))], cwd=project,
+                                         capture_output=True, text=True, encoding="utf-8", timeout=120)
+                reference = batch.with_suffix(".expected.txt").read_text(encoding="utf-8")
+                if checked.returncode or checked.stdout != reference:
+                    raise ValueError(f"{slug} failed its installed batch example\n{checked.stderr}")
         if n % 25 == 0 or n == len(selected):
             print(f"Passed {n}/{len(selected)} installed Blyx examples", flush=True)
 

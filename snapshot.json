@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.02",
+  "version": "2026.12.03",
   "catalog_commit": "1598fd76c7c99b179884e09f43fa374072c7b1af",
   "build_numbers": {},
   "submodules": {
@@ -15,5 +15,5 @@
     }
   },
   "compiler": "0.2.3",
-  "nest_commit": "332a3e047f199a6e90765066dbd782b7108f2b08"
+  "nest_commit": "341f7d9f26a117dd5c225bc3f66743081f62ba34"
 }

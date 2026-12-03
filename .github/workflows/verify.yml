@@ -25,6 +25,7 @@ jobs:
         run: |
           git diff --exit-code -- docs
           test -z "$(git ls-files --others --exclude-standard -- docs)"
+          cmp docs/SHA256SUMS dist/SHA256SUMS
           python3 - <<'PY'
           import hashlib
           from pathlib import Path

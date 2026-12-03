@@ -20,7 +20,7 @@
   <main>
     <a href="https://www.blyx-lang.space/">Blyx</a>
     <h1>Blyx source packages</h1>
-    <p>The 2026.12.02 collection includes 215 frameworks and 107 libraries. Install any one in a Conda environment. Each project includes its Blyx source, a worked example and the expected output.</p>
+    <p>The 2026.12.03 collection includes 215 frameworks and 209 libraries. Install any one in a Conda environment. Each project includes its Blyx source, a worked example and the expected output.</p>
     <nav aria-label="Blyx packages">
       <a href="https://www.blyx-lang.space/frameworks">Browse frameworks</a>
       <a href="https://www.blyx-lang.space/libraries">Browse libraries</a>
@@ -33,7 +33,9 @@
     <a href="https://github.com/Rahulchaube1/blyx-packages#install-individual-packages">Installation guide</a>
     <h2>Check a framework installation</h2>
     <p>Each framework includes a Blyx program that exercises its installed modules. For BlyxTorch, add <code>blyxtorch</code> to the environment and run <code>share/blyx/blyxtorch/vendor/blyxtorch/verify_install.blyx</code> with <code>blyxc native-run</code>. The program reports the first failing check and exits with a nonzero status on failure.</p>
-    <footer><a href="catalog.json">Package catalog JSON</a><a href="noarch/repodata.json">Conda index</a><a href="https://github.com/Rahulchaube1/blyx-packages/issues">Report a packaging issue</a></footer>
+    <h2>Try a batch operation</h2>
+    <p>Each framework includes a second runnable program. Look for <code>batch_example.blyx</code> beside the installed module and compare its output with <code>batch_example.expected.txt</code>. <a href="https://nest.blyx-lang.space/packages/blyxtorch.html#batch">See the BlyxTorch example</a>.</p>
+    <footer><a href="catalog.json">Package catalog JSON</a><a href="noarch/repodata.json">Conda index</a><a href="SHA256SUMS">SHA-256 checksums</a><a href="https://github.com/Rahulchaube1/blyx-packages/issues">Report a packaging issue</a></footer>
   </main>
 </body>
 </html>
