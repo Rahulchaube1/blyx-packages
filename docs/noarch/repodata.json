@@ -48,6 +48,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-accessible-images-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "c7316203047f08da71e0f52842f1f874",
+      "name": "blyx-accessible-images",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "44e35f344f8884d4dcd08d719ab1980e68a5b0a3ef156e82c11b9bca293215b5",
+      "size": 39284,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-ackprefix-0.1.0-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -153,6 +168,21 @@
       "subdir": "noarch",
       "version": "0.3.0"
     },
+    "blyx-albatross-0.4.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "69e1a335ca8ab02bde13569419701ecf",
+      "name": "blyx-albatross",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "88e40011bac788713e8d010b51c44896cb2631dca12e401df7b3fce1865e4ed3",
+      "size": 51596,
+      "subdir": "noarch",
+      "version": "0.4.0"
+    },
     "blyx-alias-cutover-0.1.3-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -182,6 +212,21 @@
       "size": 33061,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-alias-cutover-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "e87c549706b2e3c2d4ba694121927f97",
+      "name": "blyx-alias-cutover",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "05699f8222710683b0a2a1e348a3ee560cab15f1a931e98efa5eaca2996171fe",
+      "size": 34460,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-allowfields-0.1.0-0.tar.bz2": {
       "arch": null,
@@ -243,6 +288,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-animation-scrub-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "3771e5fc0e8c5bf34a2027facfe91e0c",
+      "name": "blyx-animation-scrub",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "a6afedc9667b2330898b95caa1148cf4f7802ad3b24f0f5dc5db2cbfb421193f",
+      "size": 49733,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-annotation-budget-0.1.3-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -272,6 +332,21 @@
       "size": 51298,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-annotation-budget-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "35165212f5c2c28a294764878e9a55dc",
+      "name": "blyx-annotation-budget",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "f6b7591099f0b85f91e8b998f4bf2c292a78c9491efc2d2c1eeecb2c05a66dab",
+      "size": 52791,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-archive-verify-0.1.3-0.tar.bz2": {
       "arch": null,
@@ -303,6 +378,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-archive-verify-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "fd8ccfd3835ace81dbdcc7e085c976e4",
+      "name": "blyx-archive-verify",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "f4fdc4e7955bded9ba663b2a200adf708b396aa61bb720db7e5e70c0d9580eaa",
+      "size": 55866,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-artifact-promote-0.1.3-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -332,6 +422,21 @@
       "size": 39756,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-artifact-promote-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "dfa163f3c3cb07e86138dabb3a65b56c",
+      "name": "blyx-artifact-promote",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "c9732b60492a1231fa112d600439e6cbb3f9a9713576dea9eca99711f97a679e",
+      "size": 41059,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-aspectfit-0.1.0-0.tar.bz2": {
       "arch": null,
@@ -408,6 +513,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-auction-close-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "0ab9969cd4ff7a5f2eab2f7ceca4c334",
+      "name": "blyx-auction-close",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "676b8ac3c438d9aa3b95751012f3df040a7503af5c891b35e43345d08ef00db4",
+      "size": 46529,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-audio-preroll-0.1.3-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -437,6 +557,21 @@
       "size": 33025,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-audio-preroll-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "07bf0cb4a18e865b910ceb01786332df",
+      "name": "blyx-audio-preroll",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "9904c7d6d89677009c3cefba54bd65aaf03401cc4e986e12d7baea8b7e134dbd",
+      "size": 34360,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-auditgaps-0.1.0-0.tar.bz2": {
       "arch": null,
@@ -498,6 +633,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-avocet-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "5aecbdbb63ee979e03789a494c5f5238",
+      "name": "blyx-avocet",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "cdcd0420c57e637635322514fdfce3f2dd11a600c977b3149b5b819a498e9165",
+      "size": 48160,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-axisrange-0.1.0-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -542,6 +692,21 @@
       "size": 52948,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-backorder-fill-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "6683eb386b7940da185e9ab01c6a895f",
+      "name": "blyx-backorder-fill",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "b56e6bc7344495a46fc97637599b121260a94a2af5e9ec84ed8d1592424cf707",
+      "size": 54350,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-backtest-0.1.1-0.tar.bz2": {
       "arch": null,
@@ -588,6 +753,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-backtest-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "f492275be319965a3beddc49560bbdb9",
+      "name": "blyx-backtest",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "ba4ec9a36e994f5573a925dd615ab53eef6952baa88f9a3340cc4051c53164de",
+      "size": 54735,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-backup-chain-0.1.3-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -617,6 +797,21 @@
       "size": 51948,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-backup-chain-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "fa059c54c87feaa2c9d13bdf19c5a966",
+      "name": "blyx-backup-chain",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "884f3bd9bfd1478b44b9364259bc5b33347f1f9b9496312e267b9bc847a2d16c",
+      "size": 53399,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-balance-index-0.1.1-0.tar.bz2": {
       "arch": null,
@@ -692,6 +887,21 @@
       "size": 59941,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-barnowl-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "1b5fa1a0292fc621e610e280b67bbfca",
+      "name": "blyx-barnowl",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "4353e8d16612ecff1d550ddb5709ea6804a44179e7559e3034753c9e47ec41b4",
+      "size": 61447,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-base64-size-0.1.1-0.tar.bz2": {
       "arch": null,
@@ -828,6 +1038,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-bittern-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "8ad4100357ee5401dba316958a72c5ce",
+      "name": "blyx-bittern",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "3174e03846189fe0fb4893a6e04ce8f4b32850e9855164bc7ce0138d4d8ba46e",
+      "size": 51865,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-blackbird-0.1.0-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -872,6 +1097,21 @@
       "size": 54103,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-blackbird-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "af313d2adcec2c67025275fdfa5cacd2",
+      "name": "blyx-blackbird",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "509801a9252b79adf85f55893ba618d8f01eaff29d71271ddcc74059970a673e",
+      "size": 55575,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-blockspan-0.1.0-0.tar.bz2": {
       "arch": null,
@@ -932,6 +1172,21 @@
       "size": 57135,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-bowerbird-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "847e2f3b55583cf752be46bfe2c0d0b4",
+      "name": "blyx-bowerbird",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "272a0ef214809f5574f0a693df858f50e975298d00a14203eba624b133962fdc",
+      "size": 58671,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-boxclip-0.1.0-0.tar.bz2": {
       "arch": null,
@@ -1023,6 +1278,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-breaker-probe-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "54f8305c8c3022ca8cd7a6df650e70f2",
+      "name": "blyx-breaker-probe",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "5e9c9537a005fefe8f33a8ec841d5f112f430a95c23a097756cd2db4cadd396b",
+      "size": 29470,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-buddy-order-0.1.1-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -1098,6 +1368,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-bulbul-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "689938f744d234625c6be230522d3b7d",
+      "name": "blyx-bulbul",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "919be095305ef0986696783ab255c1b94e20c1be8f2a66a15aa252df252d3adb",
+      "size": 49454,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-bunting-0.1.0-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -1142,6 +1427,21 @@
       "size": 55934,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-bunting-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "350858e6c02dcb6cfd5239ed94061e6e",
+      "name": "blyx-bunting",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "098c498975d5269c5cf4b52a99c1473fe0d1b4cb30d1861e0a55ebddb9d19d9e",
+      "size": 57411,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-burst-backlog-0.1.1-0.tar.bz2": {
       "arch": null,
@@ -1248,6 +1548,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-canary-traffic-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "a4897e69d14b45dbfe27e4671ec03b11",
+      "name": "blyx-canary-traffic",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "a1b35efc87cc0dab481fbde66ff8f5269bd4a4a5cd87dca99bc8ac72c7489c55",
+      "size": 46163,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-caption-review-0.1.3-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -1277,6 +1592,21 @@
       "size": 33308,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-caption-review-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "64c25ec6894fa32af2b3e1d206ccbb1c",
+      "name": "blyx-caption-review",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "b600ebc4e0e60e4de83ddd3b74405752cc822709bf879ec12a1e0b807f485852",
+      "size": 34685,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-cart-discount-0.1.1-0.tar.bz2": {
       "arch": null,
@@ -1322,6 +1652,21 @@
       "size": 33990,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-cart-reserve-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "0da59a6939b10778f5fc8ffb7da4d009",
+      "name": "blyx-cart-reserve",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "a9563be19744b27bb73c7d9551c8e7a974697512d196f9e0e78aabcd3d55ac24",
+      "size": 35296,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-cash-rounding-0.1.1-0.tar.bz2": {
       "arch": null,
@@ -1443,6 +1788,21 @@
       "subdir": "noarch",
       "version": "0.3.0"
     },
+    "blyx-chaffinch-0.4.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "28d9db0be54c3afeecf12e6f38eb8a02",
+      "name": "blyx-chaffinch",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "ec54ecd30e0e916fe3ebc3597ad1876dd3a1458982c18e678a97ec2559894410",
+      "size": 57222,
+      "subdir": "noarch",
+      "version": "0.4.0"
+    },
     "blyx-chapter-lock-0.1.3-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -1472,6 +1832,21 @@
       "size": 63404,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-chapter-lock-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "e98124408758e92c3324c61c72ad3bfb",
+      "name": "blyx-chapter-lock",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "4bdcbec0dfb3c9671742d0f1c621a6e7884e2209e3986d34981041aa231dceae",
+      "size": 64801,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-charge-session-0.1.3-0.tar.bz2": {
       "arch": null,
@@ -1503,6 +1878,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-charge-session-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "153c04a0e8ee69cb23cc418f4e636092",
+      "name": "blyx-charge-session",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "936f07a89502b48734072ae658dcc33b08df6c900ef24ae6d0b4274aa2f05819",
+      "size": 54175,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-checkpoint-elect-0.1.3-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -1532,6 +1922,21 @@
       "size": 41628,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-checkpoint-elect-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "38a69cb87a8a32486d2123ddce6435e7",
+      "name": "blyx-checkpoint-elect",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "e605b454f33aa302ee3f68e56af52c45a1f32735def8eaacd6fb4321e806c2aa",
+      "size": 43025,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-chunkspan-0.1.0-0.tar.bz2": {
       "arch": null,
@@ -1683,6 +2088,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-comment-appeals-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "e3a72c94cafc895f2835af048cb7e9be",
+      "name": "blyx-comment-appeals",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "b9ba191108fb78d2b3e7130fcb0aad76c11278eb72c507771f8283ce048ab1b4",
+      "size": 89832,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-common-prefix-len-0.1.1-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -1727,6 +2147,21 @@
       "size": 38509,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-compaction-swap-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "3fb3954de39e4b0d255214afd2f30f43",
+      "name": "blyx-compaction-swap",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "bd028ace8a95f6441a0c4287f8ba5ea809ee35fe6337c288714abc864a5f2530",
+      "size": 39786,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-conformal-0.1.0-0.tar.bz2": {
       "arch": null,
@@ -1773,6 +2208,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-conformal-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "7aa620cc83606526c5da61f56478169e",
+      "name": "blyx-conformal",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "888fa849f37d6446ec0ab2d7f1496f61c1dd0af2478ceafbd3578641f685b25a",
+      "size": 74633,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-cormorant-0.1.0-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -1818,6 +2268,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-cormorant-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "d00df05f2985ba6126642cc7dc008366",
+      "name": "blyx-cormorant",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "72c9c85b257c394f752b84ae6a7d04df4934d189e887d787323db8dc1dca92dd",
+      "size": 63389,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-coupon-pool-0.1.3-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -1847,6 +2312,21 @@
       "size": 50195,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-coupon-pool-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "cf6eed42fa7f7fd0a4e685458cf95804",
+      "name": "blyx-coupon-pool",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "02ed574666836bba608b463a35085f0ce8fba591bf31a479e7d1e41a36663734",
+      "size": 51646,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-coverage-minutes-0.1.1-0.tar.bz2": {
       "arch": null,
@@ -1892,6 +2372,21 @@
       "size": 62513,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-crs-handoff-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "b81a6049d81671039df058435a39cd3f",
+      "name": "blyx-crs-handoff",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "65020b0197ed95a0a0c1ff412584480f51ee5a8e7b724fa4f7e9c4d4badef0c4",
+      "size": 63943,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-cueoverlap-0.1.0-0.tar.bz2": {
       "arch": null,
@@ -1953,6 +2448,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-curlew-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "aa91d5122dc2be370d0bf0b48649d4f9",
+      "name": "blyx-curlew",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "eed98e61e0d1e32ac44ffef5aeb3620fcb39666d8f87364449156d18e1275d3a",
+      "size": 60025,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-cusum-0.1.0-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -1997,6 +2507,21 @@
       "size": 43454,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-cycle-count-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "9dde92a22ebdf10f2289df27c168b2d0",
+      "name": "blyx-cycle-count",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "9ae947b0cb8a6a1236c7298382269f2ca160818174d639f0fb13fbfa616e82e8",
+      "size": 44751,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-dagorder-0.1.0-0.tar.bz2": {
       "arch": null,
@@ -2043,6 +2568,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-dark-frame-stack-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "2f3312a3fc18ba6182c20a1adc24d0f5",
+      "name": "blyx-dark-frame-stack",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "a77da803174c514d8eedc0bf982756f29c2f628b9c2ba4267b94a8f7dd43badf",
+      "size": 50461,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-deadletter-replay-0.1.3-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -2072,6 +2612,21 @@
       "size": 38272,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-deadletter-replay-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "73eb9313b37a46b264038c69dba20701",
+      "name": "blyx-deadletter-replay",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "dd001830ea2fbc6d9c5d8945fb89de072416355a472e8512def667b6e5e06857",
+      "size": 39755,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-deadline-miss-count-0.1.1-0.tar.bz2": {
       "arch": null,
@@ -2133,6 +2688,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-device-pairing-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "e28a2c298d0eef76233fec2705a20dc5",
+      "name": "blyx-device-pairing",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "b000e89216e21cef0b8d895c8163c2e91c622f61347da9b66f45f2a0bd945ea2",
+      "size": 52017,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-dipper-0.1.0-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -2178,6 +2748,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-dipper-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "7374d834dfd0931b74fc2841ef941982",
+      "name": "blyx-dipper",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "63fa611b170f347b5176bf3f4be9cbe1a3fb7b45f46b10c3f9f8cbecbf2ec1e1",
+      "size": 51673,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-dispatch-manifest-0.1.3-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -2207,6 +2792,21 @@
       "size": 45666,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-dispatch-manifest-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "a2b40c93f828d2a4e0d4ae3be4fba055",
+      "name": "blyx-dispatch-manifest",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "c03bf37e5f0458c4ce33d6489fa3e7523d668b1ae8fa086ab03c97241f7613bd",
+      "size": 47069,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-distill-cache-0.1.3-0.tar.bz2": {
       "arch": null,
@@ -2238,6 +2838,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-distill-cache-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "ec04d10155c92c9c48cbd3a54e8ebedf",
+      "name": "blyx-distill-cache",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "237e877b7a46a7e4667cff235534a52dfb086badeb03d0bdc7af6da7e7fbe7a9",
+      "size": 63043,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-dock-appointments-0.1.3-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -2267,6 +2882,21 @@
       "size": 37131,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-dock-appointments-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "7ab901adebdc35893a3e36a1ed6d1f4d",
+      "name": "blyx-dock-appointments",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "1e6e153407757e625f29fbc1b0c88fac22e0778357d578fc65bd1fee77b822d4",
+      "size": 38507,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-dominance-0.1.0-0.tar.bz2": {
       "arch": null,
@@ -2328,6 +2958,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-drag-capture-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "7029a05e1bdf7776eafab462b7941543",
+      "name": "blyx-drag-capture",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "38e4b7ccaa4b2e7872424a3dba416eae1f608052f22ea85c181727d6ee49168c",
+      "size": 48533,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-drain-workers-0.1.3-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -2357,6 +3002,21 @@
       "size": 53360,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-drain-workers-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "bccbf1486319bc9a385b237f2eff81f4",
+      "name": "blyx-drain-workers",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "127168828ebd811fc9c2a1d055b53bbb9e2b8126e0afbcd799d99817b4275457",
+      "size": 54785,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-drawdepth-0.1.0-0.tar.bz2": {
       "arch": null,
@@ -2418,6 +3078,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-dunlin-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "098655583ddabe8aff6d09df99fa6607",
+      "name": "blyx-dunlin",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "1168aa32d62183b99f28b8f2bf84359125baab7362a1710e31bffc34265f39a4",
+      "size": 51670,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-ean13-digit-0.1.1-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -2462,6 +3137,21 @@
       "size": 45764,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-early-plateau-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "7d1455297ab73c9ba5bde2e15515ae6f",
+      "name": "blyx-early-plateau",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "6b3d2f7e87bfe4ca78fb50fc69557b50989e0d190bd6357dc8e279ec38355bcb",
+      "size": 47162,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-edgeaudit-0.1.0-0.tar.bz2": {
       "arch": null,
@@ -2508,6 +3198,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-edit-lease-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "6c6a899f3fe2bb08d0a8f90fad2ee9bf",
+      "name": "blyx-edit-lease",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "9f3b8db2c7c8bdbb128fc368bcace607b60bfb1dde71a16b39513774e0716f7b",
+      "size": 39236,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-edition-review-0.1.3-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -2537,6 +3242,21 @@
       "size": 36886,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-edition-review-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "59041ea45c406bf31eeb3c902988f9f1",
+      "name": "blyx-edition-review",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "bc5d58bb2ef8fb1c5df5da74db42e125ac73a81196f8e5e852cfeaf551024434",
+      "size": 38242,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-egret-0.1.0-0.tar.bz2": {
       "arch": null,
@@ -2583,6 +3303,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-egret-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "9f42462ccd0a6dec13e6b7bf430fb8a0",
+      "name": "blyx-egret",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "56593482db7746ea1ee5d32ec13333de3d4e49f21e275d5917c11d335a9b4208",
+      "size": 57668,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-embargo-clock-0.1.3-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -2613,6 +3348,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-embargo-clock-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "51f51a4045acaf2801ce23e98fa2e37b",
+      "name": "blyx-embargo-clock",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "3c392362abca867d753ba9a9e9767486eb8afd5c0da9281d3c385b3763d74092",
+      "size": 44794,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-embedding-reindex-0.1.3-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -2642,6 +3392,21 @@
       "size": 57971,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-embedding-reindex-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "73c9fb70afa71801ecde884432927f58",
+      "name": "blyx-embedding-reindex",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "10295f02fc842b9c785aaf5409e4c60019842952ae223ed17dc1dcaf9dd3f604",
+      "size": 59390,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-euclid-gcd-0.1.1-0.tar.bz2": {
       "arch": null,
@@ -2718,6 +3483,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-exchange-stock-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "d81b87e784be119862f3c6324f78eac5",
+      "name": "blyx-exchange-stock",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "b438483256c115fe8491577525b504f7d3d9e33203eb539885efcada07005b75",
+      "size": 42607,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-exitpolicy-0.1.0-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -2778,6 +3558,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-fantail-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "d786a06a0ad8413abfa526c05fb564e5",
+      "name": "blyx-fantail",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "17385978f65959c918b4583365203ad7b9f15826a9322880fc5bf60640bd9f54",
+      "size": 68423,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-fd-adadelta-step-0.1.2-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -2807,6 +3602,21 @@
       "size": 58009,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-fd-adadelta-step-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "5756df7dcbf2bed1536aede626e8ead4",
+      "name": "blyx-fd-adadelta-step",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "aa8d38c1339e54a2b7370a001e91f3b5b2fb1a45b523542728fd0f4d55204a92",
+      "size": 59119,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-fd-adagrad-step-0.1.2-0.tar.bz2": {
       "arch": null,
@@ -2838,6 +3648,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-fd-adagrad-step-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "a9ace37f7096f367c0da5f18a69a45ec",
+      "name": "blyx-fd-adagrad-step",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "55b244b43d7811ab9f5c41b154d1cdc7989e729f2f228825393e67c1572ef415",
+      "size": 53486,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-fd-adamw-step-0.1.2-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -2867,6 +3692,21 @@
       "size": 36447,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-fd-adamw-step-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "c81f9438de0966a41c6977b2c25eb6b9",
+      "name": "blyx-fd-adamw-step",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "f04d96c92f4ec9f13050359a2b119e7d3b267acfcb9edb4665676b7822de9a6a",
+      "size": 37602,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-fd-adaptive-clip-0.1.2-0.tar.bz2": {
       "arch": null,
@@ -2898,6 +3738,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-fd-adaptive-clip-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "232dd1a3b777e9fd39f720a2ab6e1570",
+      "name": "blyx-fd-adaptive-clip",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "96cf5821ad983bd8b18a33fb6c069aa20d896ab26aa9f7d0cd692ae57d6eaedd",
+      "size": 57815,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-fd-affine-quantize-0.1.2-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -2927,6 +3782,21 @@
       "size": 40494,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-fd-affine-quantize-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "84255cc21723e0cb5da7630383fb220d",
+      "name": "blyx-fd-affine-quantize",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "f372a1a4d557a838e5f3e7782a08781d8b3ad83e54b25d5b7417fc39f8bf40dc",
+      "size": 41538,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-fd-amsgrad-step-0.1.2-0.tar.bz2": {
       "arch": null,
@@ -2958,6 +3828,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-fd-amsgrad-step-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "4074375121755b11ce13e6f3a072f8ff",
+      "name": "blyx-fd-amsgrad-step",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "cff5a398af523a99204b908fe0747a21977fff07d150304f59c65604bc9498f5",
+      "size": 33510,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-fd-brier-fit-0.1.2-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -2987,6 +3872,21 @@
       "size": 46602,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-fd-brier-fit-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "dcc08501a2c91d9798a5f8ea13edeb4c",
+      "name": "blyx-fd-brier-fit",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "04be3830dbfc0be0175642b6fc6dda4f062b7150d166282c5df7aa0a6327898a",
+      "size": 47604,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-fd-cauchy-fit-0.1.2-0.tar.bz2": {
       "arch": null,
@@ -3018,6 +3918,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-fd-cauchy-fit-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "f6928ea17143ee3f23580c84b6f53c05",
+      "name": "blyx-fd-cauchy-fit",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "558c3e63d358dbbb420382eea50a8a1185a00a9e1b78852778de109b8dadfe7f",
+      "size": 49423,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-fd-centralize-grad-0.1.2-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -3047,6 +3962,21 @@
       "size": 54156,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-fd-centralize-grad-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "39d2374f292c4fc543985a8f711aaea7",
+      "name": "blyx-fd-centralize-grad",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "d0c414fbeaf2f8a24728710a74fa65f18e8392a1f2a2d9d6894dfce952a87845",
+      "size": 55222,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-fd-clip-row-grad-0.1.2-0.tar.bz2": {
       "arch": null,
@@ -3078,6 +4008,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-fd-clip-row-grad-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "cb2a07d2dc1120b590fe43ea008e87f4",
+      "name": "blyx-fd-clip-row-grad",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "bb9cab44ed0c99db7d90be09cfc2b15ad281c3a23f830445e7b29ab219684d4d",
+      "size": 48558,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-fd-cosine-fit-0.1.2-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -3107,6 +4052,21 @@
       "size": 54303,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-fd-cosine-fit-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "4b4e3c86789c15b300342e58547e0932",
+      "name": "blyx-fd-cosine-fit",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "c37dba4be17cd66f46ce0da95991bef099ea8aed071b9e4f1b7509f098932184",
+      "size": 55437,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-fd-dice-fit-0.1.2-0.tar.bz2": {
       "arch": null,
@@ -3138,6 +4098,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-fd-dice-fit-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "613e04b077832bcc305e1657522727ac",
+      "name": "blyx-fd-dice-fit",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "a0bab5097da47fc75b30c6418d7a65ca6c6dd79fb6dec2e671e0114fe550a02f",
+      "size": 47986,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-fd-error-feedback-0.1.2-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -3167,6 +4142,21 @@
       "size": 41402,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-fd-error-feedback-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "f84e1dee193fac15fb7bff33ef33bd2a",
+      "name": "blyx-fd-error-feedback",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "6c8ccf60684179775fdda8325e6a36cd317db07a781a19d7e8a9aa79c37e6a10",
+      "size": 42456,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-fd-geglu-backward-0.1.2-0.tar.bz2": {
       "arch": null,
@@ -3198,6 +4188,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-fd-geglu-backward-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "4acb0653d06bc95a3b64b5c38ce93cb0",
+      "name": "blyx-fd-geglu-backward",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "eca5d5befea6df07a51042a3b8debd9d9b8b35138f9d278680277e0beb9ebbd5",
+      "size": 38823,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-fd-glu-backward-0.1.2-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -3227,6 +4232,21 @@
       "size": 44018,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-fd-glu-backward-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "b88139708e4200e49e1c5d73d91f9203",
+      "name": "blyx-fd-glu-backward",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "02b1712cf206ed6da77b3207f3a28a10a7ec803674b7d192f484500c295a0300",
+      "size": 45083,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-fd-gradient-conflict-0.1.2-0.tar.bz2": {
       "arch": null,
@@ -3258,6 +4278,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-fd-gradient-conflict-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "5822c5a2ae9b07f798a56aa62f8e9060",
+      "name": "blyx-fd-gradient-conflict",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "25299c9423330df58a54e97b102b51ef87f0c362abfcc7fe8abde0223cd43384",
+      "size": 66669,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-fd-guidance-mix-0.1.2-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -3287,6 +4322,21 @@
       "size": 38713,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-fd-guidance-mix-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "1692ada4870ba552f52479cfddbd460c",
+      "name": "blyx-fd-guidance-mix",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "87bd69f42527f918bd75b3722dfbee08aebd4beb90a947150d25da7944536608",
+      "size": 39802,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-fd-huber-fit-0.1.2-0.tar.bz2": {
       "arch": null,
@@ -3318,6 +4368,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-fd-huber-fit-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "b512a29ad9389c9cfee61d84353a3030",
+      "name": "blyx-fd-huber-fit",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "641d4da4dd046614f032daae09849bce377d1de89a9e5d0735c857b30dccd141",
+      "size": 57796,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-fd-int8-roundtrip-0.1.2-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -3347,6 +4412,21 @@
       "size": 51008,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-fd-int8-roundtrip-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "fe13a6a999bd0ed0cfd04c178b851f25",
+      "name": "blyx-fd-int8-roundtrip",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "a72e7cfcc6b9edad8605aa68b7927b6c8baa7baa614d6bcb0ce8db7cf978f597",
+      "size": 52108,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-fd-lars-step-0.1.2-0.tar.bz2": {
       "arch": null,
@@ -3378,6 +4458,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-fd-lars-step-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "2b652428eca897f4f55d9bf43d6add30",
+      "name": "blyx-fd-lars-step",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "363d8016ef0290933f9a4fc2f19de310adf3bc164463379592d747826e42931c",
+      "size": 34433,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-fd-layernorm-backward-0.1.2-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -3407,6 +4502,21 @@
       "size": 54344,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-fd-layernorm-backward-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "25d26ffb31f67c38694678b1af7aa910",
+      "name": "blyx-fd-layernorm-backward",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "6b709db24f96c77a23f4b52b017f85e3e551cb47f12b695e845f9f49a94d42d1",
+      "size": 55415,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-fd-lion-step-0.1.2-0.tar.bz2": {
       "arch": null,
@@ -3438,6 +4548,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-fd-lion-step-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "8512b2841e35279352bc60ccd5dd5959",
+      "name": "blyx-fd-lion-step",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "4bcbca4a88b4417e83f0032c61c71643c2eb115778bd06f08d17140e0e7b52f9",
+      "size": 43221,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-fd-listwise-fit-0.1.2-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -3467,6 +4592,21 @@
       "size": 38256,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-fd-listwise-fit-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "b46277eaf994e96c8583beeecb6e75be",
+      "name": "blyx-fd-listwise-fit",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "23a74aaa7b7afb3eb8e48877a7092741442793744c12b747b74d1bc4d9f765a2",
+      "size": 39370,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-fd-log-cosh-0.1.2-0.tar.bz2": {
       "arch": null,
@@ -3498,6 +4638,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-fd-log-cosh-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "60a3c719ba2f91eae8a1df55ef4dbcb2",
+      "name": "blyx-fd-log-cosh",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "a6d56ef196a44c85ace4c80c062bedf3d680bc672815132b45a2d5256de74ac8",
+      "size": 45864,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-fd-logistic-loss-0.1.2-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -3527,6 +4682,21 @@
       "size": 36880,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-fd-logistic-loss-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "9d0b899e67d231d4fb5bee5ef1b70090",
+      "name": "blyx-fd-logistic-loss",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "f7e9673c852a808cf56b847c4a903cf852ff382a713e686dbe2946e0385d98b5",
+      "size": 38133,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-fd-logit-ensemble-0.1.2-0.tar.bz2": {
       "arch": null,
@@ -3558,6 +4728,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-fd-logit-ensemble-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "6c0a3b33f8b793dcc4a460e8bb2b5075",
+      "name": "blyx-fd-logit-ensemble",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "96b484dfde752a698f091c1f76ca4219706f78f67f20b070738c63a71067399f",
+      "size": 48093,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-fd-logsoftmax-backward-0.1.2-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -3587,6 +4772,21 @@
       "size": 49986,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-fd-logsoftmax-backward-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "6b56096368fda6e3ca051c374ac59062",
+      "name": "blyx-fd-logsoftmax-backward",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "2920da5d21133f452d2bab1459a5db72aa6e1f15db728d0e8040a90f292a1f47",
+      "size": 51122,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-fd-lookahead-sync-0.1.2-0.tar.bz2": {
       "arch": null,
@@ -3618,6 +4818,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-fd-lookahead-sync-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "102b9425c531e0827a3b78fddce481ad",
+      "name": "blyx-fd-lookahead-sync",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "c884ee76b6d3ebe516adf02d44d5149f656239a210bfe2fca9d8a7104401e61c",
+      "size": 48438,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-fd-masked-attention-0.1.2-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -3647,6 +4862,21 @@
       "size": 50102,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-fd-masked-attention-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "e377ec481241a41b682b1593f4181aeb",
+      "name": "blyx-fd-masked-attention",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "d9fc7adade089fc6a5e4efd016a7e20824c2be6ccf558a97d97ec21ff0b0e8ce",
+      "size": 51133,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-fd-momentum-step-0.1.2-0.tar.bz2": {
       "arch": null,
@@ -3678,6 +4908,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-fd-momentum-step-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "a2531403ab208a01b6d405dd1fd1026b",
+      "name": "blyx-fd-momentum-step",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "7030e03f7064c0b0dd0272985d2e7ecbbdb2f13006cae54bbde1ebba248daac4",
+      "size": 48384,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-fd-nesterov-step-0.1.2-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -3707,6 +4952,21 @@
       "size": 43373,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-fd-nesterov-step-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "b856f10ac3fa96b7c7e3c07de987552a",
+      "name": "blyx-fd-nesterov-step",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "73ddc647ab2a047129c9ae641fe6a4b3bae2db6a633f7488731022a0ed9d3a6f",
+      "size": 44399,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-fd-pairwise-rank-0.1.2-0.tar.bz2": {
       "arch": null,
@@ -3738,6 +4998,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-fd-pairwise-rank-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "23ca6e9d3420eb3b28b209f5e455ae4a",
+      "name": "blyx-fd-pairwise-rank",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "2923db5471ec8ea3609796e3e466b29f9f0de868a9cd280405615367279c9334",
+      "size": 36929,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-fd-poisson-fit-0.1.2-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -3767,6 +5042,21 @@
       "size": 56127,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-fd-poisson-fit-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "e43cb8e141cb00bc895f8708d550f931",
+      "name": "blyx-fd-poisson-fit",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "4069f38b306aa7b1bfd37d55eaaa72d6857b6e58bc653fa7d9b2a31d344f6d7b",
+      "size": 57252,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-fd-policy-ratio-0.1.2-0.tar.bz2": {
       "arch": null,
@@ -3798,6 +5088,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-fd-policy-ratio-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "16fb768ec19d903fb045105be215f8bf",
+      "name": "blyx-fd-policy-ratio",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "1177187f3579c035817ac40f22f0ef72a9213d2855d0e9a1572ce5e65863446a",
+      "size": 48925,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-fd-preference-dpo-0.1.2-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -3827,6 +5132,21 @@
       "size": 36845,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-fd-preference-dpo-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "ab40b7ad3c84555b4b83c636f8785bbb",
+      "name": "blyx-fd-preference-dpo",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "bf472a61d64ec6d92c6c82a3a1e4e476a29bd721701b01fa7a6ced3d26fd0161",
+      "size": 37913,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-fd-pseudo-huber-0.1.2-0.tar.bz2": {
       "arch": null,
@@ -3858,6 +5178,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-fd-pseudo-huber-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "04b52eba3aeca65f8481d67a84a2d809",
+      "name": "blyx-fd-pseudo-huber",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "563b0d29a4b98135d7b32492b8a966f93b5c3c04fbe9ad5a2eb16564401be1f4",
+      "size": 33914,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-fd-quantile-fit-0.1.2-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -3887,6 +5222,21 @@
       "size": 45407,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-fd-quantile-fit-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "243293ae38b8410b9daee5b880faa3e4",
+      "name": "blyx-fd-quantile-fit",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "bb884be12381de98545c6c19f6e0dfba844586a4d7a419b47b83efa166f2c025",
+      "size": 46383,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-fd-reglu-backward-0.1.2-0.tar.bz2": {
       "arch": null,
@@ -3918,6 +5268,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-fd-reglu-backward-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "9354f7214bacda55ef1d0ef99788b968",
+      "name": "blyx-fd-reglu-backward",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "fa841428fc057b90fb708be26db3c23de4b289fc9be8761ec00e09d4e1e11bc2",
+      "size": 54028,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-fd-residual-rms-0.1.2-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -3947,6 +5312,21 @@
       "size": 46869,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-fd-residual-rms-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "6909c39d6774c1bfa82806f9ebeaabcd",
+      "name": "blyx-fd-residual-rms",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "eb1e0707edef851a4cac8fa54b032012e3bbfc5597815db1b9ec17176667cb60",
+      "size": 47971,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-fd-rmsnorm-backward-0.1.2-0.tar.bz2": {
       "arch": null,
@@ -3978,6 +5358,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-fd-rmsnorm-backward-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "b09f94e4f74e77119b3efb15432605cf",
+      "name": "blyx-fd-rmsnorm-backward",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "1b440db84167ba641b8d471a3a108bea6e279f368e1c5732004f6bbb1f04cc80",
+      "size": 74325,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-fd-rmsprop-step-0.1.2-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -4007,6 +5402,21 @@
       "size": 46050,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-fd-rmsprop-step-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "8dfc9462377b4e70c080bb7a79a5622e",
+      "name": "blyx-fd-rmsprop-step",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "1a758a8f2b866cb4bac0dac7d6c3b1358cf14729bee2ecbb67fad2dd42d2d84a",
+      "size": 47038,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-fd-rope-pairs-0.1.2-0.tar.bz2": {
       "arch": null,
@@ -4038,6 +5448,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-fd-rope-pairs-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "eb956e244cba5cf1cfdfb9db08ad94d3",
+      "name": "blyx-fd-rope-pairs",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "87d59a158ac605fd4d97afb7b5ffbc85da8fcc4222b2ef3360ab32e61db422d9",
+      "size": 44937,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-fd-softmax-backward-0.1.2-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -4067,6 +5492,21 @@
       "size": 34643,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-fd-softmax-backward-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "abf45f913ff4edb2d0e91d8eefd0988c",
+      "name": "blyx-fd-softmax-backward",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "e156f54ce18982d80f43fb4191fdb9202234fad21bd37f5f7b4ac06487d4a760",
+      "size": 35664,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-fd-squared-hinge-0.1.2-0.tar.bz2": {
       "arch": null,
@@ -4098,6 +5538,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-fd-squared-hinge-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "823154af8d2e87c4d491134b00a7997b",
+      "name": "blyx-fd-squared-hinge",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "c544362820363d24a6e83cd2d6c60db8a9768f9b6d94496e9c5d9238ec7e5676",
+      "size": 54981,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-fd-swiglu-backward-0.1.2-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -4127,6 +5582,21 @@
       "size": 45113,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-fd-swiglu-backward-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "e97473f6aa6b07715cbd3e0ca562e963",
+      "name": "blyx-fd-swiglu-backward",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "e033a4f324149ba03597a8f22dd4768beca68ea8ebac801196e810745d80bc66",
+      "size": 46068,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-fd-teacher-ema-0.1.2-0.tar.bz2": {
       "arch": null,
@@ -4158,6 +5628,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-fd-teacher-ema-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "f09d372dac0daae264e600d9987dc829",
+      "name": "blyx-fd-teacher-ema",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "11555354134c808a863ae90d96c58331670cb092b10c4cd160c6101aa33ffc51",
+      "size": 47882,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-fd-teacher-fit-0.1.2-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -4187,6 +5672,21 @@
       "size": 37901,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-fd-teacher-fit-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "fe3028f4a138e04e50768dc070727bbe",
+      "name": "blyx-fd-teacher-fit",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "d0fc89603064b973e0d7340d861ca09267b77c56c6999dff49858b965ff43727",
+      "size": 38973,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-fd-ternary-compress-0.1.2-0.tar.bz2": {
       "arch": null,
@@ -4218,6 +5718,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-fd-ternary-compress-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "2b17f0884b77d562a2a27209ec10e5de",
+      "name": "blyx-fd-ternary-compress",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "ab6b59bdab185b1fa1a84e1d08f08f3edfbd748233511ed1d3cbe6347ef984de",
+      "size": 47601,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-fd-unit-embeddings-0.1.2-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -4247,6 +5762,21 @@
       "size": 41802,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-fd-unit-embeddings-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "d88f94376fcb57d1b164fcf219557311",
+      "name": "blyx-fd-unit-embeddings",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "16a1a553c83d0bfffa0ed8cdf63ec219297f8160ed1ee06ecc07cc2cd0df787f",
+      "size": 42913,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-fd-weighted-accumulation-0.1.2-0.tar.bz2": {
       "arch": null,
@@ -4278,6 +5808,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-fd-weighted-accumulation-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "825139a87bc1d41875e134bdc650dc7d",
+      "name": "blyx-fd-weighted-accumulation",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "bf8ac5f93ddcf7aad4a4c76164c87b628af80b44c7faa658a9f6cd30f6433aa0",
+      "size": 36069,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-feature-freeze-0.1.3-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -4307,6 +5852,21 @@
       "size": 76680,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-feature-freeze-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "a9a8b4969338a6f0883431162ae393e9",
+      "name": "blyx-feature-freeze",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "06d2975b84cf36e1d43b5e203c057077ee2c128e6c84c76756fec2b3bbe10741",
+      "size": 78009,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-fieldcost-0.1.0-0.tar.bz2": {
       "arch": null,
@@ -4413,6 +5973,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-flamingo-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "e40de3e5c564736bbefc5b62c99fa288",
+      "name": "blyx-flamingo",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "1160c5d6aca9545ba8d787b75bbdfe351e7ee2c28ce93e40f4314518a6922bbb",
+      "size": 58373,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-fletcher16-bytes-0.1.1-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -4488,6 +6063,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-focus-trap-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "255701cf9dd07f126e81279ef00a635a",
+      "name": "blyx-focus-trap",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "5fbdbe4bcf34975386f02b67f2f4f2047e3944ca9e0ecb22158311bf769a7501",
+      "size": 53598,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-fold-holdout-0.1.3-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -4518,6 +6108,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-fold-holdout-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "dc9cae186c115346a672d38dcbda80e6",
+      "name": "blyx-fold-holdout",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "ff57d6d93d9bcbf7c04a4d120a88d7b739a00b0f3a0fce63ad6d252658fb5689",
+      "size": 52331,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-footnote-bind-0.1.3-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -4547,6 +6152,21 @@
       "size": 47644,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-footnote-bind-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "701ca69373c1a0e346f3b2a69efba187",
+      "name": "blyx-footnote-bind",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "d805d5a112889e73b7856a2593f71ffeeac6cdcf27803becd9afa21468edb6f8",
+      "size": 49035,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-foreignmiss-0.1.0-0.tar.bz2": {
       "arch": null,
@@ -4592,6 +6212,21 @@
       "size": 53763,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-frame-reorder-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "b7fd0f7dff437852f33a50b85a98336d",
+      "name": "blyx-frame-reorder",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "a41326633a73828ad597ebb0badce718438c4edc330e94b84bc90c2071f7c9b7",
+      "size": 55243,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-framesignal-0.1.1-0.tar.bz2": {
       "arch": null,
@@ -4668,6 +6303,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-fulmar-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "27e3dcc69e99d2bffcf35d205fd3bc18",
+      "name": "blyx-fulmar",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "b21619c985d74a162d4d2f9bb569bb1ee9c128cfc205aff1bf4d8390ae46d175",
+      "size": 45381,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-game-rounds-0.1.3-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -4697,6 +6347,21 @@
       "size": 45402,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-game-rounds-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "08ec82d27e40c5dcee7e1eb321c6a6cd",
+      "name": "blyx-game-rounds",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "58da7d6c3de6ec01bff7b53441f1b35988cb8f10894fbe60f3daab903dc859b5",
+      "size": 46725,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-gaphold-0.1.1-0.tar.bz2": {
       "arch": null,
@@ -4743,6 +6408,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-gauge-hysteresis-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "97c9d0b758780380b8c2d5949bf17b0d",
+      "name": "blyx-gauge-hysteresis",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "e9c11044967b86d644691b6d7402fca988d75cb5420d52f159fe1342d71d94ff",
+      "size": 39111,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-geobounds-0.1.0-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -4788,6 +6468,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-gesture-hold-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "2de2ea98ecc3ccd96138d41a55a0dfa3",
+      "name": "blyx-gesture-hold",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "9413e4db58eebfd8cc26bf073f79a64f1a41d6547c308f0f2704beffa8f56a42",
+      "size": 51385,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-gift-balance-0.1.3-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -4817,6 +6512,21 @@
       "size": 43228,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-gift-balance-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "d1ec9976fcfef99ba0907d2b4d9ead71",
+      "name": "blyx-gift-balance",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "68ff6faaf4cb99bea0290e5b2a629de6d165fb86112490664118600cb39fe0f7",
+      "size": 44576,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-gini-impurity-0.1.1-0.tar.bz2": {
       "arch": null,
@@ -4862,6 +6572,21 @@
       "size": 40922,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-gradient-barrier-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "ed909321afe25bc13a4f71cb95b783af",
+      "name": "blyx-gradient-barrier",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "3e8df6b8202d91f3ed793c9ea87a49baabcb1abc7f44ae60d7046a18af546ac2",
+      "size": 42312,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-graphdegree-0.1.0-0.tar.bz2": {
       "arch": null,
@@ -4923,6 +6648,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-grebe-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "9804753dd9bc1c4850dda8b3a7767444",
+      "name": "blyx-grebe",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "00b524f403e1d72aadee70408635bc8df45ca17b4cca8e2e05dce17226f4c861",
+      "size": 50017,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-gregorianday-0.1.0-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -4982,6 +6722,21 @@
       "size": 72348,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-grid-resample-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "7407bc8f89e05d5227891d03fee1d05d",
+      "name": "blyx-grid-resample",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "fb5b28aa1a24ebab2c06fa78481138c68b36946526a695b7828d6e827a82076a",
+      "size": 73775,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-gridcover-0.1.0-0.tar.bz2": {
       "arch": null,
@@ -5058,6 +6813,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-harrier-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "12b52a53b538e19c600afe3dc0db5e28",
+      "name": "blyx-harrier",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "abd8cf718d4fc3aca27bbf26baa7bc0a6efcfb84f4112841fb39e1248c5d6b00",
+      "size": 50543,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-heldout-group-0.1.1-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -5117,6 +6887,21 @@
       "size": 54370,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-heron-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "3e0ed684f3c3f0f13e351b1ed6fc5755",
+      "name": "blyx-heron",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "4b04160ff9316bf7498512a75196e3beec9c0e1223fd1470a4e4f607ab648273",
+      "size": 55838,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-histquantile-0.1.0-0.tar.bz2": {
       "arch": null,
@@ -5178,6 +6963,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-hoopoe-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "3316da6592d266d140931d6c57655709",
+      "name": "blyx-hoopoe",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "ca9a718bca07567dfb386338cde51641cd25bc6107963d39949561097ef15926",
+      "size": 56088,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-horner-eval-0.1.1-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -5238,6 +7038,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-ibis-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "858bf9a127406203faf47f0501badef2",
+      "name": "blyx-ibis",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "e3892e16b2352a300d1f4776c294a6df9a015880b8ab7d90847d61173176001f",
+      "size": 55284,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-incident-silence-0.1.3-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -5267,6 +7082,21 @@
       "size": 52671,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-incident-silence-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "550c31b6d76bc30e939a10a485fd8e39",
+      "name": "blyx-incident-silence",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "5a03e4bc6e4d65bddc8bf637cc5d2272ed22f4a4fa4e0df9ed744bdb008144f7",
+      "size": 54106,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-indentsteps-0.1.0-0.tar.bz2": {
       "arch": null,
@@ -5313,6 +7143,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-inference-batch-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "7a6d45e4e0971d72c94819a4df9ff8c4",
+      "name": "blyx-inference-batch",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "18d121877712662abdb90a46f83e01d06ec75bc5b77c4888c1b6b136a8362670",
+      "size": 45661,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-inspection-lot-0.1.3-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -5342,6 +7187,21 @@
       "size": 79242,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-inspection-lot-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "1723946ce671fe48dd35ecf080607321",
+      "name": "blyx-inspection-lot",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "b3c09b709044d86c4dbd555a5de6fc5619b6727c5f8d6637b6a916eff6cf96f4",
+      "size": 80450,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-installment-piece-0.1.1-0.tar.bz2": {
       "arch": null,
@@ -5387,6 +7247,21 @@
       "size": 33912,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-instrument-zero-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "364510289395d4aa94217b2318abf9ae",
+      "name": "blyx-instrument-zero",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "d885e974e250c4c290007fd93ba3451a87af7276259a63193c8efd670a81f2aa",
+      "size": 35131,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-integer-sqrt-0.1.1-0.tar.bz2": {
       "arch": null,
@@ -5508,6 +7383,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-jacana-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "908661109a0b9d947d3f006e5fef01f9",
+      "name": "blyx-jacana",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "69673a424d9be81cf01fe83b98463b4740640d3f700ea7036f20954961cb5bfc",
+      "size": 47319,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-jittermean-0.1.0-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -5567,6 +7457,21 @@
       "size": 56391,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-kestrel-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "2ade7a25155e6fe66e59fa812b74705b",
+      "name": "blyx-kestrel",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "0a8ef9a20c04a866eb5e0ad282869335dd38f513e07548a3a6d5a183200846c5",
+      "size": 57846,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-keyduplicates-0.1.0-0.tar.bz2": {
       "arch": null,
@@ -5658,6 +7563,21 @@
       "subdir": "noarch",
       "version": "0.3.0"
     },
+    "blyx-kinglet-0.4.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "3b2b4e896d776229b3ae227f4084d9a3",
+      "name": "blyx-kinglet",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "abc5072eef937e7733a73f701466216c5cb3aa338d682ae6fe48734f59ab9f6d",
+      "size": 70244,
+      "subdir": "noarch",
+      "version": "0.4.0"
+    },
     "blyx-kit-assembly-0.1.3-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -5688,6 +7608,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-kit-assembly-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "ec5fcd7e9e43c34e8c6bb9d3189b0498",
+      "name": "blyx-kit-assembly",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "9a54670ef7ae30775e54006a3dd6f8cde694ee09b89ffb8911162cc8e47e7ac3",
+      "size": 54188,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-label-consensus-0.1.3-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -5717,6 +7652,21 @@
       "size": 45600,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-label-consensus-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "562a5134a448a01bbd5baba7cc9817bd",
+      "name": "blyx-label-consensus",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "4ba7a80c4154dbb48670650b109b11a7c77ac92de3fa5803b49fa67b2264b392",
+      "size": 46979,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-lag-product-0.1.1-0.tar.bz2": {
       "arch": null,
@@ -5778,6 +7728,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-lapwing-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "8735cb10c1f08f55a9277ed3caf8b2d3",
+      "name": "blyx-lapwing",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "13c2b915a2e8d32a0e192f0c7a4f27a8d361456f1c5fa1e61d99c48f9ca995cb",
+      "size": 53609,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-leaseclock-0.1.0-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -5822,6 +7787,21 @@
       "size": 57454,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-level-checkpoint-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "ab1bd8431cebac1b0466a7fd0c63b4e9",
+      "name": "blyx-level-checkpoint",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "7b2e39124819f8a612fd11081ca487ab2f7e5f5722b421b483841771e7fc52a9",
+      "size": 58898,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-lineamount-0.1.1-0.tar.bz2": {
       "arch": null,
@@ -5898,6 +7878,21 @@
       "subdir": "noarch",
       "version": "0.3.0"
     },
+    "blyx-linearfit-0.4.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "12362eeb5a4d7237cbe91d4702d5edb9",
+      "name": "blyx-linearfit",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "4a6aa0a9f1498ceeca98adcdaf46760f1df97f0881d40c451084c285189dadb0",
+      "size": 51759,
+      "subdir": "noarch",
+      "version": "0.4.0"
+    },
     "blyx-linefit-0.1.0-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -5973,6 +7968,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-linnet-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "d8d7625caf8117ed9a7dfc152d5c4e96",
+      "name": "blyx-linnet",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "44147ff3fb070beaa361760e1509696767746ba219377c2d74cbc6552cbf83ab",
+      "size": 62528,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-locale-bundle-0.1.3-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -6002,6 +8012,21 @@
       "size": 41989,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-locale-bundle-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "d23a4657874346823bf9eaf3566a3859",
+      "name": "blyx-locale-bundle",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "ac6376586ba7071f0c564288acd5e13f7aac709bfc64ce0544990e50083a3300",
+      "size": 43416,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-longitude-delta-0.1.1-0.tar.bz2": {
       "arch": null,
@@ -6062,6 +8087,21 @@
       "size": 46106,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-loudness-pass-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "503056bc6bc6e2a5afb6f0a08cbeb474",
+      "name": "blyx-loudness-pass",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "0f59f078db15f0fd9761da8c3d14df7ac0d15ce7bf5e43e548770a2d7a148e7c",
+      "size": 47462,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-lower-bound-pos-0.1.1-0.tar.bz2": {
       "arch": null,
@@ -6138,6 +8178,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-magpie-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "274e914b2a029f40360ecb5df3c8fa79",
+      "name": "blyx-magpie",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "681883e9960cf3ca335d6a394d296c7f5a697c6be67e37fd68ae524bb3ff4581",
+      "size": 59666,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-mail-merge-batch-0.1.3-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -6168,6 +8223,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-mail-merge-batch-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "0952d4f628fe00c42e4bc0842bc577c8",
+      "name": "blyx-mail-merge-batch",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "a436ae9882219a12306b59bf694f60498e224e057868894da2a000f7d686a351",
+      "size": 38729,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-maintenance-slot-0.1.3-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -6197,6 +8267,21 @@
       "size": 39397,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-maintenance-slot-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "b5dae7d7a0e6da3df4e3fd22545f2534",
+      "name": "blyx-maintenance-slot",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "6cd73dadc0419f436547b8951cb1decc8e179d24716cdb594fa24ae1241e40df",
+      "size": 40692,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-majority-index-0.1.1-0.tar.bz2": {
       "arch": null,
@@ -6257,6 +8342,21 @@
       "size": 49490,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-martin-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "f8c0eeff70fc78a7db92e21a43956a80",
+      "name": "blyx-martin",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "ec9764e2517e6fd67d8d903ab5f606c93c8e31ece64dd5f53d091ff4c704c1c2",
+      "size": 51167,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-matrix-diag-sum-0.1.1-0.tar.bz2": {
       "arch": null,
@@ -6333,6 +8433,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-media-rights-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "10b3df267c0f2f5327168867c6a877f1",
+      "name": "blyx-media-rights",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "c94a8c1c7728f8f5923c527d1669b0dde41d41f5290b9c4dbb7f233f3d25f835",
+      "size": 49899,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-median-three-0.1.1-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -6392,6 +8507,21 @@
       "size": 54128,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-merganser-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "2ceef176aaf20e75fda34c40d28264b7",
+      "name": "blyx-merganser",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "df631408d3d32c2e0952cf69002698d0705059ef3ac7e18fe69f449614b359ea",
+      "size": 55501,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-mergecounts-0.1.0-0.tar.bz2": {
       "arch": null,
@@ -6453,6 +8583,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-meter-rollover-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "83ef464eecfc7c6fa3309c3707cbd940",
+      "name": "blyx-meter-rollover",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "ccf64a0abf6b931f70c226e3ea7cac56b23ebac3141353d6525afd9f835082a2",
+      "size": 61108,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-microbatch-seal-0.1.3-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -6483,6 +8628,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-microbatch-seal-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "1e9e41f5830a0cdb0c959d5f606e6348",
+      "name": "blyx-microbatch-seal",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "81526153226d3130e8feb93498688de4389f4ebc59ffcb5cab390c7983725da8",
+      "size": 37699,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-mirror-repair-0.1.3-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -6512,6 +8672,21 @@
       "size": 52057,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-mirror-repair-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "213f711cbd5f674512ce89328167ddc6",
+      "name": "blyx-mirror-repair",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "508c31d50429c089b8c0df71bd3242a52f32115488397945dd33c06c10732d6d",
+      "size": 53505,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-missing-sequence-0.1.1-0.tar.bz2": {
       "arch": null,
@@ -6572,6 +8747,21 @@
       "size": 25922,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-modelgate-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "7ece65edf45d835fcd84a32a2425a208",
+      "name": "blyx-modelgate",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "a32ce64524ae3d1fa1a09ea205ac00d266969535543038e3432b212d7fc5eecf",
+      "size": 27275,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-moments-0.1.0-0.tar.bz2": {
       "arch": null,
@@ -6663,6 +8853,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-newsletter-proof-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "16c31fd14f854861c3435baf312b8429",
+      "name": "blyx-newsletter-proof",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "85fc43d87ca892b9fe85637a30f00b493ee945662cdd4e2bf56364690b912c5d",
+      "size": 45712,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-newton-step-0.1.1-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -6738,6 +8943,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-nightingale-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "4c7730de8a1116bea51099daadf7b9bd",
+      "name": "blyx-nightingale",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "819f379f6ec04eebb0944ffe401d86907ac9372909bdc560153ff614cb459b42",
+      "size": 64224,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-nuthatch-0.1.0-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -6783,6 +9003,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-nuthatch-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "729496af2490c81b4184e5211b285cdb",
+      "name": "blyx-nuthatch",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "5983301fd8c939baedfac6bff3e42feab16003c231878ce7c7e40d71ab03f8fb",
+      "size": 53831,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-ocr-review-0.1.3-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -6813,6 +9048,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-ocr-review-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "a35fdf4356780180b46477faac54cc00",
+      "name": "blyx-ocr-review",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "d90c8cab7bf35751f0d5d2c44b19b026c934f7ec4dae33ac629167b95b053704",
+      "size": 38726,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-offline-drafts-0.1.3-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -6842,6 +9092,21 @@
       "size": 44725,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-offline-drafts-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "f1bcb743bd275ef093721c2906b99fc3",
+      "name": "blyx-offline-drafts",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "c9eb2a29e0c6e79d409c396e460d5364b9b9c1ce2ea21b5b792dece088f1aca0",
+      "size": 46098,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-offsetgap-0.1.0-0.tar.bz2": {
       "arch": null,
@@ -6933,6 +9198,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-oriole-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "0cc830b1e1209f81ca185478b6927535",
+      "name": "blyx-oriole",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "fa8932ebd0d4a059c8c4ab4701858c96eea2d6e9a3641264dfcee1d128c4eb1f",
+      "size": 62928,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-osprey-0.1.0-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -6978,6 +9258,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-osprey-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "93a515eb728996c5c9ea7bbd77dbe40e",
+      "name": "blyx-osprey",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "0433056338b911c30d414f8cca21929e302a5224c6d4228fc0967d071b3ec6af",
+      "size": 61259,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-outbox-delivery-0.1.3-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -7008,6 +9303,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-outbox-delivery-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "8bc294537503e14bab4594342a4b05d1",
+      "name": "blyx-outbox-delivery",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "69d7a78d7dc88b6f3e689685aef817ec510965f0854179628e1a18e1a96bfd74",
+      "size": 63133,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-outline-depth-0.1.3-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -7037,6 +9347,21 @@
       "size": 48744,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-outline-depth-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "eeb156b920772810eecb7c307b0ee6c1",
+      "name": "blyx-outline-depth",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "720db05c20d21cbc6411c77860a18762c4874ffe20472cf2b27c599d4b5183db",
+      "size": 50247,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-packbits-extent-0.1.1-0.tar.bz2": {
       "arch": null,
@@ -7128,6 +9453,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-pallet-break-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "54d9526d2f1b9e7674e3f8e0e0dc17f6",
+      "name": "blyx-pallet-break",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "57ebc4bdafd19af5872ca3064745875439e7b96fee69969dbf77320d8d8fc34b",
+      "size": 52408,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-panorama-stitch-0.1.3-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -7158,6 +9498,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-panorama-stitch-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "f690867ad19cc20d1193ac2ba4ceac3b",
+      "name": "blyx-panorama-stitch",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "61243d9505082aee325013ad397e33b8afafb5e59d29db02fbace7d0532d3451",
+      "size": 77321,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-parcel-claim-0.1.3-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -7187,6 +9542,21 @@
       "size": 53101,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-parcel-claim-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "629ed25c010a108f044b34c535e8af9d",
+      "name": "blyx-parcel-claim",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "a6a20148eb7d778902ad9bf3c6d0c585364fb9ab08ba08faaf9c7d7188924941",
+      "size": 54512,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-pcm-sign-extend-0.1.1-0.tar.bz2": {
       "arch": null,
@@ -7232,6 +9602,21 @@
       "size": 52203,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-pdf-signature-set-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "d9d2444c6bd62f0e6a3070b9221540aa",
+      "name": "blyx-pdf-signature-set",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "f7b5f9a47209d542f55616982309c0ecc2fb4b0ac756b8c4792e3ebb62f62b8c",
+      "size": 53668,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-peak-sample-index-0.1.1-0.tar.bz2": {
       "arch": null,
@@ -7308,6 +9693,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-pelican-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "f705b537812d2bfa7f4e378e0e6957fc",
+      "name": "blyx-pelican",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "443fb9195ed5a9b061d7f3d3ad0cbdbe3097d8e9e56e4ba2f870b44874c5109b",
+      "size": 66297,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-periodic-index-0.1.1-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -7383,6 +9783,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-petrel-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "02a97b3d2df08fca152c82fbeb7d4a80",
+      "name": "blyx-petrel",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "c112d3b3804beb2b3ce2721d2b1704330cb148dc3e4e9ff4c52799a1eda51f68",
+      "size": 55364,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-piecewise-interp-0.1.1-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -7443,6 +9858,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-pintail-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "2082f21d94c0cd55973f5fa08c635fc3",
+      "name": "blyx-pintail",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "f3ef5f2d37d8a5e30e6cfef29534eb7d6311807da742dbf333714f95164553c6",
+      "size": 52056,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-pipit-0.1.0-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -7487,6 +9917,21 @@
       "size": 58106,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-pipit-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "34bbdb0df53cfdf2b3c7c24e73d96c52",
+      "name": "blyx-pipit",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "d2beb9c4707b56ac142c5f39f1e786da9ece83907ae4667cc2904475c426cc4d",
+      "size": 59672,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-pixel-luma-0.1.1-0.tar.bz2": {
       "arch": null,
@@ -7547,6 +9992,21 @@
       "size": 49737,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-plover-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "1ef7544cf3cbb6aead92f707fc5f6972",
+      "name": "blyx-plover",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "3f0fafe79c82fc7035a6ff4e4e151311ff370998ceb2ba227411a9071f799eb3",
+      "size": 50967,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-point-in-ring-0.1.1-0.tar.bz2": {
       "arch": null,
@@ -7638,6 +10098,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-print-imposition-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "28214371d466657d6f4b6193553cb95e",
+      "name": "blyx-print-imposition",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "e30f54a24f20ffdc9d240e36864e799c754506096aca7f8edae69384e24050c0",
+      "size": 63540,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-proxy-encode-0.1.3-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -7667,6 +10142,21 @@
       "size": 59046,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-proxy-encode-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "42860918fbee18db65910597018dfe16",
+      "name": "blyx-proxy-encode",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "c67419083ddcdc62c95e773190e9a9ee95aaefa6b072613b426496ae0dceed2b",
+      "size": 60410,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-quail-0.1.0-0.tar.bz2": {
       "arch": null,
@@ -7712,6 +10202,21 @@
       "size": 55611,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-quail-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "bc5dc86007363dd496adcc958a3b4ae2",
+      "name": "blyx-quail",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "f0a3c8764230abe790b9f140c70e9e9803332c54d0877e029c87fc5241dfec29",
+      "size": 57076,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-quarter-index-0.1.1-0.tar.bz2": {
       "arch": null,
@@ -7833,6 +10338,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-raven-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "002b7824f6fbe77e53b44e9830cd628f",
+      "name": "blyx-raven",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "88151f3a858922df500fcdcb1cb5410db801504c5a51bc72b93b37a5d9f51951",
+      "size": 61210,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-readoutfreq-0.1.0-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -7892,6 +10412,21 @@
       "size": 30811,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-reboot-ring-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "ab475764e407d3c842b26f4b3ffa6fd7",
+      "name": "blyx-reboot-ring",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "b5d1904fe5d4f4009923af32ba9e9b8aba2ca56e2ce27c8ed97857625ac68e6f",
+      "size": 32088,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-recordspan-0.1.0-0.tar.bz2": {
       "arch": null,
@@ -7953,6 +10488,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-redstart-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "3941e008a8bb5af7813b4d6b3d363dfc",
+      "name": "blyx-redstart",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "9486a2473f6c2bf6573b758a5a65f2c47ab57d0efa36ac98481dfdb1c0b39826",
+      "size": 60697,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-releasewindow-0.1.0-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -8013,6 +10563,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-rental-turnaround-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "964d49daef05bc4ea1ebba42ae8a9dd6",
+      "name": "blyx-rental-turnaround",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "416fb78b12bd3477fd3a4152e626c946808e6e0b2fe561ee54abea562ed9a120",
+      "size": 62227,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-replica-promote-0.1.3-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -8042,6 +10607,21 @@
       "size": 33610,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-replica-promote-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "dc5770d9b2e4d9886bfffe68823b4c56",
+      "name": "blyx-replica-promote",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "a31b44a4971bb976721521ee41060fcde3e92c51751cc7c12e436135f5fa2266",
+      "size": 34893,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-requiredset-0.1.0-0.tar.bz2": {
       "arch": null,
@@ -8118,6 +10698,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-residualwatch-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "5f600b39c2b39d8605e1190fccf05b95",
+      "name": "blyx-residualwatch",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "d83c446326a4be0cf75dd9ab8c068cc241b4f19c7c77ccd08ed1ab30e3ad01ac",
+      "size": 59293,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-restore-drill-0.1.3-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -8147,6 +10742,21 @@
       "size": 51953,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-restore-drill-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "77a587908544d23199633f0936592253",
+      "name": "blyx-restore-drill",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "0d04cd4518b85dceddfcff2aa64b0753b0ca23ace0f00da1bcc425c922c9ff1c",
+      "size": 53406,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-resumeindex-0.1.0-0.tar.bz2": {
       "arch": null,
@@ -8222,6 +10832,21 @@
       "size": 44170,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-return-triage-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "4815b080b6780583bfad662551d22618",
+      "name": "blyx-return-triage",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "0bc535d20794cea66fe2b9318174e1338dbc2de3641651fb178213e477856d45",
+      "size": 45607,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-reviewquorum-0.1.0-0.tar.bz2": {
       "arch": null,
@@ -8328,6 +10953,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-robin-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "6c068f10a42c325aa51e63be67788bd2",
+      "name": "blyx-robin",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "4a65c03bbc7498a50e9365118295fa0767c90d4ad021561462deb1d68fa657f9",
+      "size": 56215,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-row-stride-align-0.1.1-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -8403,6 +11043,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-sample-custody-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "b843637ade3d7298ae5694439c1886da",
+      "name": "blyx-sample-custody",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "9c73df4d54d5c36c24a4bdf37bca4a675c2aa7e0063c56c28987a20df06a2989",
+      "size": 42662,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-samplequota-0.1.0-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -8463,6 +11118,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-sanderling-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "c29fd1136c9f8bd511a52989871f84a1",
+      "name": "blyx-sanderling",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "dc471ced3d3d31d00b837d00ba7747f6c93f20c185512b37981575ee3cefc78b",
+      "size": 50176,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-sandpiper-0.1.0-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -8508,6 +11178,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-sandpiper-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "6cd53f1aa490a664f482d934b291b4ac",
+      "name": "blyx-sandpiper",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "d9439ad164a80abfd3dfdbef51a6e892fcf1dac1cbd9e1b26aea17597639cc16",
+      "size": 54245,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-savepoint-batch-0.1.3-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -8537,6 +11222,21 @@
       "size": 36189,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-savepoint-batch-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "22be4bc06fc98a7ce0cda02f3581bef0",
+      "name": "blyx-savepoint-batch",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "2407987045acb2c5d3f27964ee4befa5a47d31a6050597f149904634017927ea",
+      "size": 37595,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-scene-stream-0.1.3-0.tar.bz2": {
       "arch": null,
@@ -8568,6 +11268,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-scene-stream-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "2c384c2cb5f7da381985ce157dcdb10a",
+      "name": "blyx-scene-stream",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "386a8d1cfa826df8afc7bf2380a26108b6d480ba4351172cd720f98441516b10",
+      "size": 79606,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-schema-shadow-0.1.3-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -8597,6 +11312,21 @@
       "size": 44438,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-schema-shadow-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "e2cb28b8a33f15875c657dc99205edd0",
+      "name": "blyx-schema-shadow",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "8ab539192123d204f5f0affbdcc67df73996861bf313ba79010f287920d3ce25",
+      "size": 45749,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-schemaguard-0.1.0-0.tar.bz2": {
       "arch": null,
@@ -8658,6 +11388,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-segment-roll-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "eb6156488bb65404ac0340b53b462846",
+      "name": "blyx-segment-roll",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "300edaefa71d87a7a3d4f2b199be0010a7b8da035dc189acc600f3e29addc75d",
+      "size": 37891,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-semvercore-0.1.0-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -8702,6 +11447,21 @@
       "size": 57832,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-sensor-warmup-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "46e9acc4958ce63a2e3eefb74b013c74",
+      "name": "blyx-sensor-warmup",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "0dfa4dea145368c8c6d83c9e5b8f318f9fcee03cecf02f343492a50870ddd726",
+      "size": 59244,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-sequence-edit-distance-0.1.1-0.tar.bz2": {
       "arch": null,
@@ -8778,6 +11538,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-sheet-recalc-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "fe2dfc159f458c60ed58e49c2ea4af89",
+      "name": "blyx-sheet-recalc",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "024383571ad0f398ff5a0d6fac300b17fa79555475b479c69ccad4684d5d42a0",
+      "size": 60041,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-shelf-life-pick-0.1.1-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -8853,6 +11628,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-shrike-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "a3d899e0ec32d21eda8b218756fc8f45",
+      "name": "blyx-shrike",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "10faf8cfd29f21f43dc2bc8f7d4200c604ac1c7b37c78e02dda96d06320f3349",
+      "size": 65847,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-signal-energy-0.1.1-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -8897,6 +11687,21 @@
       "size": 45927,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-silence-gate-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "a8ef9b5b4fb1a76e0aa18c4d01de5a3b",
+      "name": "blyx-silence-gate",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "22bf63c7b4c3b0c2aa02d28e78ca4987fefae1924c46bee00cc4ffd231b6e53b",
+      "size": 47228,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-simpson-uniform-0.1.1-0.tar.bz2": {
       "arch": null,
@@ -8958,6 +11763,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-siskin-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "edff3d9a94ba16a167d0c187f90f40a2",
+      "name": "blyx-siskin",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "5a861ad44cdbd00e06cabfcace2cc3e8b686056cb2ec86b47358587a8ac9f752",
+      "size": 57258,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-skimmer-0.1.0-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -9002,6 +11822,21 @@
       "size": 50105,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-skimmer-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "42239c549732021de6bcc0ef38a5e1a0",
+      "name": "blyx-skimmer",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "ff4d5cbba5df37d30fad5e0e78bc13f6407855cd3b818940dd0b3d686e1db17e",
+      "size": 51374,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-sloburn-0.1.0-0.tar.bz2": {
       "arch": null,
@@ -9063,6 +11898,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-snapshot-fence-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "78645989ef977fe461a4e82dae5d5f04",
+      "name": "blyx-snapshot-fence",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "90e0b2271831f14a9bc55771c9928ab3010e6bc802c01bfbc15484c0433e098d",
+      "size": 52783,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-sorted-overlap-count-0.1.1-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -9123,6 +11973,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-split-tender-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "746d8901ffce8faba7a4735bade90922",
+      "name": "blyx-split-tender",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "09c375af22ec1bc31993ca19664b33a330597609846618f6db09bbc7d3f791c0",
+      "size": 42629,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-spoonbill-0.1.0-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -9168,6 +12033,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-spoonbill-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "15b1913ad58e0e91addb0f00bac597ef",
+      "name": "blyx-spoonbill",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "ec2aed679c97a028114a5491505c6fa015aef41b952acd99024fd639bb54935b",
+      "size": 58435,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-sprite-sheet-0.1.3-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -9197,6 +12077,21 @@
       "size": 50189,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-sprite-sheet-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "ce5af0cefeb7e8b5ca21cb0998bb9cba",
+      "name": "blyx-sprite-sheet",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "bb1e27214c12ee1f796522e5481a282586daecdb44544981516dc14fcca04cd2",
+      "size": 51681,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-stable-rank-0.1.1-0.tar.bz2": {
       "arch": null,
@@ -9272,6 +12167,21 @@
       "size": 54826,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-starling-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "6b9aebabd7b6ec3f841f7ae84fd4de20",
+      "name": "blyx-starling",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "fb8f8c6c226515ec2c5d609d36fa6c893c175615d9cac1ec6a2fe5c1643ebc4b",
+      "size": 56283,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-statusretry-0.1.0-0.tar.bz2": {
       "arch": null,
@@ -9363,6 +12273,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-stream-watermark-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "9ca3eaa3e77471903ca253729a78211b",
+      "name": "blyx-stream-watermark",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "143880e10a66dfaf9e4c19db282e50b474f305135a502910f377f8766c04c457",
+      "size": 43121,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-striped-owner-0.1.1-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -9408,6 +12333,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-subscription-grace-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "8b128dcdd818e6e4289ddb794b5975c0",
+      "name": "blyx-subscription-grace",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "a61c0af4778c7f52e833c4e01149227f1a4846a927900a16bf0f6e0a65d54ff6",
+      "size": 52879,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-subtitle-clock-0.1.3-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -9437,6 +12377,21 @@
       "size": 58549,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-subtitle-clock-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "07f1c551bd4cf1b7db7d975c3099f020",
+      "name": "blyx-subtitle-clock",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "75b7c09234ef9114bb8ac42772292949cd24207318f3d3c7004e6b895452036d",
+      "size": 59927,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-suffixrange-0.1.0-0.tar.bz2": {
       "arch": null,
@@ -9483,6 +12438,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-survey-closure-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "4d7372fb42ac178fa517c0f9737e2374",
+      "name": "blyx-survey-closure",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "b2ea56f494c1e45d6354a91062fdfd779b332167eeaed6b35815e6d7c7a9efe8",
+      "size": 43223,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-survey-transect-0.1.3-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -9512,6 +12482,21 @@
       "size": 29236,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-survey-transect-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "79cd42b539e633471672215d3cf657a4",
+      "name": "blyx-survey-transect",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "7569088ed4ef9f7be8e4d19db3761ac16796e7e5eac573648a525eb5e9328110",
+      "size": 30543,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-swallow-0.1.0-0.tar.bz2": {
       "arch": null,
@@ -9558,6 +12543,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-swallow-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "eda933e9b22fc8ce61936aa4bad6050f",
+      "name": "blyx-swallow",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "19083379a6985ec39a795bc38a1b12d919c4a75adf02ad88c7e6e36022b41f64",
+      "size": 44006,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-swiftlet-0.1.0-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -9602,6 +12602,21 @@
       "size": 41389,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-swiftlet-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "81d2719f586c9fc23ab242f076b47b2a",
+      "name": "blyx-swiftlet",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "8b4a0eb4611e8f6dfbc40979366f029d86cefea17002b12c4237ba3fb7733d97",
+      "size": 42650,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-symmetric-ape-0.1.1-0.tar.bz2": {
       "arch": null,
@@ -9663,6 +12678,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-take-punch-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "995c59c611f1529f319834e59625fc2b",
+      "name": "blyx-take-punch",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "a7a678100bda095bf28481a32880fa59e3198d9d583bb21b9e5b130898fcdb41",
+      "size": 32397,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-tanager-0.1.0-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -9708,6 +12738,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-tanager-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "8fe46488e9a9c103a1e5edb6141a7288",
+      "name": "blyx-tanager",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "9372d2dabada8d6db9b7f6c19940bbc8a8a1014e88226be8dec8f8e81fb9c980",
+      "size": 53810,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-tank-replenish-0.1.3-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -9737,6 +12782,21 @@
       "size": 42661,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-tank-replenish-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "8e13249faf77564d07349f852508f388",
+      "name": "blyx-tank-replenish",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "9c9cf40122f1f43f0cd2ea5f1048a78e5f9bd3f07875d4c12970e7fe60548a30",
+      "size": 44071,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-test-flips-0.1.1-0.tar.bz2": {
       "arch": null,
@@ -9843,6 +12903,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-tile-pyramid-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "2a84f75530eab4d80bc6b7e2ae0ea4dc",
+      "name": "blyx-tile-pyramid",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "f6ba2b9807a8a31ab4153ee4e9fb235b5c0def661299cf0593cf532d8cd70be3",
+      "size": 48713,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-timebase-0.1.0-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -9918,6 +12993,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-towhee-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "cf9bb0e07676952aa4dfa7ba37351160",
+      "name": "blyx-towhee",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "c7199e73a2e45b89c03930af70361bc4add028fc72716e9461b118aceeea7e54",
+      "size": 64190,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-transitspan-0.1.0-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -9962,6 +13052,21 @@
       "size": 54158,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-translation-memory-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "2abdf2e1a48b0f5eedc3a679c53fb865",
+      "name": "blyx-translation-memory",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "7f79cd265ced50649d772fc55d06eb2c51d9e52b3fa812e14f454d5dcd17a75a",
+      "size": 55679,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-trapezoid-0.1.0-0.tar.bz2": {
       "arch": null,
@@ -10053,6 +13158,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-turnstone-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "266800c5d7ad56172edd8cb53e6f64ef",
+      "name": "blyx-turnstone",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "6f442e74e2f77b7e734067d5fe03669c340520a14630e9f656661402b74831eb",
+      "size": 56229,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-uleb-width-0.1.1-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -10112,6 +13232,21 @@
       "size": 80095,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-undo-cursor-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "9e5937c186ac78add1ccb33514276ed7",
+      "name": "blyx-undo-cursor",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "63adcfe662bcbbbf09e8708bf6ec0dab77568697888d9c033461e66a2fe67b9b",
+      "size": 81460,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-unit-pack-waste-0.1.1-0.tar.bz2": {
       "arch": null,
@@ -10248,6 +13383,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-video-keycut-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT",
+      "md5": "dd2f98533fe805733528f5130ca931b2",
+      "name": "blyx-video-keycut",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "2e014a2c0bd088ce9be9a64b739858b313b4c7da634953b51d72d577e3711796",
+      "size": 46808,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-viewportion-0.1.0-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -10323,6 +13473,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-warbler-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "53aa53688b56c43d83f075597d61009c",
+      "name": "blyx-warbler",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "1819b6f97d293af94c33a3ae8cedef38777f8b81fd17d21f6ba009879d7bbf0c",
+      "size": 63242,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-waxwing-0.1.0-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -10368,6 +13533,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-waxwing-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "d2ba1bbd0c52ba3c7439e28f93fd8c44",
+      "name": "blyx-waxwing",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "48bf9d2b9472936996b96e126f7d457c2aabc8234392f96609f872fcccaf5374",
+      "size": 56496,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-weaver-0.1.0-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -10412,6 +13592,21 @@
       "size": 56248,
       "subdir": "noarch",
       "version": "0.2.0"
+    },
+    "blyx-weaver-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "e82a83b7ccd7576451a5a186e262af52",
+      "name": "blyx-weaver",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "5269194c0b03af319ec77604c7520fa8e97df034cfb6da6d2f29211f2f0fe9e3",
+      "size": 57707,
+      "subdir": "noarch",
+      "version": "0.3.0"
     },
     "blyx-weekday-mask-count-0.1.1-0.tar.bz2": {
       "arch": null,
@@ -10533,6 +13728,21 @@
       "subdir": "noarch",
       "version": "0.2.0"
     },
+    "blyx-wren-0.3.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "98bfa4a186199862d6585d5517404201",
+      "name": "blyx-wren",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "0e0a8d208affa9dc9bc63d2256734548d552810f5c5390059aa3531a18642765",
+      "size": 64144,
+      "subdir": "noarch",
+      "version": "0.3.0"
+    },
     "blyx-yearorigin-0.1.0-0.tar.bz2": {
       "arch": null,
       "build": "0",
@@ -10637,6 +13847,21 @@
       "size": 77216,
       "subdir": "noarch",
       "version": "0.6.0"
+    },
+    "blyxtorch-0.7.0-0.tar.bz2": {
+      "arch": null,
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "4868397adfb65e0826b2ecfe7e1d7700",
+      "name": "blyxtorch",
+      "noarch": "generic",
+      "platform": null,
+      "sha256": "730c6ab4fe334f6f4a699bccc49c24d34867c9672fe8c906da101c89ebf77acf",
+      "size": 78988,
+      "subdir": "noarch",
+      "version": "0.7.0"
     }
   },
   "packages.conda": {},

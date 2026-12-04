@@ -6,7 +6,8 @@ import subprocess
 
 
 def test(prefix, compiler, catalog, names):
-    packages = json.loads(catalog.read_bytes())["packages"]
+    release = json.loads(catalog.read_bytes())
+    packages = release["packages"]
     selected = [p for p in packages if not names or p["slug"] in names]
     if names and set(names) != {p["slug"] for p in selected}:
         raise ValueError("Unknown package selection")
@@ -29,13 +30,17 @@ def test(prefix, compiler, catalog, names):
                                      capture_output=True, text=True, encoding="utf-8", timeout=120)
             if checked.returncode or checked.stdout != f"{slug}: installation checks passed\n" or checked.stderr:
                 raise ValueError(f"{slug} failed its installed verifier\n{checked.stdout}\n{checked.stderr}")
-            batch = vendor / "batch_example.blyx"
-            if batch.is_file():
-                checked = subprocess.run([compiler, "native-run", str(batch.relative_to(project))], cwd=project,
+            for example in ("batch_example", "window_example"):
+                program = vendor / (example + ".blyx")
+                first_release = "2026.12.03" if example == "batch_example" else "2026.12.04"
+                if not program.is_file() and release["version"] < first_release:
+                    continue
+                reference = program.with_suffix(".expected.txt").read_text(encoding="utf-8")
+                checked = subprocess.run([compiler, "native-run", str(program.relative_to(project))], cwd=project,
                                          capture_output=True, text=True, encoding="utf-8", timeout=120)
-                reference = batch.with_suffix(".expected.txt").read_text(encoding="utf-8")
                 if checked.returncode or checked.stdout != reference:
-                    raise ValueError(f"{slug} failed its installed batch example\n{checked.stderr}")
+                    raise ValueError(f"{slug} failed {example}\n{checked.stderr}\n"
+                                     f"Expected {reference!r}, got {checked.stdout!r}")
         if n % 25 == 0 or n == len(selected):
             print(f"Passed {n}/{len(selected)} installed Blyx examples", flush=True)
 

@@ -14,7 +14,7 @@
       "version": "0.1.1"
     },
     "blyx-accessible-images": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-accessible-images",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-accessible-images",
       "doc_url": "https://nest.blyx-lang.space/packages/accessible_images.html",
       "home": "https://nest.blyx-lang.space/packages/accessible_images.html",
       "license": "MIT",
@@ -23,7 +23,7 @@
         "noarch"
       ],
       "summary": "Track unresolved image alternatives and count explicitly decorative images as reviewed.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-ackprefix": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-ackprefix",
@@ -62,7 +62,7 @@
       "version": "0.1.0"
     },
     "blyx-albatross": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-albatross",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-albatross",
       "doc_url": "https://nest.blyx-lang.space/packages/albatross.html",
       "home": "https://nest.blyx-lang.space/packages/albatross.html",
       "license": "MIT OR Apache-2.0",
@@ -71,10 +71,10 @@
         "noarch"
       ],
       "summary": "Size balanced model-state shards across workers and find the fewest ranks that meet a device memory budget.",
-      "version": "0.3.0"
+      "version": "0.4.0"
     },
     "blyx-alias-cutover": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-alias-cutover",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-alias-cutover",
       "doc_url": "https://nest.blyx-lang.space/packages/alias_cutover.html",
       "home": "https://nest.blyx-lang.space/packages/alias_cutover.html",
       "license": "MIT",
@@ -83,7 +83,7 @@
         "noarch"
       ],
       "summary": "Keep a canonical URL active until the replacement target passes a probe for the same revision.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-allowfields": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-allowfields",
@@ -110,7 +110,7 @@
       "version": "0.1.1"
     },
     "blyx-animation-scrub": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-animation-scrub",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-animation-scrub",
       "doc_url": "https://nest.blyx-lang.space/packages/animation_scrub.html",
       "home": "https://nest.blyx-lang.space/packages/animation_scrub.html",
       "license": "MIT",
@@ -119,10 +119,10 @@
         "noarch"
       ],
       "summary": "Fence asynchronous preview callbacks to the most recently selected animation frame.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-annotation-budget": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-annotation-budget",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-annotation-budget",
       "doc_url": "https://nest.blyx-lang.space/packages/annotation_budget.html",
       "home": "https://nest.blyx-lang.space/packages/annotation_budget.html",
       "license": "MIT",
@@ -131,10 +131,10 @@
         "noarch"
       ],
       "summary": "Reserve a bounded labeling budget, route affordable tasks and close the campaign when funds run out.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-archive-verify": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-archive-verify",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-archive-verify",
       "doc_url": "https://nest.blyx-lang.space/packages/archive_verify.html",
       "home": "https://nest.blyx-lang.space/packages/archive_verify.html",
       "license": "MIT",
@@ -143,10 +143,10 @@
         "noarch"
       ],
       "summary": "Compare uncompressed member counts and request integrity checks before accepting a document archive.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-artifact-promote": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-artifact-promote",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-artifact-promote",
       "doc_url": "https://nest.blyx-lang.space/packages/artifact_promote.html",
       "home": "https://nest.blyx-lang.space/packages/artifact_promote.html",
       "license": "MIT",
@@ -155,7 +155,7 @@
         "noarch"
       ],
       "summary": "Promote exactly the artifact digest token that passed staging and block substituted build IDs.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-aspectfit": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-aspectfit",
@@ -194,7 +194,7 @@
       "version": "0.1.0"
     },
     "blyx-auction-close": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-auction-close",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-auction-close",
       "doc_url": "https://nest.blyx-lang.space/packages/auction_close.html",
       "home": "https://nest.blyx-lang.space/packages/auction_close.html",
       "license": "MIT",
@@ -203,10 +203,10 @@
         "noarch"
       ],
       "summary": "Drive a single-item ascending auction with a reserve, strictly increasing bids and a settlement handoff.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-audio-preroll": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-audio-preroll",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-audio-preroll",
       "doc_url": "https://nest.blyx-lang.space/packages/audio_preroll.html",
       "home": "https://nest.blyx-lang.space/packages/audio_preroll.html",
       "license": "MIT",
@@ -215,7 +215,7 @@
         "noarch"
       ],
       "summary": "Prime a playback buffer and recover from underrun without emitting premature play commands.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-auditgaps": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-auditgaps",
@@ -230,7 +230,7 @@
       "version": "0.1.0"
     },
     "blyx-avocet": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-avocet",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-avocet",
       "doc_url": "https://nest.blyx-lang.space/packages/avocet.html",
       "home": "https://nest.blyx-lang.space/packages/avocet.html",
       "license": "MIT OR Apache-2.0",
@@ -239,7 +239,7 @@
         "noarch"
       ],
       "summary": "Plan replenishment after existing reservations and supplier lot sizes.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-axisrange": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-axisrange",
@@ -254,7 +254,7 @@
       "version": "0.1.0"
     },
     "blyx-backorder-fill": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-backorder-fill",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-backorder-fill",
       "doc_url": "https://nest.blyx-lang.space/packages/backorder_fill.html",
       "home": "https://nest.blyx-lang.space/packages/backorder_fill.html",
       "license": "MIT",
@@ -263,10 +263,10 @@
         "noarch"
       ],
       "summary": "Release a backordered line only after cumulative inbound receipts satisfy its shortage.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-backtest": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-backtest",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-backtest",
       "doc_url": "https://nest.blyx-lang.space/packages/backtest.html",
       "home": "https://nest.blyx-lang.space/packages/backtest.html",
       "license": "MIT OR Apache-2.0",
@@ -275,10 +275,10 @@
         "noarch"
       ],
       "summary": "Evaluate forecasts in time order with a gap for delayed observations and disjoint test windows.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-backup-chain": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-backup-chain",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-backup-chain",
       "doc_url": "https://nest.blyx-lang.space/packages/backup_chain.html",
       "home": "https://nest.blyx-lang.space/packages/backup_chain.html",
       "license": "MIT",
@@ -287,7 +287,7 @@
         "noarch"
       ],
       "summary": "Require a base snapshot and contiguous increments before sealing a restorable backup chain.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-balance-index": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-balance-index",
@@ -314,7 +314,7 @@
       "version": "0.1.1"
     },
     "blyx-barnowl": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-barnowl",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-barnowl",
       "doc_url": "https://nest.blyx-lang.space/packages/barnowl.html",
       "home": "https://nest.blyx-lang.space/packages/barnowl.html",
       "license": "MIT OR Apache-2.0",
@@ -323,7 +323,7 @@
         "noarch"
       ],
       "summary": "Inspect a supplied audit export for sequence gaps, replays and clock reversals.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-base64-size": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-base64-size",
@@ -398,7 +398,7 @@
       "version": "0.1.0"
     },
     "blyx-bittern": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-bittern",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-bittern",
       "doc_url": "https://nest.blyx-lang.space/packages/bittern.html",
       "home": "https://nest.blyx-lang.space/packages/bittern.html",
       "license": "MIT OR Apache-2.0",
@@ -407,10 +407,10 @@
         "noarch"
       ],
       "summary": "Plan the next migration only after history, fingerprints and dirty state agree.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-blackbird": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-blackbird",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-blackbird",
       "doc_url": "https://nest.blyx-lang.space/packages/blackbird.html",
       "home": "https://nest.blyx-lang.space/packages/blackbird.html",
       "license": "MIT OR Apache-2.0",
@@ -419,7 +419,7 @@
         "noarch"
       ],
       "summary": "Resolve a wall-clock timestamp at a known gap or fold without guessing its offset.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-blockspan": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-blockspan",
@@ -434,7 +434,7 @@
       "version": "0.1.0"
     },
     "blyx-bowerbird": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-bowerbird",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-bowerbird",
       "doc_url": "https://nest.blyx-lang.space/packages/bowerbird.html",
       "home": "https://nest.blyx-lang.space/packages/bowerbird.html",
       "license": "MIT OR Apache-2.0",
@@ -443,7 +443,7 @@
         "noarch"
       ],
       "summary": "Decide whether a proposed numeric-core dependency upgrade fits a declared version range.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-boxclip": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-boxclip",
@@ -494,7 +494,7 @@
       "version": "0.1.1"
     },
     "blyx-breaker-probe": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-breaker-probe",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-breaker-probe",
       "doc_url": "https://nest.blyx-lang.space/packages/breaker_probe.html",
       "home": "https://nest.blyx-lang.space/packages/breaker_probe.html",
       "license": "MIT",
@@ -503,7 +503,7 @@
         "noarch"
       ],
       "summary": "Open a circuit after a configured number of consecutive failures and admit a single recovery probe.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-buddy-order": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-buddy-order",
@@ -530,7 +530,7 @@
       "version": "0.1.0"
     },
     "blyx-bulbul": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-bulbul",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-bulbul",
       "doc_url": "https://nest.blyx-lang.space/packages/bulbul.html",
       "home": "https://nest.blyx-lang.space/packages/bulbul.html",
       "license": "MIT OR Apache-2.0",
@@ -539,10 +539,10 @@
         "noarch"
       ],
       "summary": "Check required and extra fields in an already parsed object.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-bunting": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-bunting",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-bunting",
       "doc_url": "https://nest.blyx-lang.space/packages/bunting.html",
       "home": "https://nest.blyx-lang.space/packages/bunting.html",
       "license": "MIT OR Apache-2.0",
@@ -551,7 +551,7 @@
         "noarch"
       ],
       "summary": "Publish a distribution as a standalone HTML table with interval labels, counts and meters. Reuse the same bin definitions in reports and tests.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-burst-backlog": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-burst-backlog",
@@ -614,7 +614,7 @@
       "version": "0.1.1"
     },
     "blyx-canary-traffic": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-canary-traffic",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-canary-traffic",
       "doc_url": "https://nest.blyx-lang.space/packages/canary_traffic.html",
       "home": "https://nest.blyx-lang.space/packages/canary_traffic.html",
       "license": "MIT",
@@ -623,10 +623,10 @@
         "noarch"
       ],
       "summary": "Gate ordered traffic increases on the health of the current rollout percentage.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-caption-review": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-caption-review",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-caption-review",
       "doc_url": "https://nest.blyx-lang.space/packages/caption_review.html",
       "home": "https://nest.blyx-lang.space/packages/caption_review.html",
       "license": "MIT",
@@ -635,7 +635,7 @@
         "noarch"
       ],
       "summary": "Track outstanding subtitle corrections and return a corrected track for listening approval.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-cart-discount": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-cart-discount",
@@ -650,7 +650,7 @@
       "version": "0.1.1"
     },
     "blyx-cart-reserve": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-cart-reserve",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-cart-reserve",
       "doc_url": "https://nest.blyx-lang.space/packages/cart_reserve.html",
       "home": "https://nest.blyx-lang.space/packages/cart_reserve.html",
       "license": "MIT",
@@ -659,7 +659,7 @@
         "noarch"
       ],
       "summary": "Reserve a fixed cart quantity, release unneeded units and commit the exact remainder.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-cash-rounding": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-cash-rounding",
@@ -710,7 +710,7 @@
       "version": "0.1.1"
     },
     "blyx-chaffinch": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-chaffinch",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-chaffinch",
       "doc_url": "https://nest.blyx-lang.space/packages/chaffinch.html",
       "home": "https://nest.blyx-lang.space/packages/chaffinch.html",
       "license": "MIT OR Apache-2.0",
@@ -719,10 +719,10 @@
         "noarch"
       ],
       "summary": "Merge sorted sparse gradient sums from two workers, coalesce duplicate coordinates and normalize by the global example count.",
-      "version": "0.3.0"
+      "version": "0.4.0"
     },
     "blyx-chapter-lock": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-chapter-lock",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-chapter-lock",
       "doc_url": "https://nest.blyx-lang.space/packages/chapter_lock.html",
       "home": "https://nest.blyx-lang.space/packages/chapter_lock.html",
       "license": "MIT",
@@ -731,10 +731,10 @@
         "noarch"
       ],
       "summary": "Prevent a book export from racing a new chapter edit by sealing a numbered manuscript snapshot.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-charge-session": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-charge-session",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-charge-session",
       "doc_url": "https://nest.blyx-lang.space/packages/charge_session.html",
       "home": "https://nest.blyx-lang.space/packages/charge_session.html",
       "license": "MIT",
@@ -743,10 +743,10 @@
         "noarch"
       ],
       "summary": "Schedule a battery charging session to a target percentage with pause, resume and completion.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-checkpoint-elect": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-checkpoint-elect",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-checkpoint-elect",
       "doc_url": "https://nest.blyx-lang.space/packages/checkpoint_elect.html",
       "home": "https://nest.blyx-lang.space/packages/checkpoint_elect.html",
       "license": "MIT",
@@ -755,7 +755,7 @@
         "noarch"
       ],
       "summary": "Keep the best model checkpoint under integer loss minimization and restore it on a stop request.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-chunkspan": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-chunkspan",
@@ -854,7 +854,7 @@
       "version": "0.1.0"
     },
     "blyx-comment-appeals": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-comment-appeals",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-comment-appeals",
       "doc_url": "https://nest.blyx-lang.space/packages/comment_appeals.html",
       "home": "https://nest.blyx-lang.space/packages/comment_appeals.html",
       "license": "MIT",
@@ -863,7 +863,7 @@
         "noarch"
       ],
       "summary": "Preserve a moderation case ID across hiding, appeal, review and restoration.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-common-prefix-len": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-common-prefix-len",
@@ -878,7 +878,7 @@
       "version": "0.1.1"
     },
     "blyx-compaction-swap": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-compaction-swap",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-compaction-swap",
       "doc_url": "https://nest.blyx-lang.space/packages/compaction_swap.html",
       "home": "https://nest.blyx-lang.space/packages/compaction_swap.html",
       "license": "MIT",
@@ -887,10 +887,10 @@
         "noarch"
       ],
       "summary": "Retain old table segments until the replacement file has the expected record count and readers drain.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-conformal": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-conformal",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-conformal",
       "doc_url": "https://nest.blyx-lang.space/packages/conformal.html",
       "home": "https://nest.blyx-lang.space/packages/conformal.html",
       "license": "MIT OR Apache-2.0",
@@ -899,10 +899,10 @@
         "noarch"
       ],
       "summary": "Calibrate a regression interval from held-out errors and measure coverage on a separate test set.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-cormorant": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-cormorant",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-cormorant",
       "doc_url": "https://nest.blyx-lang.space/packages/cormorant.html",
       "home": "https://nest.blyx-lang.space/packages/cormorant.html",
       "license": "MIT OR Apache-2.0",
@@ -911,10 +911,10 @@
         "noarch"
       ],
       "summary": "Separate variation in packet delivery from a constant difference between clocks.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-coupon-pool": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-coupon-pool",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-coupon-pool",
       "doc_url": "https://nest.blyx-lang.space/packages/coupon_pool.html",
       "home": "https://nest.blyx-lang.space/packages/coupon_pool.html",
       "license": "MIT",
@@ -923,7 +923,7 @@
         "noarch"
       ],
       "summary": "Manage a finite campaign redemption pool with replenishment and explicit suspension.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-coverage-minutes": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-coverage-minutes",
@@ -938,7 +938,7 @@
       "version": "0.1.1"
     },
     "blyx-crs-handoff": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-crs-handoff",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-crs-handoff",
       "doc_url": "https://nest.blyx-lang.space/packages/crs_handoff.html",
       "home": "https://nest.blyx-lang.space/packages/crs_handoff.html",
       "license": "MIT",
@@ -947,7 +947,7 @@
         "noarch"
       ],
       "summary": "Require the expected coordinate-system identifier before allowing a vector-layer merge.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-cueoverlap": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-cueoverlap",
@@ -962,7 +962,7 @@
       "version": "0.1.0"
     },
     "blyx-curlew": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-curlew",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-curlew",
       "doc_url": "https://nest.blyx-lang.space/packages/curlew.html",
       "home": "https://nest.blyx-lang.space/packages/curlew.html",
       "license": "MIT OR Apache-2.0",
@@ -971,7 +971,7 @@
         "noarch"
       ],
       "summary": "Plan grid tiles covering every observation in a projected point survey.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-cusum": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-cusum",
@@ -986,7 +986,7 @@
       "version": "0.1.0"
     },
     "blyx-cycle-count": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-cycle-count",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-cycle-count",
       "doc_url": "https://nest.blyx-lang.space/packages/cycle_count.html",
       "home": "https://nest.blyx-lang.space/packages/cycle_count.html",
       "license": "MIT",
@@ -995,7 +995,7 @@
         "noarch"
       ],
       "summary": "Freeze a bin for a blind stock count and require reconciliation for discrepancies.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-dagorder": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-dagorder",
@@ -1010,7 +1010,7 @@
       "version": "0.1.0"
     },
     "blyx-dark-frame-stack": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-dark-frame-stack",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-dark-frame-stack",
       "doc_url": "https://nest.blyx-lang.space/packages/dark_frame_stack.html",
       "home": "https://nest.blyx-lang.space/packages/dark_frame_stack.html",
       "license": "MIT",
@@ -1019,10 +1019,10 @@
         "noarch"
       ],
       "summary": "Acquire a required stack of dark frames and repeat the acquisition when a light leak is detected.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-deadletter-replay": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-deadletter-replay",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-deadletter-replay",
       "doc_url": "https://nest.blyx-lang.space/packages/deadletter_replay.html",
       "home": "https://nest.blyx-lang.space/packages/deadletter_replay.html",
       "license": "MIT",
@@ -1031,7 +1031,7 @@
         "noarch"
       ],
       "summary": "Replay a dead-letter batch with an explicit per-message attempt budget and manual escalation.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-deadline-miss-count": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-deadline-miss-count",
@@ -1058,7 +1058,7 @@
       "version": "0.1.0"
     },
     "blyx-device-pairing": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-device-pairing",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-device-pairing",
       "doc_url": "https://nest.blyx-lang.space/packages/device_pairing.html",
       "home": "https://nest.blyx-lang.space/packages/device_pairing.html",
       "license": "MIT",
@@ -1067,10 +1067,10 @@
         "noarch"
       ],
       "summary": "Match a nonsecret device discovery ID across discovery, user selection and connection callbacks.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-dipper": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-dipper",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-dipper",
       "doc_url": "https://nest.blyx-lang.space/packages/dipper.html",
       "home": "https://nest.blyx-lang.space/packages/dipper.html",
       "license": "MIT OR Apache-2.0",
@@ -1079,10 +1079,10 @@
         "noarch"
       ],
       "summary": "Parse quoted CSV records, preserve embedded line breaks, and validate a row width before consuming a file.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-dispatch-manifest": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-dispatch-manifest",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-dispatch-manifest",
       "doc_url": "https://nest.blyx-lang.space/packages/dispatch_manifest.html",
       "home": "https://nest.blyx-lang.space/packages/dispatch_manifest.html",
       "license": "MIT",
@@ -1091,10 +1091,10 @@
         "noarch"
       ],
       "summary": "Seal one route manifest only after all listed stops have been scanned or explicitly removed.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-distill-cache": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-distill-cache",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-distill-cache",
       "doc_url": "https://nest.blyx-lang.space/packages/distill_cache.html",
       "home": "https://nest.blyx-lang.space/packages/distill_cache.html",
       "license": "MIT",
@@ -1103,10 +1103,10 @@
         "noarch"
       ],
       "summary": "Seal teacher predictions at a pinned teacher revision and invalidate stale targets when it changes.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-dock-appointments": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-dock-appointments",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-dock-appointments",
       "doc_url": "https://nest.blyx-lang.space/packages/dock_appointments.html",
       "home": "https://nest.blyx-lang.space/packages/dock_appointments.html",
       "license": "MIT",
@@ -1115,7 +1115,7 @@
         "noarch"
       ],
       "summary": "Keep a loading bay available until its booked arrival time and account for late arrivals.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-dominance": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-dominance",
@@ -1142,7 +1142,7 @@
       "version": "0.1.1"
     },
     "blyx-drag-capture": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-drag-capture",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-drag-capture",
       "doc_url": "https://nest.blyx-lang.space/packages/drag_capture.html",
       "home": "https://nest.blyx-lang.space/packages/drag_capture.html",
       "license": "MIT",
@@ -1151,10 +1151,10 @@
         "noarch"
       ],
       "summary": "Keep pointer capture with its originating pointer during drag, cancel and drop.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-drain-workers": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-drain-workers",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-drain-workers",
       "doc_url": "https://nest.blyx-lang.space/packages/drain_workers.html",
       "home": "https://nest.blyx-lang.space/packages/drain_workers.html",
       "license": "MIT",
@@ -1163,7 +1163,7 @@
         "noarch"
       ],
       "summary": "Stop new admissions before draining the known count of active workers and terminating a deployment.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-drawdepth": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-drawdepth",
@@ -1178,7 +1178,7 @@
       "version": "0.1.0"
     },
     "blyx-dunlin": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-dunlin",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-dunlin",
       "doc_url": "https://nest.blyx-lang.space/packages/dunlin.html",
       "home": "https://nest.blyx-lang.space/packages/dunlin.html",
       "license": "MIT OR Apache-2.0",
@@ -1187,7 +1187,7 @@
         "noarch"
       ],
       "summary": "Audit a table export for duplicate parents and orphaned child rows.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-ean13-digit": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-ean13-digit",
@@ -1202,7 +1202,7 @@
       "version": "0.1.1"
     },
     "blyx-early-plateau": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-early-plateau",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-early-plateau",
       "doc_url": "https://nest.blyx-lang.space/packages/early_plateau.html",
       "home": "https://nest.blyx-lang.space/packages/early_plateau.html",
       "license": "MIT",
@@ -1211,7 +1211,7 @@
         "noarch"
       ],
       "summary": "Track consecutive unimproved evaluations against a caller-selected patience budget.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-edgeaudit": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-edgeaudit",
@@ -1226,7 +1226,7 @@
       "version": "0.1.0"
     },
     "blyx-edit-lease": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-edit-lease",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-edit-lease",
       "doc_url": "https://nest.blyx-lang.space/packages/edit_lease.html",
       "home": "https://nest.blyx-lang.space/packages/edit_lease.html",
       "license": "MIT",
@@ -1235,10 +1235,10 @@
         "noarch"
       ],
       "summary": "Control an exclusive editing window with renewal, expiry and explicit release using logical timestamps.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-edition-review": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-edition-review",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-edition-review",
       "doc_url": "https://nest.blyx-lang.space/packages/edition_review.html",
       "home": "https://nest.blyx-lang.space/packages/edition_review.html",
       "license": "MIT",
@@ -1247,10 +1247,10 @@
         "noarch"
       ],
       "summary": "Keep editorial approval tied to the submitted revision even when an author edits during review.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-egret": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-egret",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-egret",
       "doc_url": "https://nest.blyx-lang.space/packages/egret.html",
       "home": "https://nest.blyx-lang.space/packages/egret.html",
       "license": "MIT OR Apache-2.0",
@@ -1259,10 +1259,10 @@
         "noarch"
       ],
       "summary": "Summarize richness, singletons and dominance in an ecological field survey.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-embargo-clock": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-embargo-clock",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-embargo-clock",
       "doc_url": "https://nest.blyx-lang.space/packages/embargo_clock.html",
       "home": "https://nest.blyx-lang.space/packages/embargo_clock.html",
       "license": "MIT",
@@ -1271,10 +1271,10 @@
         "noarch"
       ],
       "summary": "Release an embargoed story only after its scheduled timestamp and support postponement.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-embedding-reindex": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-embedding-reindex",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-embedding-reindex",
       "doc_url": "https://nest.blyx-lang.space/packages/embedding_reindex.html",
       "home": "https://nest.blyx-lang.space/packages/embedding_reindex.html",
       "license": "MIT",
@@ -1283,7 +1283,7 @@
         "noarch"
       ],
       "summary": "Build and verify a new embedding index without routing queries to partially ingested vectors.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-euclid-gcd": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-euclid-gcd",
@@ -1322,7 +1322,7 @@
       "version": "0.1.0"
     },
     "blyx-exchange-stock": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-exchange-stock",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-exchange-stock",
       "doc_url": "https://nest.blyx-lang.space/packages/exchange_stock.html",
       "home": "https://nest.blyx-lang.space/packages/exchange_stock.html",
       "license": "MIT",
@@ -1331,7 +1331,7 @@
         "noarch"
       ],
       "summary": "Keep a replacement item reserved until receipt of the matching returned item.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-exitpolicy": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-exitpolicy",
@@ -1346,7 +1346,7 @@
       "version": "0.1.0"
     },
     "blyx-fantail": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-fantail",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-fantail",
       "doc_url": "https://nest.blyx-lang.space/packages/fantail.html",
       "home": "https://nest.blyx-lang.space/packages/fantail.html",
       "license": "MIT OR Apache-2.0",
@@ -1355,7 +1355,7 @@
         "noarch"
       ],
       "summary": "Resolve a layered setting and report where an invalid override came from.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-fd-adadelta-step": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-flightdeck",
@@ -1367,7 +1367,7 @@
         "noarch"
       ],
       "summary": "Track gradient and update energies for AdaDelta with decay 0.95. Return both histories for the next batch.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-fd-adagrad-step": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-flightdeck",
@@ -1379,7 +1379,7 @@
         "noarch"
       ],
       "summary": "Accumulate squared gradients and normalize each parameter update by its own history.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-fd-adamw-step": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-flightdeck",
@@ -1391,7 +1391,7 @@
         "noarch"
       ],
       "summary": "Apply AdamW with decoupled decay, beta1=0.9 and beta2=0.999. Pass bias denominators 1-beta^step and nonnegative second moments.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-fd-adaptive-clip": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-flightdeck",
@@ -1403,7 +1403,7 @@
         "noarch"
       ],
       "summary": "Clip a gradient relative to the parameter-row norm. Supply a positive clipping factor fixed within the row.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-fd-affine-quantize": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-flightdeck",
@@ -1415,7 +1415,7 @@
         "noarch"
       ],
       "summary": "Simulate 8-bit asymmetric activation quantization with zero included in the range and integer zero point. Outputs use FP32 storage.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-fd-amsgrad-step": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-flightdeck",
@@ -1427,7 +1427,7 @@
         "noarch"
       ],
       "summary": "Track the maximum uncorrected second moment for AMSGrad and apply the bias-corrected step.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-fd-brier-fit": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-flightdeck",
@@ -1439,7 +1439,7 @@
         "noarch"
       ],
       "summary": "Score binary probability calibration from logits with the Brier loss and its chain-rule gradient.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-fd-cauchy-fit": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-flightdeck",
@@ -1451,7 +1451,7 @@
         "noarch"
       ],
       "summary": "Downweight large regression residuals using a unit-scale Cauchy objective.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-fd-centralize-grad": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-flightdeck",
@@ -1463,7 +1463,7 @@
         "noarch"
       ],
       "summary": "Subtract each filter row’s mean gradient and measure its remaining RMS magnitude.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-fd-clip-row-grad": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-flightdeck",
@@ -1475,7 +1475,7 @@
         "noarch"
       ],
       "summary": "Clip each gradient row to a supplied positive L2 bound. Repeat the same bound across features in a row.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-fd-cosine-fit": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-flightdeck",
@@ -1487,7 +1487,7 @@
         "noarch"
       ],
       "summary": "Train an embedding direction against a target row. A squared-norm epsilon stabilizes empty signal.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-fd-dice-fit": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-flightdeck",
@@ -1499,7 +1499,7 @@
         "noarch"
       ],
       "summary": "Compute smoothed soft Dice loss over a row and its probability-space gradient. Use targets and predictions in [0,1].",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-fd-error-feedback": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-flightdeck",
@@ -1511,7 +1511,7 @@
         "noarch"
       ],
       "summary": "Compress a gradient to one sign and one row scale and carry the untransmitted residual to the next step.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-fd-geglu-backward": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-flightdeck",
@@ -1523,7 +1523,7 @@
         "noarch"
       ],
       "summary": "Use a tanh-approximate GELU gate and propagate both value and gate derivatives.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-fd-glu-backward": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-flightdeck",
@@ -1535,7 +1535,7 @@
         "noarch"
       ],
       "summary": "Apply a sigmoid gate and return both activation and gate gradients for a gated linear unit.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-fd-gradient-conflict": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-flightdeck",
@@ -1547,7 +1547,7 @@
         "noarch"
       ],
       "summary": "Project one task gradient away from a conflicting task gradient. Output the projected gradient and original row dot product.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-fd-guidance-mix": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-flightdeck",
@@ -1559,7 +1559,7 @@
         "noarch"
       ],
       "summary": "Apply classifier-free guidance and report the RMS size of the conditional correction relative to the unconditional prediction.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-fd-huber-fit": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-flightdeck",
@@ -1571,7 +1571,7 @@
         "noarch"
       ],
       "summary": "Fit continuous targets with unit-transition Huber loss. Clip the residual influence of large errors.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-fd-int8-roundtrip": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-flightdeck",
@@ -1583,7 +1583,7 @@
         "noarch"
       ],
       "summary": "Simulate symmetric per-row INT8 weight quantization with nearest-even rounding. Return FP32 codes, reconstruction and scale for error analysis.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-fd-lars-step": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-flightdeck",
@@ -1595,7 +1595,7 @@
         "noarch"
       ],
       "summary": "Scale each parameter row by a LARS trust ratio before an SGD step. Zero norms fall back to unit scaling.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-fd-layernorm-backward": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-flightdeck",
@@ -1607,7 +1607,7 @@
         "noarch"
       ],
       "summary": "Normalize each embedding row, add affine gain and bias, and propagate an upstream derivative. Sum gain contributions across rows externally.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-fd-lion-step": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-flightdeck",
@@ -1619,7 +1619,7 @@
         "noarch"
       ],
       "summary": "Use a signed interpolated momentum update and decoupled weight decay. The persistent buffer uses beta2=0.99.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-fd-listwise-fit": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-flightdeck",
@@ -1631,7 +1631,7 @@
         "noarch"
       ],
       "summary": "Train a row of logits against a normalized nonnegative target distribution. Return row cross entropy and its logit gradient.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-fd-log-cosh": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-flightdeck",
@@ -1643,7 +1643,7 @@
         "noarch"
       ],
       "summary": "Measure robust regression error in log space and compute its bounded tanh derivative.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-fd-logistic-loss": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-flightdeck",
@@ -1655,7 +1655,7 @@
         "noarch"
       ],
       "summary": "Compute stable binary cross entropy from logits and its derivative. Supply binary or soft targets in [0,1].",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-fd-logit-ensemble": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-flightdeck",
@@ -1667,7 +1667,7 @@
         "noarch"
       ],
       "summary": "Ensemble two model distributions by a probability-space mixture. Supply a row-constant mixing weight in [0,1].",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-fd-logsoftmax-backward": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-flightdeck",
@@ -1679,7 +1679,7 @@
         "noarch"
       ],
       "summary": "Compute stable log probabilities and propagate an upstream derivative through row log-softmax.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-fd-lookahead-sync": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-flightdeck",
@@ -1691,7 +1691,7 @@
         "noarch"
       ],
       "summary": "Synchronize fast and slow weights at a caller-selected Lookahead boundary and measure the correction.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-fd-masked-attention": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-flightdeck",
@@ -1703,7 +1703,7 @@
         "noarch"
       ],
       "summary": "Normalize only unmasked attention scores and propagate through allowed positions. Fully masked rows return zeros. Use a binary mask.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-fd-momentum-step": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-flightdeck",
@@ -1715,7 +1715,7 @@
         "noarch"
       ],
       "summary": "Advance weights and their velocity with classical momentum 0.9. Supply the learning rate as an input.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-fd-nesterov-step": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-flightdeck",
@@ -1727,7 +1727,7 @@
         "noarch"
       ],
       "summary": "Advance a momentum buffer and apply the look-ahead gradient used by Nesterov SGD. Momentum is 0.9.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-fd-pairwise-rank": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-flightdeck",
@@ -1739,7 +1739,7 @@
         "noarch"
       ],
       "summary": "Train a pairwise ranker on preferred and rejected scores and return both gradients.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-fd-poisson-fit": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-flightdeck",
@@ -1751,7 +1751,7 @@
         "noarch"
       ],
       "summary": "Fit nonnegative counts using a log-rate prediction. Returns Poisson NLL without the target-only factorial term and the log-rate gradient.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-fd-policy-ratio": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-flightdeck",
@@ -1763,7 +1763,7 @@
         "noarch"
       ],
       "summary": "Compute the clipped PPO surrogate and clipping fraction using sampled-token log probabilities. Supply a fixed positive clip radius in each row.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-fd-preference-dpo": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-flightdeck",
@@ -1775,7 +1775,7 @@
         "noarch"
       ],
       "summary": "Score a preferred/rejected response pair against a reference policy. Return the DPO loss and gradient to the policy log-ratio.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-fd-pseudo-huber": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-flightdeck",
@@ -1787,7 +1787,7 @@
         "noarch"
       ],
       "summary": "Use a smooth robust regression objective and its bounded influence function with scale one.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-fd-quantile-fit": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-flightdeck",
@@ -1799,7 +1799,7 @@
         "noarch"
       ],
       "summary": "Train conditional quantiles with pinball loss. Supply a quantile between zero and one. Use zero subgradient at a tie.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-fd-reglu-backward": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-flightdeck",
@@ -1811,7 +1811,7 @@
         "noarch"
       ],
       "summary": "Route feed-forward activations through a ReLU gate. At a zero gate choose the zero subgradient.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-fd-residual-rms": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-flightdeck",
@@ -1823,7 +1823,7 @@
         "noarch"
       ],
       "summary": "Fuse a residual addition with pre-normalization and return the combined residual stream and scaled output.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-fd-rmsnorm-backward": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-flightdeck",
@@ -1835,7 +1835,7 @@
         "noarch"
       ],
       "summary": "Apply row RMS normalization with per-feature gain and return the input gradient and per-row gain contribution.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-fd-rmsprop-step": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-flightdeck",
@@ -1847,7 +1847,7 @@
         "noarch"
       ],
       "summary": "Smooth squared gradients with decay 0.99 and update parameters with a scale-adjusted step.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-fd-rope-pairs": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-flightdeck",
@@ -1859,7 +1859,7 @@
         "noarch"
       ],
       "summary": "Rotate even and odd feature pairs with supplied sine and cosine tables and backpropagate to the input pair.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-fd-softmax-backward": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-flightdeck",
@@ -1871,7 +1871,7 @@
         "noarch"
       ],
       "summary": "Normalize attention scores along each row and compute the softmax vector-Jacobian product.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-fd-squared-hinge": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-flightdeck",
@@ -1883,7 +1883,7 @@
         "noarch"
       ],
       "summary": "Train a margin classifier with labels minus one or plus one and a squared margin deficit.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-fd-swiglu-backward": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-flightdeck",
@@ -1895,7 +1895,7 @@
         "noarch"
       ],
       "summary": "Run a SwiGLU gate and return gradients to both halves of a transformer feed-forward projection.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-fd-teacher-ema": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-flightdeck",
@@ -1907,7 +1907,7 @@
         "noarch"
       ],
       "summary": "Advance an exponential-moving-average teacher and track the mean squared gap from the current student. Decay lies in [0,1].",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-fd-teacher-fit": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-flightdeck",
@@ -1919,7 +1919,7 @@
         "noarch"
       ],
       "summary": "Distil a teacher into student logits with temperature two and the temperature-squared loss convention.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-fd-ternary-compress": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-flightdeck",
@@ -1931,7 +1931,7 @@
         "noarch"
       ],
       "summary": "Threshold small gradient coordinates and reconstruct retained signs with their mean absolute magnitude. Supply a nonnegative per-row threshold.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-fd-unit-embeddings": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-flightdeck",
@@ -1943,7 +1943,7 @@
         "noarch"
       ],
       "summary": "Normalize retrieval embeddings to near-unit length and differentiate a row objective through the normalization.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-fd-weighted-accumulation": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-flightdeck",
@@ -1955,10 +1955,10 @@
         "noarch"
       ],
       "summary": "Merge two per-example mean gradients using their counts, then emit the merged mean and new count. Nonnegative counts are row constants.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-feature-freeze": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-feature-freeze",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-feature-freeze",
       "doc_url": "https://nest.blyx-lang.space/packages/feature_freeze.html",
       "home": "https://nest.blyx-lang.space/packages/feature_freeze.html",
       "license": "MIT",
@@ -1967,7 +1967,7 @@
         "noarch"
       ],
       "summary": "Bind a model fit to one feature schema and request re-encoding when a serving schema differs.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-fieldcost": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-fieldcost",
@@ -2018,7 +2018,7 @@
       "version": "0.1.1"
     },
     "blyx-flamingo": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-flamingo",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-flamingo",
       "doc_url": "https://nest.blyx-lang.space/packages/flamingo.html",
       "home": "https://nest.blyx-lang.space/packages/flamingo.html",
       "license": "MIT OR Apache-2.0",
@@ -2027,7 +2027,7 @@
         "noarch"
       ],
       "summary": "Produce chart-ready axis limits and labeled tick spacing from raw data.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-fletcher16-bytes": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-fletcher16-bytes",
@@ -2066,7 +2066,7 @@
       "version": "0.1.1"
     },
     "blyx-focus-trap": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-focus-trap",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-focus-trap",
       "doc_url": "https://nest.blyx-lang.space/packages/focus_trap.html",
       "home": "https://nest.blyx-lang.space/packages/focus_trap.html",
       "license": "MIT",
@@ -2075,10 +2075,10 @@
         "noarch"
       ],
       "summary": "Cycle keyboard focus around a modal boundary and release focus on dismissal.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-fold-holdout": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-fold-holdout",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-fold-holdout",
       "doc_url": "https://nest.blyx-lang.space/packages/fold_holdout.html",
       "home": "https://nest.blyx-lang.space/packages/fold_holdout.html",
       "license": "MIT",
@@ -2087,10 +2087,10 @@
         "noarch"
       ],
       "summary": "Fence training and scoring by fold ID so a late training completion cannot score the wrong holdout.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-footnote-bind": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-footnote-bind",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-footnote-bind",
       "doc_url": "https://nest.blyx-lang.space/packages/footnote_bind.html",
       "home": "https://nest.blyx-lang.space/packages/footnote_bind.html",
       "license": "MIT",
@@ -2099,7 +2099,7 @@
         "noarch"
       ],
       "summary": "Resolve forward footnote references and block typesetting while the outstanding count is positive.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-foreignmiss": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-foreignmiss",
@@ -2114,7 +2114,7 @@
       "version": "0.1.0"
     },
     "blyx-frame-reorder": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-frame-reorder",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-frame-reorder",
       "doc_url": "https://nest.blyx-lang.space/packages/frame_reorder.html",
       "home": "https://nest.blyx-lang.space/packages/frame_reorder.html",
       "license": "MIT",
@@ -2123,7 +2123,7 @@
         "noarch"
       ],
       "summary": "Deliver frames on the expected sequence number and signal missing ranges to the decoder.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-framesignal": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-framesignal",
@@ -2150,7 +2150,7 @@
       "version": "0.1.0"
     },
     "blyx-fulmar": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-fulmar",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-fulmar",
       "doc_url": "https://nest.blyx-lang.space/packages/fulmar.html",
       "home": "https://nest.blyx-lang.space/packages/fulmar.html",
       "license": "MIT OR Apache-2.0",
@@ -2159,10 +2159,10 @@
         "noarch"
       ],
       "summary": "Choose a contiguous commit offset from an out-of-order delivery trace.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-game-rounds": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-game-rounds",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-game-rounds",
       "doc_url": "https://nest.blyx-lang.space/packages/game_rounds.html",
       "home": "https://nest.blyx-lang.space/packages/game_rounds.html",
       "license": "MIT",
@@ -2171,7 +2171,7 @@
         "noarch"
       ],
       "summary": "Advance a fixed-length round counter through scoring, disputes and finalization.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-gaphold": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-gaphold",
@@ -2186,7 +2186,7 @@
       "version": "0.1.1"
     },
     "blyx-gauge-hysteresis": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-gauge-hysteresis",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-gauge-hysteresis",
       "doc_url": "https://nest.blyx-lang.space/packages/gauge_hysteresis.html",
       "home": "https://nest.blyx-lang.space/packages/gauge_hysteresis.html",
       "license": "MIT",
@@ -2195,7 +2195,7 @@
         "noarch"
       ],
       "summary": "Raise and clear a flood-gauge advisory with a lower reset band using integer level units.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-geobounds": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-geobounds",
@@ -2210,7 +2210,7 @@
       "version": "0.1.0"
     },
     "blyx-gesture-hold": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-gesture-hold",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-gesture-hold",
       "doc_url": "https://nest.blyx-lang.space/packages/gesture_hold.html",
       "home": "https://nest.blyx-lang.space/packages/gesture_hold.html",
       "license": "MIT",
@@ -2219,10 +2219,10 @@
         "noarch"
       ],
       "summary": "Recognize a long press on a logical clock and suppress it after sufficient movement or early release.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-gift-balance": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-gift-balance",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-gift-balance",
       "doc_url": "https://nest.blyx-lang.space/packages/gift_balance.html",
       "home": "https://nest.blyx-lang.space/packages/gift_balance.html",
       "license": "MIT",
@@ -2231,7 +2231,7 @@
         "noarch"
       ],
       "summary": "Redeem a prepaid balance multiple times, decline overdrafts, and close an exhausted card.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-gini-impurity": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-gini-impurity",
@@ -2246,7 +2246,7 @@
       "version": "0.1.1"
     },
     "blyx-gradient-barrier": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-gradient-barrier",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-gradient-barrier",
       "doc_url": "https://nest.blyx-lang.space/packages/gradient_barrier.html",
       "home": "https://nest.blyx-lang.space/packages/gradient_barrier.html",
       "license": "MIT",
@@ -2255,7 +2255,7 @@
         "noarch"
       ],
       "summary": "Coordinate a fixed count of host-deduplicated gradient contributions before a single optimizer step.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-graphdegree": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-graphdegree",
@@ -2270,7 +2270,7 @@
       "version": "0.1.0"
     },
     "blyx-grebe": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-grebe",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-grebe",
       "doc_url": "https://nest.blyx-lang.space/packages/grebe.html",
       "home": "https://nest.blyx-lang.space/packages/grebe.html",
       "license": "MIT OR Apache-2.0",
@@ -2279,7 +2279,7 @@
         "noarch"
       ],
       "summary": "Build a repeatable keyset page and return the exact next cursor.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-gregorianday": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-gregorianday",
@@ -2306,7 +2306,7 @@
       "version": "0.1.1"
     },
     "blyx-grid-resample": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-grid-resample",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-grid-resample",
       "doc_url": "https://nest.blyx-lang.space/packages/grid_resample.html",
       "home": "https://nest.blyx-lang.space/packages/grid_resample.html",
       "license": "MIT",
@@ -2315,7 +2315,7 @@
         "noarch"
       ],
       "summary": "Track remaining destination rows during raster reprojection and require an explicit nodata audit before release.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-gridcover": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-gridcover",
@@ -2342,7 +2342,7 @@
       "version": "0.1.0"
     },
     "blyx-harrier": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-harrier",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-harrier",
       "doc_url": "https://nest.blyx-lang.space/packages/harrier.html",
       "home": "https://nest.blyx-lang.space/packages/harrier.html",
       "license": "MIT OR Apache-2.0",
@@ -2351,7 +2351,7 @@
         "noarch"
       ],
       "summary": "Apply time and assurance policy to a session after upstream identity verification.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-heldout-group": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-heldout-group",
@@ -2366,7 +2366,7 @@
       "version": "0.1.1"
     },
     "blyx-heron": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-heron",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-heron",
       "doc_url": "https://nest.blyx-lang.space/packages/heron.html",
       "home": "https://nest.blyx-lang.space/packages/heron.html",
       "license": "MIT OR Apache-2.0",
@@ -2375,7 +2375,7 @@
         "noarch"
       ],
       "summary": "Track one sensor feed’s accepted messages, duplicate sequence numbers, out-of-order arrivals and missed deadlines.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-histquantile": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-histquantile",
@@ -2390,7 +2390,7 @@
       "version": "0.1.0"
     },
     "blyx-hoopoe": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-hoopoe",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-hoopoe",
       "doc_url": "https://nest.blyx-lang.space/packages/hoopoe.html",
       "home": "https://nest.blyx-lang.space/packages/hoopoe.html",
       "license": "MIT OR Apache-2.0",
@@ -2399,7 +2399,7 @@
         "noarch"
       ],
       "summary": "Plan a thumbnail and check the decoded pixel buffer against a byte budget.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-horner-eval": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-horner-eval",
@@ -2414,7 +2414,7 @@
       "version": "0.1.1"
     },
     "blyx-ibis": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-ibis",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-ibis",
       "doc_url": "https://nest.blyx-lang.space/packages/ibis.html",
       "home": "https://nest.blyx-lang.space/packages/ibis.html",
       "license": "MIT OR Apache-2.0",
@@ -2423,10 +2423,10 @@
         "noarch"
       ],
       "summary": "Reconcile an invoice with split payments in integer minor units.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-incident-silence": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-incident-silence",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-incident-silence",
       "doc_url": "https://nest.blyx-lang.space/packages/incident_silence.html",
       "home": "https://nest.blyx-lang.space/packages/incident_silence.html",
       "license": "MIT",
@@ -2435,7 +2435,7 @@
         "noarch"
       ],
       "summary": "Suppress repeated notifications until a quiet period expires while allowing severity escalation.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-indentsteps": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-indentsteps",
@@ -2450,7 +2450,7 @@
       "version": "0.1.0"
     },
     "blyx-inference-batch": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-inference-batch",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-inference-batch",
       "doc_url": "https://nest.blyx-lang.space/packages/inference_batch.html",
       "home": "https://nest.blyx-lang.space/packages/inference_batch.html",
       "license": "MIT",
@@ -2459,10 +2459,10 @@
         "noarch"
       ],
       "summary": "Seal variable-size inference requests by a token budget and carry the first oversized arrival to the next batch.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-inspection-lot": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-inspection-lot",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-inspection-lot",
       "doc_url": "https://nest.blyx-lang.space/packages/inspection_lot.html",
       "home": "https://nest.blyx-lang.space/packages/inspection_lot.html",
       "license": "MIT",
@@ -2471,7 +2471,7 @@
         "noarch"
       ],
       "summary": "Release, reject or rework a lot based on observed defects and its configured acceptance limit.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-installment-piece": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-installment-piece",
@@ -2486,7 +2486,7 @@
       "version": "0.1.1"
     },
     "blyx-instrument-zero": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-instrument-zero",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-instrument-zero",
       "doc_url": "https://nest.blyx-lang.space/packages/instrument_zero.html",
       "home": "https://nest.blyx-lang.space/packages/instrument_zero.html",
       "license": "MIT",
@@ -2495,7 +2495,7 @@
         "noarch"
       ],
       "summary": "Apply a zero-offset correction only after repeated reference measurements agree within one count.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-integer-sqrt": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-integer-sqrt",
@@ -2558,7 +2558,7 @@
       "version": "0.1.1"
     },
     "blyx-jacana": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-jacana",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-jacana",
       "doc_url": "https://nest.blyx-lang.space/packages/jacana.html",
       "home": "https://nest.blyx-lang.space/packages/jacana.html",
       "license": "MIT OR Apache-2.0",
@@ -2567,7 +2567,7 @@
         "noarch"
       ],
       "summary": "Compare a crude event rate with a directly standardized rate.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-jittermean": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-jittermean",
@@ -2582,7 +2582,7 @@
       "version": "0.1.0"
     },
     "blyx-kestrel": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-kestrel",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-kestrel",
       "doc_url": "https://nest.blyx-lang.space/packages/kestrel.html",
       "home": "https://nest.blyx-lang.space/packages/kestrel.html",
       "license": "MIT OR Apache-2.0",
@@ -2591,7 +2591,7 @@
         "noarch"
       ],
       "summary": "Run a bounded number of simulation ticks per rendered frame, carry fractional frame time and interpolate a moving object between updates.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-keyduplicates": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-keyduplicates",
@@ -2618,7 +2618,7 @@
       "version": "0.1.0"
     },
     "blyx-kinglet": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-kinglet",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-kinglet",
       "doc_url": "https://nest.blyx-lang.space/packages/kinglet.html",
       "home": "https://nest.blyx-lang.space/packages/kinglet.html",
       "license": "MIT OR Apache-2.0",
@@ -2627,10 +2627,10 @@
         "noarch"
       ],
       "summary": "Map a checkpoint tensor slice to exact, shard-local byte ranges for storage or HTTP range readers.",
-      "version": "0.3.0"
+      "version": "0.4.0"
     },
     "blyx-kit-assembly": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-kit-assembly",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-kit-assembly",
       "doc_url": "https://nest.blyx-lang.space/packages/kit_assembly.html",
       "home": "https://nest.blyx-lang.space/packages/kit_assembly.html",
       "license": "MIT",
@@ -2639,10 +2639,10 @@
         "noarch"
       ],
       "summary": "Prevent packaging an incomplete kit and permit discovery of additional required components.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-label-consensus": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-label-consensus",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-label-consensus",
       "doc_url": "https://nest.blyx-lang.space/packages/label_consensus.html",
       "home": "https://nest.blyx-lang.space/packages/label_consensus.html",
       "license": "MIT",
@@ -2651,7 +2651,7 @@
         "noarch"
       ],
       "summary": "Require a second independent host-provided label to agree or route the sample for adjudication.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-lag-product": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-lag-product",
@@ -2666,7 +2666,7 @@
       "version": "0.1.1"
     },
     "blyx-lapwing": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-lapwing",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-lapwing",
       "doc_url": "https://nest.blyx-lang.space/packages/lapwing.html",
       "home": "https://nest.blyx-lang.space/packages/lapwing.html",
       "license": "MIT OR Apache-2.0",
@@ -2675,7 +2675,7 @@
         "noarch"
       ],
       "summary": "Preflight fixed-line document pagination with indivisible paragraphs.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-leaseclock": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-leaseclock",
@@ -2690,7 +2690,7 @@
       "version": "0.1.0"
     },
     "blyx-level-checkpoint": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-level-checkpoint",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-level-checkpoint",
       "doc_url": "https://nest.blyx-lang.space/packages/level_checkpoint.html",
       "home": "https://nest.blyx-lang.space/packages/level_checkpoint.html",
       "license": "MIT",
@@ -2699,7 +2699,7 @@
         "noarch"
       ],
       "summary": "Track forward game progress while allowing respawns only at a previously committed checkpoint.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-lineamount": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-lineamount",
@@ -2714,7 +2714,7 @@
       "version": "0.1.1"
     },
     "blyx-linearfit": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-linearfit",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-linearfit",
       "doc_url": "https://nest.blyx-lang.space/packages/linearfit.html",
       "home": "https://nest.blyx-lang.space/packages/linearfit.html",
       "license": "MIT OR Apache-2.0",
@@ -2723,7 +2723,7 @@
         "noarch"
       ],
       "summary": "Train a bilinear regression with factored examples, resume SGD, predict new pairs and query individual coefficients without allocating a dense weight matrix.",
-      "version": "0.3.0"
+      "version": "0.4.0"
     },
     "blyx-linefit": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-linefit",
@@ -2750,7 +2750,7 @@
       "version": "0.1.0"
     },
     "blyx-linnet": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-linnet",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-linnet",
       "doc_url": "https://nest.blyx-lang.space/packages/linnet.html",
       "home": "https://nest.blyx-lang.space/packages/linnet.html",
       "license": "MIT OR Apache-2.0",
@@ -2759,10 +2759,10 @@
         "noarch"
       ],
       "summary": "Summarize speech-activity intervals from a precomputed frame-level envelope.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-locale-bundle": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-locale-bundle",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-locale-bundle",
       "doc_url": "https://nest.blyx-lang.space/packages/locale_bundle.html",
       "home": "https://nest.blyx-lang.space/packages/locale_bundle.html",
       "license": "MIT",
@@ -2771,7 +2771,7 @@
         "noarch"
       ],
       "summary": "Collect a declared number of translated segments and hold publication while segments remain.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-longitude-delta": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-longitude-delta",
@@ -2798,7 +2798,7 @@
       "version": "0.1.0"
     },
     "blyx-loudness-pass": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-loudness-pass",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-loudness-pass",
       "doc_url": "https://nest.blyx-lang.space/packages/loudness_pass.html",
       "home": "https://nest.blyx-lang.space/packages/loudness_pass.html",
       "license": "MIT",
@@ -2807,7 +2807,7 @@
         "noarch"
       ],
       "summary": "Require a measured peak from a first pass before applying a bounded mastering target.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-lower-bound-pos": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-lower-bound-pos",
@@ -2834,7 +2834,7 @@
       "version": "0.1.1"
     },
     "blyx-magpie": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-magpie",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-magpie",
       "doc_url": "https://nest.blyx-lang.space/packages/magpie.html",
       "home": "https://nest.blyx-lang.space/packages/magpie.html",
       "license": "MIT OR Apache-2.0",
@@ -2843,10 +2843,10 @@
         "noarch"
       ],
       "summary": "Integrate an increasing sample grid and flag under-sampled sections.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-mail-merge-batch": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-mail-merge-batch",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-mail-merge-batch",
       "doc_url": "https://nest.blyx-lang.space/packages/mail_merge_batch.html",
       "home": "https://nest.blyx-lang.space/packages/mail_merge_batch.html",
       "license": "MIT",
@@ -2855,10 +2855,10 @@
         "noarch"
       ],
       "summary": "Track unsent records through merge, exclusion and validated spooling of an output batch.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-maintenance-slot": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-maintenance-slot",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-maintenance-slot",
       "doc_url": "https://nest.blyx-lang.space/packages/maintenance_slot.html",
       "home": "https://nest.blyx-lang.space/packages/maintenance_slot.html",
       "license": "MIT",
@@ -2867,7 +2867,7 @@
         "noarch"
       ],
       "summary": "Track the maintenance window deadline, prevent late starts and flag overrun on completion.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-majority-index": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-majority-index",
@@ -2882,7 +2882,7 @@
       "version": "0.1.1"
     },
     "blyx-martin": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-martin",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-martin",
       "doc_url": "https://nest.blyx-lang.space/packages/martin.html",
       "home": "https://nest.blyx-lang.space/packages/martin.html",
       "license": "MIT OR Apache-2.0",
@@ -2891,7 +2891,7 @@
         "noarch"
       ],
       "summary": "Decide whether another RPC attempt fits the remaining end-to-end deadline.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-matrix-diag-sum": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-matrix-diag-sum",
@@ -2930,7 +2930,7 @@
       "version": "0.1.1"
     },
     "blyx-media-rights": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-media-rights",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-media-rights",
       "doc_url": "https://nest.blyx-lang.space/packages/media_rights.html",
       "home": "https://nest.blyx-lang.space/packages/media_rights.html",
       "license": "MIT",
@@ -2939,7 +2939,7 @@
         "noarch"
       ],
       "summary": "Track the expiry of a licensed asset and direct the host to withdraw an expired public copy.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-median-three": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-median-three",
@@ -2954,7 +2954,7 @@
       "version": "0.1.1"
     },
     "blyx-merganser": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-merganser",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-merganser",
       "doc_url": "https://nest.blyx-lang.space/packages/merganser.html",
       "home": "https://nest.blyx-lang.space/packages/merganser.html",
       "license": "MIT OR Apache-2.0",
@@ -2963,7 +2963,7 @@
         "noarch"
       ],
       "summary": "Report drawdown depth and time below the running peak for a historical series.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-mergecounts": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-mergecounts",
@@ -2990,7 +2990,7 @@
       "version": "0.1.1"
     },
     "blyx-meter-rollover": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-meter-rollover",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-meter-rollover",
       "doc_url": "https://nest.blyx-lang.space/packages/meter_rollover.html",
       "home": "https://nest.blyx-lang.space/packages/meter_rollover.html",
       "license": "MIT",
@@ -2999,10 +2999,10 @@
         "noarch"
       ],
       "summary": "Detect dial rollover and report monotonically increasing meter readings or rollover corrections.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-microbatch-seal": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-microbatch-seal",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-microbatch-seal",
       "doc_url": "https://nest.blyx-lang.space/packages/microbatch_seal.html",
       "home": "https://nest.blyx-lang.space/packages/microbatch_seal.html",
       "license": "MIT",
@@ -3011,10 +3011,10 @@
         "noarch"
       ],
       "summary": "Close a microbatch on its target row count or an early flush and release only after sink confirmation.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-mirror-repair": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-mirror-repair",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-mirror-repair",
       "doc_url": "https://nest.blyx-lang.space/packages/mirror_repair.html",
       "home": "https://nest.blyx-lang.space/packages/mirror_repair.html",
       "license": "MIT",
@@ -3023,7 +3023,7 @@
         "noarch"
       ],
       "summary": "Schedule missing mirror blocks and disclose availability only after a consistency probe.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-missing-sequence": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-missing-sequence",
@@ -3038,7 +3038,7 @@
       "version": "0.1.1"
     },
     "blyx-modelgate": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-modelgate",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-modelgate",
       "doc_url": "https://nest.blyx-lang.space/packages/modelgate.html",
       "home": "https://nest.blyx-lang.space/packages/modelgate.html",
       "license": "MIT OR Apache-2.0",
@@ -3047,7 +3047,7 @@
         "noarch"
       ],
       "summary": "Compare two binary classifiers on the same observations and stop a release when mistake costs or Brier score regress.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-moments": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-moments",
@@ -3098,7 +3098,7 @@
       "version": "0.1.0"
     },
     "blyx-newsletter-proof": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-newsletter-proof",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-newsletter-proof",
       "doc_url": "https://nest.blyx-lang.space/packages/newsletter_proof.html",
       "home": "https://nest.blyx-lang.space/packages/newsletter_proof.html",
       "license": "MIT",
@@ -3107,7 +3107,7 @@
         "noarch"
       ],
       "summary": "Invalidate a newsletter proof after a revision and bind the send request to the approved proof.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-newton-step": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-newton-step",
@@ -3134,7 +3134,7 @@
       "version": "0.1.1"
     },
     "blyx-nightingale": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-nightingale",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-nightingale",
       "doc_url": "https://nest.blyx-lang.space/packages/nightingale.html",
       "home": "https://nest.blyx-lang.space/packages/nightingale.html",
       "license": "MIT OR Apache-2.0",
@@ -3143,10 +3143,10 @@
         "noarch"
       ],
       "summary": "Bound a percentile from histogram counts without inventing a within-bin value.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-nuthatch": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-nuthatch",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-nuthatch",
       "doc_url": "https://nest.blyx-lang.space/packages/nuthatch.html",
       "home": "https://nest.blyx-lang.space/packages/nuthatch.html",
       "license": "MIT OR Apache-2.0",
@@ -3155,10 +3155,10 @@
         "noarch"
       ],
       "summary": "Wrap a message and preserve a valid scroll position after resizing a terminal.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-ocr-review": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-ocr-review",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-ocr-review",
       "doc_url": "https://nest.blyx-lang.space/packages/ocr_review.html",
       "home": "https://nest.blyx-lang.space/packages/ocr_review.html",
       "license": "MIT",
@@ -3167,10 +3167,10 @@
         "noarch"
       ],
       "summary": "Route pages below a caller-provided confidence cutoff to human correction before indexing.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-offline-drafts": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-offline-drafts",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-offline-drafts",
       "doc_url": "https://nest.blyx-lang.space/packages/offline_drafts.html",
       "home": "https://nest.blyx-lang.space/packages/offline_drafts.html",
       "license": "MIT",
@@ -3179,7 +3179,7 @@
         "noarch"
       ],
       "summary": "Accumulate offline edits and keep dirty status until the uploaded revision is acknowledged.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-offsetgap": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-offsetgap",
@@ -3218,7 +3218,7 @@
       "version": "0.1.1"
     },
     "blyx-oriole": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-oriole",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-oriole",
       "doc_url": "https://nest.blyx-lang.space/packages/oriole.html",
       "home": "https://nest.blyx-lang.space/packages/oriole.html",
       "license": "MIT OR Apache-2.0",
@@ -3227,10 +3227,10 @@
         "noarch"
       ],
       "summary": "Decide whether a scheduled revision can go live after independent review.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-osprey": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-osprey",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-osprey",
       "doc_url": "https://nest.blyx-lang.space/packages/osprey.html",
       "home": "https://nest.blyx-lang.space/packages/osprey.html",
       "license": "MIT OR Apache-2.0",
@@ -3239,10 +3239,10 @@
         "noarch"
       ],
       "summary": "Score a detection against a reference after clipping both to the camera frame.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-outbox-delivery": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-outbox-delivery",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-outbox-delivery",
       "doc_url": "https://nest.blyx-lang.space/packages/outbox_delivery.html",
       "home": "https://nest.blyx-lang.space/packages/outbox_delivery.html",
       "license": "MIT",
@@ -3251,10 +3251,10 @@
         "noarch"
       ],
       "summary": "Coordinate durable outbox insertion, delivery and acknowledgement with a stable message ID.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-outline-depth": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-outline-depth",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-outline-depth",
       "doc_url": "https://nest.blyx-lang.space/packages/outline_depth.html",
       "home": "https://nest.blyx-lang.space/packages/outline_depth.html",
       "license": "MIT",
@@ -3263,7 +3263,7 @@
         "noarch"
       ],
       "summary": "Enforce one-level heading descent while allowing returns to outer levels when constructing an outline.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-packbits-extent": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-packbits-extent",
@@ -3314,7 +3314,7 @@
       "version": "0.1.1"
     },
     "blyx-pallet-break": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-pallet-break",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-pallet-break",
       "doc_url": "https://nest.blyx-lang.space/packages/pallet_break.html",
       "home": "https://nest.blyx-lang.space/packages/pallet_break.html",
       "license": "MIT",
@@ -3323,10 +3323,10 @@
         "noarch"
       ],
       "summary": "Pick whole cases from a pallet and direct residual loose units to repacking.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-panorama-stitch": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-panorama-stitch",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-panorama-stitch",
       "doc_url": "https://nest.blyx-lang.space/packages/panorama_stitch.html",
       "home": "https://nest.blyx-lang.space/packages/panorama_stitch.html",
       "license": "MIT",
@@ -3335,10 +3335,10 @@
         "noarch"
       ],
       "summary": "Track overlapping frame pairs and require a solved alignment before blending.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-parcel-claim": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-parcel-claim",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-parcel-claim",
       "doc_url": "https://nest.blyx-lang.space/packages/parcel_claim.html",
       "home": "https://nest.blyx-lang.space/packages/parcel_claim.html",
       "license": "MIT",
@@ -3347,7 +3347,7 @@
         "noarch"
       ],
       "summary": "Hold a lost-parcel claim during carrier investigation and cancel compensation when delivery wins the race.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-pcm-sign-extend": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-pcm-sign-extend",
@@ -3362,7 +3362,7 @@
       "version": "0.1.1"
     },
     "blyx-pdf-signature-set": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-pdf-signature-set",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-pdf-signature-set",
       "doc_url": "https://nest.blyx-lang.space/packages/pdf_signature_set.html",
       "home": "https://nest.blyx-lang.space/packages/pdf_signature_set.html",
       "license": "MIT",
@@ -3371,7 +3371,7 @@
         "noarch"
       ],
       "summary": "Collect signature fields for a PDF packet and prevent flattening while fields remain empty.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-peak-sample-index": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-peak-sample-index",
@@ -3398,7 +3398,7 @@
       "version": "0.1.0"
     },
     "blyx-pelican": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-pelican",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-pelican",
       "doc_url": "https://nest.blyx-lang.space/packages/pelican.html",
       "home": "https://nest.blyx-lang.space/packages/pelican.html",
       "license": "MIT OR Apache-2.0",
@@ -3407,7 +3407,7 @@
         "noarch"
       ],
       "summary": "Compare per-request aligned I/O with coalesced unaligned reads for a sorted trace.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-periodic-index": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-periodic-index",
@@ -3434,7 +3434,7 @@
       "version": "0.1.1"
     },
     "blyx-petrel": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-petrel",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-petrel",
       "doc_url": "https://nest.blyx-lang.space/packages/petrel.html",
       "home": "https://nest.blyx-lang.space/packages/petrel.html",
       "license": "MIT OR Apache-2.0",
@@ -3443,7 +3443,7 @@
         "noarch"
       ],
       "summary": "Admit an immediate charge or report the wait a request can afford.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-piecewise-interp": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-piecewise-interp",
@@ -3458,7 +3458,7 @@
       "version": "0.1.1"
     },
     "blyx-pintail": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-pintail",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-pintail",
       "doc_url": "https://nest.blyx-lang.space/packages/pintail.html",
       "home": "https://nest.blyx-lang.space/packages/pintail.html",
       "license": "MIT OR Apache-2.0",
@@ -3467,10 +3467,10 @@
         "noarch"
       ],
       "summary": "Compare long-only portfolio snapshots under a one-way turnover budget.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-pipit": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-pipit",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-pipit",
       "doc_url": "https://nest.blyx-lang.space/packages/pipit.html",
       "home": "https://nest.blyx-lang.space/packages/pipit.html",
       "license": "MIT OR Apache-2.0",
@@ -3479,7 +3479,7 @@
         "noarch"
       ],
       "summary": "Plan the next CLI batch from child exit codes and a failure allowance.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-pixel-luma": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-pixel-luma",
@@ -3494,7 +3494,7 @@
       "version": "0.1.1"
     },
     "blyx-plover": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-plover",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-plover",
       "doc_url": "https://nest.blyx-lang.space/packages/plover.html",
       "home": "https://nest.blyx-lang.space/packages/plover.html",
       "license": "MIT OR Apache-2.0",
@@ -3503,7 +3503,7 @@
         "noarch"
       ],
       "summary": "Gate alerts on error-budget burn in both a short and a long window.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-point-in-ring": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-point-in-ring",
@@ -3554,7 +3554,7 @@
       "version": "0.1.1"
     },
     "blyx-print-imposition": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-print-imposition",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-print-imposition",
       "doc_url": "https://nest.blyx-lang.space/packages/print_imposition.html",
       "home": "https://nest.blyx-lang.space/packages/print_imposition.html",
       "license": "MIT",
@@ -3563,10 +3563,10 @@
         "noarch"
       ],
       "summary": "Complete paired front and back impressions before counting a duplex sheet as finished.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-proxy-encode": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-proxy-encode",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-proxy-encode",
       "doc_url": "https://nest.blyx-lang.space/packages/proxy_encode.html",
       "home": "https://nest.blyx-lang.space/packages/proxy_encode.html",
       "license": "MIT",
@@ -3575,10 +3575,10 @@
         "noarch"
       ],
       "summary": "Bind a low-resolution editing proxy to an original asset ID and support regeneration after rejection.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-quail": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-quail",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-quail",
       "doc_url": "https://nest.blyx-lang.space/packages/quail.html",
       "home": "https://nest.blyx-lang.space/packages/quail.html",
       "license": "MIT OR Apache-2.0",
@@ -3587,7 +3587,7 @@
         "noarch"
       ],
       "summary": "Simulate a short real-amplitude single-qubit circuit and compare shot counts.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-quarter-index": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-quarter-index",
@@ -3650,7 +3650,7 @@
       "version": "0.1.0"
     },
     "blyx-raven": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-raven",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-raven",
       "doc_url": "https://nest.blyx-lang.space/packages/raven.html",
       "home": "https://nest.blyx-lang.space/packages/raven.html",
       "license": "MIT OR Apache-2.0",
@@ -3659,7 +3659,7 @@
         "noarch"
       ],
       "summary": "Budget a bounded log buffer while preserving higher-severity events first.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-readoutfreq": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-readoutfreq",
@@ -3686,7 +3686,7 @@
       "version": "0.1.0"
     },
     "blyx-reboot-ring": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-reboot-ring",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-reboot-ring",
       "doc_url": "https://nest.blyx-lang.space/packages/reboot_ring.html",
       "home": "https://nest.blyx-lang.space/packages/reboot_ring.html",
       "license": "MIT",
@@ -3695,7 +3695,7 @@
         "noarch"
       ],
       "summary": "Admit nodes to a rolling reboot one at a time and wait for each health check before the next node.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-recordspan": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-recordspan",
@@ -3710,7 +3710,7 @@
       "version": "0.1.0"
     },
     "blyx-redstart": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-redstart",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-redstart",
       "doc_url": "https://nest.blyx-lang.space/packages/redstart.html",
       "home": "https://nest.blyx-lang.space/packages/redstart.html",
       "license": "MIT OR Apache-2.0",
@@ -3719,7 +3719,7 @@
         "noarch"
       ],
       "summary": "Update a binary-event model and report uncertainty in its probability.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-releasewindow": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-releasewindow",
@@ -3746,7 +3746,7 @@
       "version": "0.1.1"
     },
     "blyx-rental-turnaround": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-rental-turnaround",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-rental-turnaround",
       "doc_url": "https://nest.blyx-lang.space/packages/rental_turnaround.html",
       "home": "https://nest.blyx-lang.space/packages/rental_turnaround.html",
       "license": "MIT",
@@ -3755,10 +3755,10 @@
         "noarch"
       ],
       "summary": "Bind returned equipment to its rental ID and require cleaning or repair before reissue.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-replica-promote": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-replica-promote",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-replica-promote",
       "doc_url": "https://nest.blyx-lang.space/packages/replica_promote.html",
       "home": "https://nest.blyx-lang.space/packages/replica_promote.html",
       "license": "MIT",
@@ -3767,7 +3767,7 @@
         "noarch"
       ],
       "summary": "Fence a replica promotion against its required log offset before announcing a new primary.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-requiredset": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-requiredset",
@@ -3794,7 +3794,7 @@
       "version": "0.1.1"
     },
     "blyx-residualwatch": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-residualwatch",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-residualwatch",
       "doc_url": "https://nest.blyx-lang.space/packages/residualwatch.html",
       "home": "https://nest.blyx-lang.space/packages/residualwatch.html",
       "license": "MIT OR Apache-2.0",
@@ -3803,10 +3803,10 @@
         "noarch"
       ],
       "summary": "Monitor prediction drift by detecting sustained upward or downward changes in errors against a frozen reference period.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-restore-drill": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-restore-drill",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-restore-drill",
       "doc_url": "https://nest.blyx-lang.space/packages/restore_drill.html",
       "home": "https://nest.blyx-lang.space/packages/restore_drill.html",
       "license": "MIT",
@@ -3815,7 +3815,7 @@
         "noarch"
       ],
       "summary": "Verify restored row counts and run a read probe before declaring a recovery drill successful.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-resumeindex": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-resumeindex",
@@ -3854,7 +3854,7 @@
       "version": "0.1.0"
     },
     "blyx-return-triage": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-return-triage",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-return-triage",
       "doc_url": "https://nest.blyx-lang.space/packages/return_triage.html",
       "home": "https://nest.blyx-lang.space/packages/return_triage.html",
       "license": "MIT",
@@ -3863,7 +3863,7 @@
         "noarch"
       ],
       "summary": "Route inspected returns to stock, repair, or disposal while preserving the return authorization ID.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-reviewquorum": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-reviewquorum",
@@ -3914,7 +3914,7 @@
       "version": "0.1.1"
     },
     "blyx-robin": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-robin",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-robin",
       "doc_url": "https://nest.blyx-lang.space/packages/robin.html",
       "home": "https://nest.blyx-lang.space/packages/robin.html",
       "license": "MIT OR Apache-2.0",
@@ -3923,7 +3923,7 @@
         "noarch"
       ],
       "summary": "Convert a validated civil date into an ordinal, weekday and comparable day number.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-row-stride-align": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-row-stride-align",
@@ -3962,7 +3962,7 @@
       "version": "0.1.0"
     },
     "blyx-sample-custody": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-sample-custody",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-sample-custody",
       "doc_url": "https://nest.blyx-lang.space/packages/sample_custody.html",
       "home": "https://nest.blyx-lang.space/packages/sample_custody.html",
       "license": "MIT",
@@ -3971,7 +3971,7 @@
         "noarch"
       ],
       "summary": "Track custody of a field sample across dispatch and receipt with a matching seal number.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-samplequota": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-samplequota",
@@ -3986,7 +3986,7 @@
       "version": "0.1.0"
     },
     "blyx-sanderling": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-sanderling",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-sanderling",
       "doc_url": "https://nest.blyx-lang.space/packages/sanderling.html",
       "home": "https://nest.blyx-lang.space/packages/sanderling.html",
       "license": "MIT OR Apache-2.0",
@@ -3995,10 +3995,10 @@
         "noarch"
       ],
       "summary": "Choose a cache serving mode from stored age, local elapsed time and grace policy.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-sandpiper": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-sandpiper",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-sandpiper",
       "doc_url": "https://nest.blyx-lang.space/packages/sandpiper.html",
       "home": "https://nest.blyx-lang.space/packages/sandpiper.html",
       "license": "MIT OR Apache-2.0",
@@ -4007,10 +4007,10 @@
         "noarch"
       ],
       "summary": "Schedule a deterministic redelivery after both lease expiry and retry backoff.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-savepoint-batch": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-savepoint-batch",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-savepoint-batch",
       "doc_url": "https://nest.blyx-lang.space/packages/savepoint_batch.html",
       "home": "https://nest.blyx-lang.space/packages/savepoint_batch.html",
       "license": "MIT",
@@ -4019,10 +4019,10 @@
         "noarch"
       ],
       "summary": "Control a nested transaction using a savepoint depth and reject outer commit before nested scopes close.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-scene-stream": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-scene-stream",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-scene-stream",
       "doc_url": "https://nest.blyx-lang.space/packages/scene_stream.html",
       "home": "https://nest.blyx-lang.space/packages/scene_stream.html",
       "license": "MIT",
@@ -4031,10 +4031,10 @@
         "noarch"
       ],
       "summary": "Load a destination game scene before detaching the current scene and discard stale load callbacks.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-schema-shadow": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-schema-shadow",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-schema-shadow",
       "doc_url": "https://nest.blyx-lang.space/packages/schema_shadow.html",
       "home": "https://nest.blyx-lang.space/packages/schema_shadow.html",
       "license": "MIT",
@@ -4043,7 +4043,7 @@
         "noarch"
       ],
       "summary": "Protect a shadow-table cutover until the declared row backfill and an explicit consistency check finish.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-schemaguard": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-schemaguard",
@@ -4070,7 +4070,7 @@
       "version": "0.1.1"
     },
     "blyx-segment-roll": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-segment-roll",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-segment-roll",
       "doc_url": "https://nest.blyx-lang.space/packages/segment_roll.html",
       "home": "https://nest.blyx-lang.space/packages/segment_roll.html",
       "license": "MIT",
@@ -4079,7 +4079,7 @@
         "noarch"
       ],
       "summary": "Roll bounded log segments without losing the append that triggered rotation.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-semvercore": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-semvercore",
@@ -4094,7 +4094,7 @@
       "version": "0.1.0"
     },
     "blyx-sensor-warmup": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-sensor-warmup",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-sensor-warmup",
       "doc_url": "https://nest.blyx-lang.space/packages/sensor_warmup.html",
       "home": "https://nest.blyx-lang.space/packages/sensor_warmup.html",
       "license": "MIT",
@@ -4103,7 +4103,7 @@
         "noarch"
       ],
       "summary": "Hold measurements during a sensor warm-up countdown and restart calibration after a reset.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-sequence-edit-distance": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-sequence-edit-distance",
@@ -4142,7 +4142,7 @@
       "version": "0.1.1"
     },
     "blyx-sheet-recalc": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-sheet-recalc",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-sheet-recalc",
       "doc_url": "https://nest.blyx-lang.space/packages/sheet_recalc.html",
       "home": "https://nest.blyx-lang.space/packages/sheet_recalc.html",
       "license": "MIT",
@@ -4151,7 +4151,7 @@
         "noarch"
       ],
       "summary": "Fence cached spreadsheet results to the revision that triggered recalculation.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-shelf-life-pick": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-shelf-life-pick",
@@ -4178,7 +4178,7 @@
       "version": "0.1.0"
     },
     "blyx-shrike": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-shrike",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-shrike",
       "doc_url": "https://nest.blyx-lang.space/packages/shrike.html",
       "home": "https://nest.blyx-lang.space/packages/shrike.html",
       "license": "MIT OR Apache-2.0",
@@ -4187,7 +4187,7 @@
         "noarch"
       ],
       "summary": "Combine lexical and semantic search results by rank, then walk the merged list in a deterministic order.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-signal-energy": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-signal-energy",
@@ -4202,7 +4202,7 @@
       "version": "0.1.1"
     },
     "blyx-silence-gate": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-silence-gate",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-silence-gate",
       "doc_url": "https://nest.blyx-lang.space/packages/silence_gate.html",
       "home": "https://nest.blyx-lang.space/packages/silence_gate.html",
       "license": "MIT",
@@ -4211,7 +4211,7 @@
         "noarch"
       ],
       "summary": "Use separate open and close amplitude thresholds to prevent chatter in an audio gate.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-simpson-uniform": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-simpson-uniform",
@@ -4226,7 +4226,7 @@
       "version": "0.1.1"
     },
     "blyx-siskin": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-siskin",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-siskin",
       "doc_url": "https://nest.blyx-lang.space/packages/siskin.html",
       "home": "https://nest.blyx-lang.space/packages/siskin.html",
       "license": "MIT OR Apache-2.0",
@@ -4235,10 +4235,10 @@
         "noarch"
       ],
       "summary": "Inspect a cash-flow schedule for shortfalls that disappear by the closing date.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-skimmer": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-skimmer",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-skimmer",
       "doc_url": "https://nest.blyx-lang.space/packages/skimmer.html",
       "home": "https://nest.blyx-lang.space/packages/skimmer.html",
       "license": "MIT OR Apache-2.0",
@@ -4247,7 +4247,7 @@
         "noarch"
       ],
       "summary": "Compare parity and marginal balance in two-bit shot data.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-sloburn": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-sloburn",
@@ -4274,7 +4274,7 @@
       "version": "0.1.1"
     },
     "blyx-snapshot-fence": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-snapshot-fence",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-snapshot-fence",
       "doc_url": "https://nest.blyx-lang.space/packages/snapshot_fence.html",
       "home": "https://nest.blyx-lang.space/packages/snapshot_fence.html",
       "license": "MIT",
@@ -4283,7 +4283,7 @@
         "noarch"
       ],
       "summary": "Buffer changes during snapshot export and release the change feed only at a matching snapshot fence.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-sorted-overlap-count": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-sorted-overlap-count",
@@ -4310,7 +4310,7 @@
       "version": "0.1.0"
     },
     "blyx-split-tender": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-split-tender",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-split-tender",
       "doc_url": "https://nest.blyx-lang.space/packages/split_tender.html",
       "home": "https://nest.blyx-lang.space/packages/split_tender.html",
       "license": "MIT",
@@ -4319,10 +4319,10 @@
         "noarch"
       ],
       "summary": "Collect installments in minor units and prevent capture above the outstanding order balance.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-spoonbill": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-spoonbill",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-spoonbill",
       "doc_url": "https://nest.blyx-lang.space/packages/spoonbill.html",
       "home": "https://nest.blyx-lang.space/packages/spoonbill.html",
       "license": "MIT OR Apache-2.0",
@@ -4331,10 +4331,10 @@
         "noarch"
       ],
       "summary": "Preflight caption cue timings against an explicit overlap policy.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-sprite-sheet": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-sprite-sheet",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-sprite-sheet",
       "doc_url": "https://nest.blyx-lang.space/packages/sprite_sheet.html",
       "home": "https://nest.blyx-lang.space/packages/sprite_sheet.html",
       "license": "MIT",
@@ -4343,7 +4343,7 @@
         "noarch"
       ],
       "summary": "Assign frames into a fixed-capacity sprite atlas and reject an incomplete finalization.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-stable-rank": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-stable-rank",
@@ -4370,7 +4370,7 @@
       "version": "0.1.0"
     },
     "blyx-starling": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-starling",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-starling",
       "doc_url": "https://nest.blyx-lang.space/packages/starling.html",
       "home": "https://nest.blyx-lang.space/packages/starling.html",
       "license": "MIT OR Apache-2.0",
@@ -4379,7 +4379,7 @@
         "noarch"
       ],
       "summary": "Estimate resource capacity and actual occupied time from a booking schedule.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-statusretry": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-statusretry",
@@ -4430,7 +4430,7 @@
       "version": "0.1.1"
     },
     "blyx-stream-watermark": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-stream-watermark",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-stream-watermark",
       "doc_url": "https://nest.blyx-lang.space/packages/stream_watermark.html",
       "home": "https://nest.blyx-lang.space/packages/stream_watermark.html",
       "license": "MIT",
@@ -4439,7 +4439,7 @@
         "noarch"
       ],
       "summary": "Advance an event-time watermark monotonically and route late arrivals for correction.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-striped-owner": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-striped-owner",
@@ -4454,7 +4454,7 @@
       "version": "0.1.1"
     },
     "blyx-subscription-grace": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-subscription-grace",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-subscription-grace",
       "doc_url": "https://nest.blyx-lang.space/packages/subscription_grace.html",
       "home": "https://nest.blyx-lang.space/packages/subscription_grace.html",
       "license": "MIT",
@@ -4463,10 +4463,10 @@
         "noarch"
       ],
       "summary": "Control renewal, grace-period expiration and reactivation by comparing absolute billing deadlines.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-subtitle-clock": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-subtitle-clock",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-subtitle-clock",
       "doc_url": "https://nest.blyx-lang.space/packages/subtitle_clock.html",
       "home": "https://nest.blyx-lang.space/packages/subtitle_clock.html",
       "license": "MIT",
@@ -4475,7 +4475,7 @@
         "noarch"
       ],
       "summary": "Accept nonoverlapping cues in timestamp order and mark the last closed cue for export.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-suffixrange": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-suffixrange",
@@ -4490,7 +4490,7 @@
       "version": "0.1.0"
     },
     "blyx-survey-closure": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-survey-closure",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-survey-closure",
       "doc_url": "https://nest.blyx-lang.space/packages/survey_closure.html",
       "home": "https://nest.blyx-lang.space/packages/survey_closure.html",
       "license": "MIT",
@@ -4499,10 +4499,10 @@
         "noarch"
       ],
       "summary": "Hold a survey traverse for remeasurement if its reported closure error exceeds the selected tolerance.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-survey-transect": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-survey-transect",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-survey-transect",
       "doc_url": "https://nest.blyx-lang.space/packages/survey_transect.html",
       "home": "https://nest.blyx-lang.space/packages/survey_transect.html",
       "license": "MIT",
@@ -4511,10 +4511,10 @@
         "noarch"
       ],
       "summary": "Visit field waypoints in order and distinguish revisits from the next required station.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-swallow": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-swallow",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-swallow",
       "doc_url": "https://nest.blyx-lang.space/packages/swallow.html",
       "home": "https://nest.blyx-lang.space/packages/swallow.html",
       "license": "MIT OR Apache-2.0",
@@ -4523,10 +4523,10 @@
         "noarch"
       ],
       "summary": "Validate an exported payload's declared spans and checksum, then locate a byte.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-swiftlet": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-swiftlet",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-swiftlet",
       "doc_url": "https://nest.blyx-lang.space/packages/swiftlet.html",
       "home": "https://nest.blyx-lang.space/packages/swiftlet.html",
       "license": "MIT OR Apache-2.0",
@@ -4535,7 +4535,7 @@
         "noarch"
       ],
       "summary": "Dispatch a method and request path against a table of literal and parameterized routes. Return a matched template and the methods a client can use.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-symmetric-ape": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-symmetric-ape",
@@ -4562,7 +4562,7 @@
       "version": "0.1.1"
     },
     "blyx-take-punch": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-take-punch",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-take-punch",
       "doc_url": "https://nest.blyx-lang.space/packages/take_punch.html",
       "home": "https://nest.blyx-lang.space/packages/take_punch.html",
       "license": "MIT",
@@ -4571,10 +4571,10 @@
         "noarch"
       ],
       "summary": "Punch a recording in and out on a monotonic sample clock and retain the captured duration.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-tanager": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-tanager",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-tanager",
       "doc_url": "https://nest.blyx-lang.space/packages/tanager.html",
       "home": "https://nest.blyx-lang.space/packages/tanager.html",
       "license": "MIT OR Apache-2.0",
@@ -4583,10 +4583,10 @@
         "noarch"
       ],
       "summary": "Audit a directed edge list before interpreting a vertex's degree.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-tank-replenish": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-tank-replenish",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-tank-replenish",
       "doc_url": "https://nest.blyx-lang.space/packages/tank_replenish.html",
       "home": "https://nest.blyx-lang.space/packages/tank_replenish.html",
       "license": "MIT",
@@ -4595,7 +4595,7 @@
         "noarch"
       ],
       "summary": "Request a refill below a low-water mark and close the order only after level recovery.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-test-flips": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-test-flips",
@@ -4658,7 +4658,7 @@
       "version": "0.1.1"
     },
     "blyx-tile-pyramid": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-tile-pyramid",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-tile-pyramid",
       "doc_url": "https://nest.blyx-lang.space/packages/tile_pyramid.html",
       "home": "https://nest.blyx-lang.space/packages/tile_pyramid.html",
       "license": "MIT",
@@ -4667,7 +4667,7 @@
         "noarch"
       ],
       "summary": "Publish pyramid levels in descending zoom order and close only after zoom zero is complete.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-timebase": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-timebase",
@@ -4694,7 +4694,7 @@
       "version": "0.1.0"
     },
     "blyx-towhee": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-towhee",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-towhee",
       "doc_url": "https://nest.blyx-lang.space/packages/towhee.html",
       "home": "https://nest.blyx-lang.space/packages/towhee.html",
       "license": "MIT OR Apache-2.0",
@@ -4703,7 +4703,7 @@
         "noarch"
       ],
       "summary": "Combine indentation and line-width diagnostics for a measured source file.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-transitspan": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-transitspan",
@@ -4718,7 +4718,7 @@
       "version": "0.1.0"
     },
     "blyx-translation-memory": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-translation-memory",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-translation-memory",
       "doc_url": "https://nest.blyx-lang.space/packages/translation_memory.html",
       "home": "https://nest.blyx-lang.space/packages/translation_memory.html",
       "license": "MIT",
@@ -4727,7 +4727,7 @@
         "noarch"
       ],
       "summary": "Associate one segment revision with a translation candidate and reject stale approval after source edits.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-trapezoid": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-trapezoid",
@@ -4766,7 +4766,7 @@
       "version": "0.1.0"
     },
     "blyx-turnstone": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-turnstone",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-turnstone",
       "doc_url": "https://nest.blyx-lang.space/packages/turnstone.html",
       "home": "https://nest.blyx-lang.space/packages/turnstone.html",
       "license": "MIT OR Apache-2.0",
@@ -4775,7 +4775,7 @@
         "noarch"
       ],
       "summary": "Resume a chunked file job from acknowledged checkpoints.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-uleb-width": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-uleb-width",
@@ -4802,7 +4802,7 @@
       "version": "0.1.0"
     },
     "blyx-undo-cursor": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-undo-cursor",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-undo-cursor",
       "doc_url": "https://nest.blyx-lang.space/packages/undo_cursor.html",
       "home": "https://nest.blyx-lang.space/packages/undo_cursor.html",
       "license": "MIT",
@@ -4811,7 +4811,7 @@
         "noarch"
       ],
       "summary": "Bound undo traversal by the number of applied edits and clear history at a committed savepoint.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-unit-pack-waste": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-unit-pack-waste",
@@ -4898,7 +4898,7 @@
       "version": "0.1.0"
     },
     "blyx-video-keycut": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-video-keycut",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-video-keycut",
       "doc_url": "https://nest.blyx-lang.space/packages/video_keycut.html",
       "home": "https://nest.blyx-lang.space/packages/video_keycut.html",
       "license": "MIT",
@@ -4907,7 +4907,7 @@
         "noarch"
       ],
       "summary": "Snap a requested cut forward to the next eligible keyframe and preserve the resulting sample boundary.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-viewportion": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-viewportion",
@@ -4934,7 +4934,7 @@
       "version": "0.1.0"
     },
     "blyx-warbler": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-warbler",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-warbler",
       "doc_url": "https://nest.blyx-lang.space/packages/warbler.html",
       "home": "https://nest.blyx-lang.space/packages/warbler.html",
       "license": "MIT OR Apache-2.0",
@@ -4943,10 +4943,10 @@
         "noarch"
       ],
       "summary": "Flag sustained clipping while reporting the energy of an audio frame.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-waxwing": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-waxwing",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-waxwing",
       "doc_url": "https://nest.blyx-lang.space/packages/waxwing.html",
       "home": "https://nest.blyx-lang.space/packages/waxwing.html",
       "license": "MIT OR Apache-2.0",
@@ -4955,10 +4955,10 @@
         "noarch"
       ],
       "summary": "Check the depth and weighted resolver cost of an expanded GraphQL field plan.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-weaver": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-weaver",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-weaver",
       "doc_url": "https://nest.blyx-lang.space/packages/weaver.html",
       "home": "https://nest.blyx-lang.space/packages/weaver.html",
       "license": "MIT OR Apache-2.0",
@@ -4967,7 +4967,7 @@
         "noarch"
       ],
       "summary": "Lay out equal-width tiles on small or large viewports, distribute leftover pixels and map pointer coordinates back to an item.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-weekday-mask-count": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-weekday-mask-count",
@@ -5030,7 +5030,7 @@
       "version": "0.1.0"
     },
     "blyx-wren": {
-      "dev_url": "https://github.com/Rahulchaube1/blyx-wren",
+      "dev_url": "https://github.com/Blyx-lang-space/blyx-wren",
       "doc_url": "https://nest.blyx-lang.space/packages/wren.html",
       "home": "https://nest.blyx-lang.space/packages/wren.html",
       "license": "MIT OR Apache-2.0",
@@ -5039,7 +5039,7 @@
         "noarch"
       ],
       "summary": "Run named checks and skips, compare floating-point measurements, and report a TAP 13 stream and a process exit status for CI.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "blyx-yearorigin": {
       "dev_url": "https://github.com/Rahulchaube1/blyx-yearorigin",
@@ -5087,7 +5087,7 @@
         "noarch"
       ],
       "summary": "Simulate trainable Ry/CNOT circuits, differentiate every angle with an adjoint sweep, and export OpenQASM 3 alongside existing CPU and Vulkan workflows.",
-      "version": "0.6.0"
+      "version": "0.7.0"
     }
   },
   "subdirs": [
