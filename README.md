@@ -5,6 +5,19 @@ Install individual Blyx frameworks and libraries with Conda, or download them to
 <!-- blyx-repository-traffic -->
 [![GitHub views, clones, stars and forks for blyx-packages](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-packages.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-packages)
 
+## Install the compiler
+
+Use the same Conda environment for the Blyx project CLI and a package. The native compiler is available for Windows x64, Intel and Apple Silicon macOS, and Linux x64 or ARM64 with glibc 2.39 or newer.
+
+```sh
+conda create -y -n blyx-dev --override-channels -c https://rahulchaube1.github.io/blyx-packages blyxc=0.6.0 blyx-moments=0.1.0
+conda activate blyx-dev
+blyx --version
+blyx new example
+```
+
+Both `blyx` and `blyxc` are on the activated environment’s PATH. The package retains the upstream native library, C header, Python bridge and toolchain manager. Windows and Linux x64 also include the self-hosted compiler and its Blyx source. The Linux archives target glibc 2.39. The macOS minimum targets encoded in the binaries are 10.12 on Intel and 11.0 on ARM64. [Native package checksums](https://rahulchaube1.github.io/blyx-packages/compiler-SHA256SUMS) · [Signed upstream release](https://github.com/Rahulchaube1/blyxxxx/releases/tag/v0.6.0)
+
 ## Install individual packages
 
 The project maintains a public Conda channel at `https://rahulchaube1.github.io/blyx-packages`. Its `noarch` packages contain portable source. A package retains its upstream release version. The examples and framework checks in this collection run with the `native-run` command in the Blyx 0.2.3 toolchain, which requires Rust and a host linker. [Blyx toolchain downloads](https://github.com/Rahulchaube1/blyxxxx/releases/tag/v0.2.3)

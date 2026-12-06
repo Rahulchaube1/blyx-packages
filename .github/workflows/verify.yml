@@ -71,3 +71,28 @@ jobs:
           conda create -y -p "$RUNNER_TEMP/blyx-env" --override-channels -c "$channel" --file "$RUNNER_TEMP/specs.txt"
       - name: Compile and run every installed example
         run: python3 scripts/test_installs.py "$RUNNER_TEMP/blyx-env" --compiler "$RUNNER_TEMP/blyxc"
+
+  compiler:
+    name: Install the native compiler on ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, ubuntu-24.04-arm, macos-15, macos-15-intel, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: conda-incubator/setup-miniconda@fc2d68f6413eb2d87b895e92f8584b5b94a10167
+        with:
+          miniforge-version: latest
+          activate-environment: ""
+          auto-activate-base: false
+      - name: Create a fresh environment and run the installed programs
+        shell: bash -el {0}
+        env:
+          CHANNEL_SELECTION: ${{ inputs.channel }}
+        run: |
+          if [[ "$CHANNEL_SELECTION" == published ]]; then
+            python scripts/test_compiler_install.py --channel published
+          else
+            python scripts/test_compiler_install.py
+          fi

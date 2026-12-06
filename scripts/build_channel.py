@@ -1,6 +1,5 @@
 """Build the Blyx source channel and collection ZIP from an immutable catalog."""
 import argparse
-import bz2
 import configparser
 import hashlib
 import io
@@ -15,18 +14,13 @@ import zipfile
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path, PurePosixPath
 
+from conda_artifacts import conda_archive, digest, encoded, keep_artifact, write_repo_index
+from compiler_packages import build_compilers
+
 ROOT = Path(__file__).resolve().parents[1]
 SITE = "https://www.blyx-lang.space"
 PLATFORMS = ("linux-64", "linux-aarch64", "osx-64", "osx-arm64", "win-64", "win-arm64")
 LICENSES = ("LICENSE-MIT", "LICENSE-APACHE")
-
-
-def encoded(value):
-    return (json.dumps(value, ensure_ascii=False, sort_keys=True, indent=2) + "\n").encode()
-
-
-def digest(value):
-    return hashlib.sha256(value).hexdigest()
 
 
 def fetch(url):
@@ -168,40 +162,6 @@ def registry_project(record, registry_commit, cache):
     return descriptor, payload, index, about, licenses
 
 
-def conda_archive(payload, index, about, licenses):
-    paths = [{"_path": path, "path_type": "hardlink", "sha256": digest(data), "size_in_bytes": len(data)}
-             for path, data in sorted(payload.items())]
-    files = {**payload, **licenses,
-             "info/index.json": encoded(index), "info/about.json": encoded(about),
-             "info/paths.json": encoded({"paths_version": 1, "paths": paths}),
-             "info/link.json": encoded({"package_metadata_version": 1, "noarch": {"type": "generic"}}),
-             "info/files": ("\n".join(sorted(payload)) + "\n").encode()}
-    result = io.BytesIO()
-    with tarfile.open(fileobj=result, mode="w:bz2", format=tarfile.PAX_FORMAT) as archive:
-        for name, data in sorted(files.items()):
-            member = tarfile.TarInfo(name)
-            member.size = len(data)
-            member.mode = 0o644
-            archive.addfile(member, io.BytesIO(data))
-    return result.getvalue()
-
-
-def keep_artifact(path, data):
-    if path.exists():
-        if path.read_bytes() != data:
-            raise ValueError(f"{path.name} already exists with different contents. Increase its build number or release version.")
-        return
-    path.write_bytes(data)
-
-
-def write_repo_index(folder, records):
-    raw = encoded({"info": {"subdir": folder.name}, "packages": records, "packages.conda": {},
-                   "removed": [], "repodata_version": 1})
-    folder.mkdir(parents=True, exist_ok=True)
-    (folder / "repodata.json").write_bytes(raw)
-    (folder / "repodata.json.bz2").write_bytes(bz2.compress(raw))
-
-
 def build(args):
     snapshot = json.loads((ROOT / "snapshot.json").read_bytes())
     sha = snapshot["catalog_commit"]
@@ -242,8 +202,10 @@ def build(args):
                               "md5": hashlib.md5(archive, usedforsecurity=False).hexdigest()}
         descriptions.setdefault(index["name"], {**about, "name":index["name"], "version":index["version"], "subdirs":["noarch"]})
     write_repo_index(channel / "noarch", records)
+    descriptions.update(build_compilers(channel, cache))
     for platform in PLATFORMS:
-        write_repo_index(channel / platform, {})
+        if not (channel / platform / "repodata.json").is_file():
+            write_repo_index(channel / platform, {})
     (channel / "channeldata.json").write_bytes(encoded({"channeldata_version": 1, "subdirs": ["noarch", *PLATFORMS], "packages": descriptions}))
     manifest_data = encoded({"version": snapshot["version"], "compiler": snapshot.get("compiler", catalog["compiler"]),
                              "catalog_commit": sha, **({"nest_commit":snapshot["nest_commit"]} if "nest_commit" in snapshot else {}),

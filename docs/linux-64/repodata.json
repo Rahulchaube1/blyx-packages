@@ -2,7 +2,25 @@
   "info": {
     "subdir": "linux-64"
   },
-  "packages": {},
+  "packages": {
+    "blyxc-0.6.0-0.tar.bz2": {
+      "arch": "x86_64",
+      "build": "0",
+      "build_number": 0,
+      "depends": [
+        "__glibc >=2.39"
+      ],
+      "license": "MIT OR Apache-2.0",
+      "md5": "92bdc4664e9ef8e600847fda0a11dacb",
+      "name": "blyxc",
+      "platform": "linux",
+      "sha256": "cc67153fa14c6ea6a304d4397caa8e453a16f726a963c6be4bc8bd1e9b24dae1",
+      "size": 2182285,
+      "subdir": "linux-64",
+      "timestamp": 1796526369000,
+      "version": "0.6.0"
+    }
+  },
   "packages.conda": {},
   "removed": [],
   "repodata_version": 1

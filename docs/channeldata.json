@@ -5077,6 +5077,22 @@
       "summary": "Map signed integers to their unsigned ZigZag representation for compact varints. Inputs must fit in signed 32 bits.",
       "version": "0.1.1"
     },
+    "blyxc": {
+      "dev_url": "https://github.com/Rahulchaube1/blyxxxx",
+      "doc_url": "https://doc.blyx-lang.space",
+      "home": "https://www.blyx-lang.space",
+      "license": "MIT OR Apache-2.0",
+      "name": "blyxc",
+      "subdirs": [
+        "linux-64",
+        "linux-aarch64",
+        "osx-64",
+        "osx-arm64",
+        "win-64"
+      ],
+      "summary": "Blyx project CLI, compiler, toolchain manager and C embedding interface.",
+      "version": "0.6.0"
+    },
     "blyxtorch": {
       "dev_url": "https://github.com/Rahulchaube1/blyxtorch",
       "doc_url": "https://nest.blyx-lang.space/packages/blyxtorch.html",
