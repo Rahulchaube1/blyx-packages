@@ -2,7 +2,25 @@
   "info": {
     "subdir": "osx-64"
   },
-  "packages": {},
+  "packages": {
+    "blyxc-0.6.0-0.tar.bz2": {
+      "arch": "x86_64",
+      "build": "0",
+      "build_number": 0,
+      "depends": [
+        "__osx >=10.12"
+      ],
+      "license": "MIT OR Apache-2.0",
+      "md5": "ce53b31d47e45bb8c590e86bcd2afe5c",
+      "name": "blyxc",
+      "platform": "osx",
+      "sha256": "f0973630190100145cd900cdc0990f75c5a7c3dfca2b74a6b9b01769fb71cce4",
+      "size": 1698333,
+      "subdir": "osx-64",
+      "timestamp": 1796526369000,
+      "version": "0.6.0"
+    }
+  },
   "packages.conda": {},
   "removed": [],
   "repodata_version": 1

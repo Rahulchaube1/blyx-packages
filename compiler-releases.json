@@ -1,0 +1,42 @@
+[
+  {
+    "build_number": 0,
+    "platforms": {
+      "linux-64": {
+        "archive": "blyx-v0.6.0-x86_64-unknown-linux-gnu.tar.gz",
+        "depends": [
+          "__glibc >=2.39"
+        ],
+        "sha256": "a1606851fff3fc83eac3d6c5d1bf696151b92c20a257795b137d97aa11236296"
+      },
+      "linux-aarch64": {
+        "archive": "blyx-v0.6.0-aarch64-unknown-linux-gnu.tar.gz",
+        "depends": [
+          "__glibc >=2.39"
+        ],
+        "sha256": "c817a99c4862472bbc661f645538365a7c7ccac45b854dab905529574fd7825e"
+      },
+      "osx-64": {
+        "archive": "blyx-v0.6.0-x86_64-apple-darwin.tar.gz",
+        "depends": [
+          "__osx >=10.12"
+        ],
+        "sha256": "a294dc22babe3e0871de0d70ad083dbbb97ddc9f34222fe5ce555658f639e16f"
+      },
+      "osx-arm64": {
+        "archive": "blyx-v0.6.0-aarch64-apple-darwin.tar.gz",
+        "depends": [
+          "__osx >=11.0"
+        ],
+        "sha256": "c3c7080e8ecbd89bdc384721fd2353e7800f543dfd309e350ced9b35f15b72f9"
+      },
+      "win-64": {
+        "archive": "blyx-v0.6.0-x86_64-pc-windows-msvc.zip",
+        "depends": [],
+        "sha256": "7efead41d2b59b7cf8527acce4dba4f6c5bb368e6d0f1cec1dcaecbd89b75c56"
+      }
+    },
+    "timestamp": 1796526369000,
+    "version": "0.6.0"
+  }
+]

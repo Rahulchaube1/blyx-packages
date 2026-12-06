@@ -2,7 +2,23 @@
   "info": {
     "subdir": "win-64"
   },
-  "packages": {},
+  "packages": {
+    "blyxc-0.6.0-0.tar.bz2": {
+      "arch": "x86_64",
+      "build": "0",
+      "build_number": 0,
+      "depends": [],
+      "license": "MIT OR Apache-2.0",
+      "md5": "acbe26f25f821e941a6dc7d9dd60f6ba",
+      "name": "blyxc",
+      "platform": "win",
+      "sha256": "a7a71771fb0371e8f87ab90fd46edf630ba33d8edef1bab1e491b3a5f1916a7d",
+      "size": 1722394,
+      "subdir": "win-64",
+      "timestamp": 1796526369000,
+      "version": "0.6.0"
+    }
+  },
   "packages.conda": {},
   "removed": [],
   "repodata_version": 1

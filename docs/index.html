@@ -26,6 +26,12 @@
       <a href="https://www.blyx-lang.space/libraries">Browse libraries</a>
       <a href="https://github.com/Rahulchaube1/blyx-packages/releases">Download the collection</a>
     </nav>
+    <h2>Install the compiler</h2>
+    <p>Install the native project CLI and compiler on Windows x64, Linux x64 or ARM64, and Intel or Apple Silicon macOS. The Linux packages require glibc 2.39 or newer.</p>
+    <pre><code>conda create -n blyx-dev --override-channels -c https://rahulchaube1.github.io/blyx-packages blyxc=0.6.0
+conda activate blyx-dev
+blyx --version</code></pre>
+    <p><a href="compiler-SHA256SUMS">Compiler package SHA-256 checksums</a> · <a href="https://github.com/Rahulchaube1/blyxxxx/releases/tag/v0.6.0">Signed upstream downloads</a></p>
     <h2>Try Moments</h2>
     <pre><code>conda create -n blyx-demo --override-channels \
   -c https://rahulchaube1.github.io/blyx-packages blyx-moments</code></pre>
