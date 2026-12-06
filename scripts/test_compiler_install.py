@@ -1,6 +1,6 @@
 """Install the pinned compiler through Conda, then exercise it and a vendored library."""
 import argparse
-import ctypes
+import sys
 import os
 from pathlib import Path
 import subprocess
@@ -30,7 +30,10 @@ def test(channel, version):
         assert (root / "include/blyx.h").is_file() and (root / "share/blyx/blyx.py").is_file()
         libs = list((root / ("bin" if os.name == "nt" else "lib")).glob("*blyxc.*"))
         shared = next(p for p in libs if p.suffix.lower() in {".dll", ".so", ".dylib"})
-        assert ctypes.CDLL(str(shared)).blyx_abi_version() == 1
+        # The child releases its DLL handle before TemporaryDirectory removes the environment.
+        subprocess.run([sys.executable, "-c",
+                        "import ctypes, sys; assert ctypes.CDLL(sys.argv[1]).blyx_abi_version() == 1",
+                        str(shared)], check=True)
         print(f"Installed Blyx {version}, exercised both aliases, Nest source example (3, 12, 2) and embedding ABI 1.")
 
 
